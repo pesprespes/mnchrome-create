@@ -7,6 +7,15 @@ Modpack pro Minecraft 1.21.1 (NeoForge): Create + Aeronautics, zoo, stavění, p
 - `goals/`, `spawner-treasure/`, `tweaks/` – vlastní datové mody
 - `config/` – přibalené nastavení
 
+## Automatické aktualizace (Modrinth App)
+
+1. Do složky instance dej [packwiz-installer-bootstrap.jar](https://github.com/packwiz/packwiz-installer-bootstrap/releases).
+2. V nastavení instance vlož jako Pre-launch:
+
+   ```text
+   java -jar packwiz-installer-bootstrap.jar https://raw.githubusercontent.com/pesprespes/mnchrome-create/main/pack/pack.toml
+   ```
+
 ## Nová verze
 
 1. Uprav `tools/mods.txt`.
