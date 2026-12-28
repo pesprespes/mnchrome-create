@@ -51,11 +51,10 @@ macaws-fences-and-walls
 macaws-paths-and-pavings
 macaws-lights-and-lamps
 macaws-furniture
-effortless-building
 forgematica
 
 # --- Tezba, spawnery, bossove
-mine-treasure
+mine-treasure@9w50TAPM   # 1.4.6-hf01; tweaks prepisuje jeho mt:main, pri zmene verze zkontrolovat
 liteminer
 apothic-spawners
 super-bosses

@@ -236,11 +236,6 @@ hash = "0bdddcb5c48cb5fb1fee738a7dcf0d06bcdaa95c6ec3e2ac85cc87ecad2d26ce"
 metafile = true
 
 [[files]]
-file = "mods/effortless-building.pw.toml"
-hash = "73b7fc2356438b12d545ffd93cb505f1ebbf17d3774452252df299cd0d6bf2ff"
-metafile = true
-
-[[files]]
 file = "mods/entityculling.pw.toml"
 hash = "d1e078300372d05e18f8e3e08b1a6cfa89f6b318a0001b2ac0025964688844c2"
 metafile = true
@@ -594,8 +589,8 @@ file = "mods/mnchrome-spawners-1.0.0.jar"
 hash = "4eeeda006368766addb5086e6eebbb9ddb2c42336a34bf5bc7839935a8ec8c65"
 
 [[files]]
-file = "mods/mnchrome-tweaks-1.0.0.jar"
-hash = "7eb186e805123a4e751cec346b6603654380e3d968493a7d012c796db355f874"
+file = "mods/mnchrome-tweaks-1.1.0.jar"
+hash = "d2f5c121a328cd6b3a55d54162db45c5ab1c03e1e4dae37e860e854c58987233"
 
 [[files]]
 file = "config/aeronauticswinds-common.toml"
