@@ -1,0 +1,124 @@
+# Jeden Modrinth slug na radek; slug@versionId pripne verzi; povinne zavislosti doplni resolve.ps1
+
+# --- Jadro
+create
+create-aeronautics
+sable
+
+# --- Aeronautics addony
+create-aeronautics-transmission-linkage
+create-aeronautics-toolgun
+create-aeronautics-climbable-rope
+create-aeronautics-encased-fluid-pipes
+create-aeronautics-gadgets-and-gizmos
+create-aeronautics-physics-gantry
+create-aeronautics-portable-engine-liquid-fuel
+create-aeronautics-compatability
+ssrd
+jade-sable-compat
+copycats-plus-aeronautics-weight
+create-design-n-decor-aeronautics-compat
+create-additions-sable-compat
+
+# --- Create addony
+create-steam-n-rails
+createaddition
+create-enchantment-industry
+create-connected
+create-diesel-generators
+create-power-loader
+create-bits-n-bobs
+copycats
+create-deco
+create-design-n-decor
+interiors
+rechiseled-create
+
+# --- Zoo
+naturalist
+better-fishtanks
+
+# --- Staveni
+chipped
+rechiseled
+supplementaries
+another-furniture
+macaws-bridges
+macaws-roofs
+macaws-windows
+macaws-doors
+macaws-fences-and-walls
+macaws-paths-and-pavings
+macaws-lights-and-lamps
+macaws-furniture
+effortless-building
+forgematica
+
+# --- Tezba, spawnery, bossove
+mine-treasure
+liteminer
+apothic-spawners
+super-bosses
+
+# --- Generace sveta
+terralith
+tectonic
+nullscape
+mns-moogs-nether-structures
+moogs-voyager-structures
+yungs-better-dungeons
+yungs-better-mineshafts
+yungs-better-strongholds
+dungeons-and-taverns
+
+# --- Klient / QoL
+freecam
+resource-gamma-utils
+bocchud
+jei
+jade
+xaeros-minimap
+xaeros-world-map
+appleskin
+mouse-tweaks
+
+# --- Vykon
+sodium@npJ9iftz   # 0.8.15; Sable 2.0.7 odmita Sodium starsi nez 0.8.14-beta.3
+iris
+lithium
+ferrite-core
+modernfix
+entityculling
+immediatelyfast
+distanthorizons
+
+# --- Vybava a cile
+advanced-netherite
+better-advancements
+
+# --- Vesnicane a vesnice
+easy-villagers
+guard-villagers
+create-better-villagers
+ct-overhaul-village
+
+# --- Uloziste a batohy (vc. integrace s Create)
+sophisticated-storage
+sophisticated-backpacks
+sophisticated-storage-create-integration
+sophisticated-backpacks-create-integration
+
+# --- Skilly (obdoba mcMMO)
+project-mmo
+
+# --- Rozsireni 0.4.0
+aeronautics-winds-and-weather   # Create: Atmospherics
+gravestone-mod
+gravestone-and-sable-compatibility-patch
+waystones
+waystones-sable
+farmers-delight
+create-central-kitchen
+aeronautics-delivery-quests
+create-deep-dark
+ambientsounds

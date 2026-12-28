@@ -1,0 +1,45 @@
+# Writes pack/ (packwiz format) from tools/lock.json, config/ and the local jars in dist/.
+# packwiz-installer reads pack/pack.toml from GitHub and updates the instance before launch.
+param([Parameter(Mandatory)][string]$Version, [string]$NeoForge = '21.1.269')
+$ErrorActionPreference = 'Stop'
+$root = Split-Path $PSScriptRoot
+$out = "$root\pack"
+$utf8 = New-Object Text.UTF8Encoding($false)
+if (Test-Path "$out\mods") { Remove-Item "$out\mods" -Recurse -Force -Confirm:$false }
+if (Test-Path "$out\config") { Remove-Item "$out\config" -Recurse -Force -Confirm:$false }
+New-Item -ItemType Directory -Force "$out\mods", "$out\config" | Out-Null
+
+function Get-Sha256($path) { (Get-FileHash -LiteralPath $path -Algorithm SHA256).Hash.ToLower() }
+function ConvertTo-TomlString($s) { '"' + ([string]$s).Replace('\', '\\').Replace('"', '\"') + '"' }
+
+$index = New-Object Text.StringBuilder
+[void]$index.Append("hash-format = `"sha256`"`n")
+function Add-IndexFile($rel, [string[]]$extra) {
+    $h = Get-Sha256 "$out\$($rel.Replace('/', '\'))"
+    [void]$script:index.Append("`n[[files]]`nfile = `"$rel`"`nhash = `"$h`"`n")
+    foreach ($e in $extra) { [void]$script:index.Append("$e`n") }
+}
+
+foreach ($m in (ConvertFrom-Json ([IO.File]::ReadAllText("$PSScriptRoot\lock.json")))) {
+    $side = if ($m.server -eq 'unsupported') { 'client' } else { 'both' }
+    $vid = ($m.url -split '/versions/')[1].Split('/')[0]
+    $t = @(
+        "name = $(ConvertTo-TomlString $m.title)", "filename = $(ConvertTo-TomlString $m.filename)", "side = `"$side`"", '',
+        '[download]', "url = $(ConvertTo-TomlString $m.url)", 'hash-format = "sha512"', "hash = `"$($m.sha512)`"", '',
+        '[update]', '[update.modrinth]', "mod-id = `"$($m.id)`"", "version = `"$vid`"", ''
+    ) -join "`n"
+    [IO.File]::WriteAllText("$out\mods\$($m.slug).pw.toml", $t, $utf8)
+    Add-IndexFile "mods/$($m.slug).pw.toml" 'metafile = true'
+}
+Get-ChildItem "$root\dist\mnchrome-*.jar" | ForEach-Object { Copy-Item $_.FullName "$out\mods\"; Add-IndexFile "mods/$($_.Name)" }
+# preserve = keep the player's own changes once the file exists
+Get-ChildItem "$root\config" -File | ForEach-Object { Copy-Item $_.FullName "$out\config\"; Add-IndexFile "config/$($_.Name)" 'preserve = true' }
+
+[IO.File]::WriteAllText("$out\index.toml", $index.ToString(), $utf8)
+$pack = @(
+    'name = "MNCHROME CREATE"', "version = `"$Version`"", 'pack-format = "packwiz:1.1.0"', '',
+    '[index]', 'file = "index.toml"', 'hash-format = "sha256"', "hash = `"$(Get-Sha256 "$out\index.toml")`"", '',
+    '[versions]', 'minecraft = "1.21.1"', "neoforge = `"$NeoForge`"", ''
+) -join "`n"
+[IO.File]::WriteAllText("$out\pack.toml", $pack, $utf8)
+"Exported $out ($Version)"

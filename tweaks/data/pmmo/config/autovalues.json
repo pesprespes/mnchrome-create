@@ -1,0 +1,208 @@
+{
+  "type": "AUTOVALUES",
+  "enabled": true,
+  "enabled_requirements": {
+    "BREAK": false,
+    "BREED": false,
+    "ENTITY_INTERACT": false,
+    "INTERACT": false,
+    "KILL": false,
+    "PLACE": false,
+    "RIDE": false,
+    "TAME": false,
+    "TOOL": false,
+    "TRAVEL": false,
+    "USE": false,
+    "USE_ENCHANTMENT": false,
+    "WEAPON": false,
+    "WEAR": false
+  },
+  "enabled_xp_awards": {
+    "ACTIVATE_BLOCK": true,
+    "ACTIVATE_ITEM": true,
+    "ANVIL_REPAIR": true,
+    "BLOCK_BREAK": true,
+    "BLOCK_PLACE": true,
+    "BREAK_SPEED": true,
+    "BREATH_CHANGE": true,
+    "BREED": true,
+    "BREW": true,
+    "CONSUME": true,
+    "CRAFT": true,
+    "CROUCH": true,
+    "CROUCH_JUMP": true,
+    "DEAL_DAMAGE": true,
+    "DEATH": true,
+    "DIVING": true,
+    "EFFECT": true,
+    "ENCHANT": true,
+    "ENTITY": true,
+    "FISH": true,
+    "GIVEN_AS_TRADE": true,
+    "GROW": true,
+    "HEALTH_DECREASE": true,
+    "HEALTH_INCREASE": true,
+    "HIT_BLOCK": true,
+    "JUMP": true,
+    "MITIGATE_DAMAGE": true,
+    "RECEIVED_AS_TRADE": true,
+    "RECEIVE_DAMAGE": true,
+    "RIDING": true,
+    "SHIELD_BLOCK": true,
+    "SKILL_DOWN": true,
+    "SKILL_UP": true,
+    "SMELT": true,
+    "SMELTED": true,
+    "SPRINTING": true,
+    "SPRINT_JUMP": true,
+    "SUBMERGED": true,
+    "SURFACING": true,
+    "SWIMMING": true,
+    "SWIM_SPRINTING": true,
+    "TAMING": true,
+    "TOOL_BREAKING": true
+  },
+  "requirements": {
+    "axe_override": {},
+    "block_default": {},
+    "hoe_override": {},
+    "items": {},
+    "penalties": {},
+    "shovel_override": {},
+    "sword_override": {}
+  },
+  "tweaks": {
+    "entity_tweaks": {
+      "Damage": 1.5,
+      "Health": 0.5,
+      "Move_Speed": 0.15
+    },
+    "hardness_modifier": 0.65,
+    "tool_tweaks": {
+      "AXE": {
+        "Attack_Speed": 10.0,
+        "Damage": 1.5,
+        "Dig_Speed": 10.0,
+        "Durability": 0.01,
+        "Tier": 10.0
+      },
+      "HOE": {
+        "Attack_Speed": 10.0,
+        "Damage": 1.5,
+        "Dig_Speed": 10.0,
+        "Durability": 0.01,
+        "Tier": 10.0
+      },
+      "PICKAXE": {
+        "Attack_Speed": 10.0,
+        "Damage": 1.5,
+        "Dig_Speed": 10.0,
+        "Durability": 0.01,
+        "Tier": 10.0
+      },
+      "SHOVEL": {
+        "Attack_Speed": 10.0,
+        "Damage": 1.5,
+        "Dig_Speed": 10.0,
+        "Durability": 0.01,
+        "Tier": 10.0
+      },
+      "SWORD": {
+        "Attack_Speed": 10.0,
+        "Damage": 1.5,
+        "Dig_Speed": 10.0,
+        "Durability": 0.01,
+        "Tier": 10.0
+      }
+    },
+    "wearable_tweaks": {
+      "BOOTS": {
+        "Armor": 10.0,
+        "Durability": 0.01,
+        "Knockback_Resistance": 10.0,
+        "Toughness": 10.0
+      },
+      "CHEST": {
+        "Armor": 10.0,
+        "Durability": 0.01,
+        "Knockback_Resistance": 10.0,
+        "Toughness": 10.0
+      },
+      "HEAD": {
+        "Armor": 10.0,
+        "Durability": 0.01,
+        "Knockback_Resistance": 10.0,
+        "Toughness": 10.0
+      },
+      "LEGS": {
+        "Armor": 10.0,
+        "Durability": 0.01,
+        "Knockback_Resistance": 10.0,
+        "Toughness": 10.0
+      },
+      "WINGS": {
+        "Armor": 10.0,
+        "Durability": 0.01,
+        "Knockback_Resistance": 10.0,
+        "Toughness": 10.0
+      }
+    }
+  },
+  "xp_awards": {
+    "axe_breakable_override": {
+      "woodcutting": 100
+    },
+    "block_xp": {
+      "BLOCK_BREAK": {
+        "mining": 10
+      },
+      "BLOCK_PLACE": {
+        "building": 10
+      },
+      "GROW": {
+        "farming": 10
+      }
+    },
+    "entity_xp": {
+      "DEATH": {
+        "endurance": 10
+      },
+      "SHIELD_BLOCK": {
+        "combat": 10
+      },
+      "TAMING": {
+        "taming": 10
+      }
+    },
+    "hoe_breakable_override": {
+      "farming": 100
+    },
+    "item_xp": {
+      "ANVIL_REPAIR": {
+        "smithing": 10
+      },
+      "BLOCK_PLACE": {
+        "building": 10
+      },
+      "CONSUME": {
+        "cooking": 10
+      },
+      "CRAFT": {
+        "crafting": 10
+      },
+      "ENCHANT": {
+        "magic": 10
+      },
+      "FISH": {
+        "fishing": 10
+      },
+      "SMELT": {
+        "smithing": 100
+      }
+    },
+    "rarities_multiplier": 200.0,
+    "shovel_breakable_override": {
+      "excavation": 100
+    }
+  }
+}

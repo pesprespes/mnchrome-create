@@ -1,0 +1,13 @@
+name = "Konfig"
+filename = "konfig-neoforge-0.10.3+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/pp7kIrlM/versions/XPzKMqRr/konfig-neoforge-0.10.3%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "08bd34166d4c66035d3d55508f9acd118295437499d47ab7c840971c64ec5c08cff8c1433a91ead5c89b5fa51b73169c2025a67c2d235a43caeb37c50b12e9fb"
+
+[update]
+[update.modrinth]
+mod-id = "pp7kIrlM"
+version = "XPzKMqRr"

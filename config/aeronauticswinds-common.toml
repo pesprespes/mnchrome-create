@@ -1,0 +1,3 @@
+[rivers]
+	# MNCHROME: Terralith + Tectonic already generate rivers; this made world creation about 3x slower.
+	enableRiverGeneration = false

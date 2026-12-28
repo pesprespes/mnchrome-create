@@ -1,0 +1,13 @@
+name = "Liteminer"
+filename = "liteminer-neoforge-4.8.0+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/VTnHoofC/versions/me0ONVph/liteminer-neoforge-4.8.0%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "e54b26aa93d462de0c63b40e1963eebb551ab3b188c036a04ab74e4cafad4292fcbfc420886d4494207af6771c6a7ccebc20aed91535be975cdcd0ed47b98910"
+
+[update]
+[update.modrinth]
+mod-id = "VTnHoofC"
+version = "me0ONVph"

@@ -1,0 +1,23 @@
+modLoader = "lowcodefml"
+loaderVersion = "[1,)"
+license = "MIT"
+
+[[mods]]
+modId = "mnchrome_spawners"
+version = "1.0.0"
+displayName = "MNCHROME Spawner Treasure"
+description = "Monster spawners broken without Silk Touch drop treasure."
+
+[[dependencies.mnchrome_spawners]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.mnchrome_spawners]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1]"
+ordering = "NONE"
+side = "BOTH"

@@ -1,0 +1,13 @@
+name = "Create: Atmospherics"
+filename = "create_atmospherics-2.1.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/vh6aSn2S/versions/9DYBICB7/create_atmospherics-2.1.1.jar"
+hash-format = "sha512"
+hash = "4a76e8edd5fa1028e90a7c7003dda3990841159eca0c35a02c88754329d9b720dac625067fc41dbfcd2284d98d0c84a352bd7335159c26bf6f5d1deb218a3efc"
+
+[update]
+[update.modrinth]
+mod-id = "vh6aSn2S"
+version = "9DYBICB7"

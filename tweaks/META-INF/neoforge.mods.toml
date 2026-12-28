@@ -1,0 +1,23 @@
+modLoader = "lowcodefml"
+loaderVersion = "[1,)"
+license = "MIT"
+
+[[mods]]
+modId = "mnchrome_tweaks"
+version = "1.0.0"
+displayName = "MNCHROME Tweaks"
+description = "Project MMO without item locks, mob scaling and vein mining."
+
+[[dependencies.mnchrome_tweaks]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.mnchrome_tweaks]]
+modId = "pmmo"
+type = "required"
+versionRange = "[2.10,)"
+ordering = "AFTER"
+side = "BOTH"

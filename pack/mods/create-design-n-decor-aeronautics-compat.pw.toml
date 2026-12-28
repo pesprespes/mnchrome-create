@@ -1,0 +1,13 @@
+name = "Create: Design n' Decor - Aeronautics Compat"
+filename = "dnd_aero_compat-1.1.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/KhnOEVjA/versions/ueEhANHz/dnd_aero_compat-1.1.1.jar"
+hash-format = "sha512"
+hash = "a04ef2d0b1cb30c5193aa9977a522118ecac5e23cec5dc32150bab13bbfeb043d2f200d777ea97e201497055ebe36641e4cf039609f87c179bdb812df87628ab"
+
+[update]
+[update.modrinth]
+mod-id = "KhnOEVjA"
+version = "ueEhANHz"

@@ -1,0 +1,16 @@
+# MNCHROME CREATE
+
+Modpack pro Minecraft 1.21.1 (NeoForge): Create + Aeronautics, zoo, stavění, poklady z těžby a bossové.
+
+- `pack/` – pack ve formátu packwiz, z něj se instance aktualizuje při spuštění hry
+- `tools/mods.txt` – seznam modů, jeden Modrinth slug na řádek
+- `goals/`, `spawner-treasure/`, `tweaks/` – vlastní datové mody
+- `config/` – přibalené nastavení
+
+## Nová verze
+
+1. Uprav `tools/mods.txt`.
+2. `tools/resolve.ps1` najde verze a závislosti (vždy nejnovější, pokud nejsou připnuté).
+3. `tools/build.ps1 -Version X.Y.Z` sestaví `.mrpack` a vlastní mody do `dist/`.
+4. `tools/export-packwiz.ps1 -Version X.Y.Z` přepíše `pack/`.
+5. Commit a push. Hráčům se pack aktualizuje při dalším spuštění.

@@ -1,0 +1,16 @@
+modLoader = "lowcodefml"
+loaderVersion = "[1,)"
+license = "MIT"
+
+[[mods]]
+modId = "mnchrome_goals"
+version = "1.0.0"
+displayName = "MNCHROME Goals"
+description = "Goal tree for the MNCHROME CREATE modpack."
+
+[[dependencies.mnchrome_goals]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1,)"
+ordering = "NONE"
+side = "BOTH"
