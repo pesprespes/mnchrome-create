@@ -527,7 +527,7 @@ metafile = true
 
 [[files]]
 file = "mods/jei.pw.toml"
-hash = "ceae33d762a9e4d3fda14f576fec5d00f93983cbfdee6aef27fe24e009937d78"
+hash = "03ca69cbe1fce33ca267e62ba30679545c116e8eaf43b7e7d65495d5e7910629"
 metafile = true
 
 [[files]]
@@ -633,11 +633,6 @@ metafile = true
 [[files]]
 file = "mods/mes-moogs-end-structures.pw.toml"
 hash = "af7b81e327aee4dc4b5f1eea5c3cbf34572bd3771d2cbae980e7b24ec507f7a6"
-metafile = true
-
-[[files]]
-file = "mods/mezzconfig.pw.toml"
-hash = "300d0f4c19cf41ec5e95c5b9c8f71b07721bdb4cd0375201a037755ddecd7113"
 metafile = true
 
 [[files]]

@@ -1683,17 +1683,17 @@
         "slug":  "jei",
         "id":  "u6dRKJwZ",
         "title":  "Just Enough Items (JEI)",
-        "version":  "19.76.1.484",
+        "version":  "19.50.0.414",
         "type":  "release",
-        "date":  "2026-11-29",
+        "date":  "2026-08-29",
         "by":  "mods.txt",
         "client":  "optional",
         "server":  "optional",
-        "filename":  "jei-1.21.1-neoforge-19.76.1.484.jar",
-        "url":  "https://cdn.modrinth.com/data/u6dRKJwZ/versions/Eynzc0hl/jei-1.21.1-neoforge-19.76.1.484.jar",
-        "size":  7104181,
-        "sha1":  "fddcd847175d82282d6f406c9efa3ff1a95b71de",
-        "sha512":  "ba1534370217b888f4cec4381139029745ff99339fe8b0a787c10d9aa1544d178fa621766a26b01a4ea6503a249e1a3ae20275de5787aa107dff4ac007d9a9e8"
+        "filename":  "jei-1.21.1-neoforge-19.50.0.414.jar",
+        "url":  "https://cdn.modrinth.com/data/u6dRKJwZ/versions/zKog3N6a/jei-1.21.1-neoforge-19.50.0.414.jar",
+        "size":  1787629,
+        "sha1":  "db8b0ffbd19d6bc20fa9afbae0191d0c55efb4c2",
+        "sha512":  "a75524cc986e6f1f5aabd0e321db45aeba3969aa221fd4fb444b2a45aed62e4c4ebde21101104a3d9815ac21753748e8707f77a31937ff6d2c22bff6010107e2"
     },
     {
         "slug":  "kambrik",
@@ -2030,22 +2030,6 @@
         "size":  3362389,
         "sha1":  "add5fd8b7d9ddcbf37b3cdc84c818b198843beb7",
         "sha512":  "a7c8f9ee1e9bd4abb6a3ac8e74b7b23b23a511b4df6e576d742ca3933f93e2ea1d802f1af71ee3a05cd4b9dbb33f54d8d7b07a005463aab0e7231643810b6ee5"
-    },
-    {
-        "slug":  "mezzconfig",
-        "id":  "7tEfOcA7",
-        "title":  "MezzConfig",
-        "version":  "0.7.6",
-        "type":  "beta",
-        "date":  "2026-12-20",
-        "by":  "jei",
-        "client":  "optional",
-        "server":  "optional",
-        "filename":  "mezz_config-1.21.1-neoforge-0.7.6-standalone.jar",
-        "url":  "https://cdn.modrinth.com/data/7tEfOcA7/versions/SRjy4ICI/mezz_config-1.21.1-neoforge-0.7.6-standalone.jar",
-        "size":  347841,
-        "sha1":  "1253984011719f6b2f34836b68c0fd0bfbba96dd",
-        "sha512":  "66c19ab4325f1e1291ec9e1c8b3c8b66c6f8deac45084eba4d2b8a4b9d1e22e4365da68963e489cf66a6fc9a8c8858b2eb09ef0ab8c18bd9ccd5d507dbd10396"
     },
     {
         "slug":  "mine-treasure",

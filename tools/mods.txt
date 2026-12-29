@@ -73,7 +73,7 @@ dungeons-and-taverns
 freecam
 resource-gamma-utils
 bocchud
-jei   # zustava kvuli receptum Create addonu, zobrazuje je EMI
+jei@zKog3N6a   # 19.50.0.414: novejsi JEI rozbije v EMI recepty (EMI 1.1.24), TMRV nejde kvuli Sophisticated (chce JEI 19.32+)
 emi
 jade
 xaeros-minimap
