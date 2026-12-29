@@ -1,4 +1,0 @@
-{
-  "values": ["#minecraft:village"],
-  "remove": ["#ctov:village_beach", "#ctov:village_underground"]
-}

@@ -1,5 +1,5 @@
 # Builds dist/MNCHROME-CREATE-<version>.mrpack from tools/lock.json + spawner-treasure/ + goals/ + tweaks/ + treasure/
-param([string]$Version = '0.9.2', [string]$NeoForge = '21.1.269')
+param([string]$Version = '0.9.3', [string]$NeoForge = '21.1.269')
 $ErrorActionPreference = 'Stop'
 Add-Type -AssemblyName System.IO.Compression, System.IO.Compression.FileSystem
 $root = Split-Path $PSScriptRoot
@@ -33,7 +33,7 @@ function Add-TreasureLoot($zip) {
 
 # 1) data-only mods copied as they are (zip entries need forward slashes)
 $local = @()
-foreach ($m in @(@('spawner-treasure', 'mnchrome-spawners-1.0.0.jar'), @('tweaks', 'mnchrome-tweaks-1.4.1.jar'))) {
+foreach ($m in @(@('spawner-treasure', 'mnchrome-spawners-1.0.0.jar'), @('tweaks', 'mnchrome-tweaks-1.4.2.jar'))) {
     $src = "$root\$($m[0])"; $jar = "$dist\$($m[1])"; $local += $jar
     $fs = [IO.File]::Create($jar); $zip = New-Object IO.Compression.ZipArchive($fs, 'Create')
     Get-ChildItem $src -Recurse -File | ForEach-Object {

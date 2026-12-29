@@ -889,8 +889,8 @@ file = "mods/mnchrome-spawners-1.0.0.jar"
 hash = "4eeeda006368766addb5086e6eebbb9ddb2c42336a34bf5bc7839935a8ec8c65"
 
 [[files]]
-file = "mods/mnchrome-tweaks-1.4.1.jar"
-hash = "5afd46855175934b929a760a3845ee2b3226391e586a5ca7a435fd9f2174c9c6"
+file = "mods/mnchrome-tweaks-1.4.2.jar"
+hash = "ebc37b0f6ead97c6a17a99299827d0520c23f494b61be45743804c3510dcb7ad"
 
 [[files]]
 file = "config/aeronauticswinds-common.toml"
@@ -913,5 +913,5 @@ preserve = true
 
 [[files]]
 file = "config/sparsestructures.json5"
-hash = "48158b2adf9c0149b2a9d4b0402b876747df6a31e4020a67343ed4a287567c0f"
+hash = "2de5e772cac6d4abcdcbe65e041a209657499794717d3e7194b8527cd7ca8285"
 preserve = true
