@@ -186,3 +186,11 @@ blossom-blade
 jadens-nether-expansion
 snow-under-trees
 climate-rivers   # tri nove biomy rek (tepla, vlazna, studena)
+
+# --- Rozsireni 0.9.6
+improved-village-placement   # vesnice jen na rovine
+ixeris
+moreculling
+kerria-opt
+fastsuite
+fast-paintings

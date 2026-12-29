@@ -131,6 +131,11 @@ hash = "b468173f5c612f78a2a715a54a7a228d90322c8fd5b619a50be2597fb1e46c50"
 metafile = true
 
 [[files]]
+file = "mods/cloth-config.pw.toml"
+hash = "9ee624f820caf21d82e85b82e14834285db3191aa718c5eddb8df1e07f405b04"
+metafile = true
+
+[[files]]
 file = "mods/clumps.pw.toml"
 hash = "2acaff560bbda5741538528a2967355ec86a8f7564adba0b2316989c66892374"
 metafile = true
@@ -401,6 +406,16 @@ hash = "97347efd9e808841d72fe3599da8a11add8422e97f89ae1c85cdfc0acfa18f96"
 metafile = true
 
 [[files]]
+file = "mods/fast-paintings.pw.toml"
+hash = "300ded2bc30f4ea5c2c0c701b4890711116890c9677b7a36435da2c14ee9b3f9"
+metafile = true
+
+[[files]]
+file = "mods/fastsuite.pw.toml"
+hash = "336456ba2dae48ef86917e5777d8ca24a174dd6def2a8631853afe7c1b468baa"
+metafile = true
+
+[[files]]
 file = "mods/ferrite-core.pw.toml"
 hash = "73360e397134d238ee8fd21d33fd7f9275e9441f74f8f1b6ed92278877c0b9f1"
 metafile = true
@@ -466,6 +481,11 @@ hash = "fb7c46ad2250381ea95f4a606032036d512f16791378dd92c08a9981dd43319f"
 metafile = true
 
 [[files]]
+file = "mods/improved-village-placement.pw.toml"
+hash = "dd065ae60316b8d48d31d1a086b3bfd5ca4b858f33a70385782e87f4cd11cdeb"
+metafile = true
+
+[[files]]
 file = "mods/interiors.pw.toml"
 hash = "e7e6b3effe3022cf1fdb900c857111fdcbfd6b385c2d5bd28c914efaed436ecb"
 metafile = true
@@ -478,6 +498,11 @@ metafile = true
 [[files]]
 file = "mods/iris.pw.toml"
 hash = "db1c1e6382878b78e994dba1b9026935f8d1c5ca685c89d2437858e0a0dcab58"
+metafile = true
+
+[[files]]
+file = "mods/ixeris.pw.toml"
+hash = "836f33e7196a126528fbf573b1154f2fda37873fe0469f37fa882059502dd232"
 metafile = true
 
 [[files]]
@@ -508,6 +533,11 @@ metafile = true
 [[files]]
 file = "mods/kambrik.pw.toml"
 hash = "8a5e76693f22343bb2306011ad8018337971256a6f3b25cb03680b1d7d7470c1"
+metafile = true
+
+[[files]]
+file = "mods/kerria-opt.pw.toml"
+hash = "378be0568f13e7366ecac6d2501f63afbee8548abbd9d25e0a72270eabe4bfa1"
 metafile = true
 
 [[files]]
@@ -643,6 +673,11 @@ metafile = true
 [[files]]
 file = "mods/moonlight.pw.toml"
 hash = "90d85a64c76220e48595775dc736d62e25a1525f79202e56f688862e7d34c5fb"
+metafile = true
+
+[[files]]
+file = "mods/moreculling.pw.toml"
+hash = "e484cc8f8f03940addbb053b09e9efd2804785d95240719b81393942eb3883d3"
 metafile = true
 
 [[files]]
@@ -939,8 +974,8 @@ file = "mods/mnchrome-spawners-1.0.0.jar"
 hash = "4eeeda006368766addb5086e6eebbb9ddb2c42336a34bf5bc7839935a8ec8c65"
 
 [[files]]
-file = "mods/mnchrome-tweaks-1.4.3.jar"
-hash = "c685c805b64684027415950b34776b70d7e495ddf6aa47d5890d08f32d9e31ae"
+file = "mods/mnchrome-tweaks-1.5.0.jar"
+hash = "453ed5fbfbfe32402d4295bfd0217e028e95a404371a0967a2d5cb45bf066972"
 
 [[files]]
 file = "config/aeronauticswinds-common.toml"

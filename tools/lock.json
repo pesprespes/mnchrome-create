@@ -416,6 +416,22 @@
         "sha512":  "7d4d2c76b90149dfac47ce755efe2d809e42aefc4f43cfc8a42a777805ed75936d1adb215c15a3c08fd3b6662da05f38fe68a1cab78024d46970901fff034766"
     },
     {
+        "slug":  "cloth-config",
+        "id":  "9s6osm5g",
+        "title":  "Cloth Config API",
+        "version":  "15.0.166+neoforge",
+        "type":  "release",
+        "date":  "2026-12-13",
+        "by":  "moreculling",
+        "client":  "optional",
+        "server":  "optional",
+        "filename":  "cloth-config-15.0.166-neoforge.jar",
+        "url":  "https://cdn.modrinth.com/data/9s6osm5g/versions/hKRoaPL6/cloth-config-15.0.166-neoforge.jar",
+        "size":  1164704,
+        "sha1":  "f884a24fd4ff2f6ad94bc6524e5a03611f4eeb28",
+        "sha512":  "4060291c22073df88e5f79e5f458dc9f3b98ac70d4ea4f13f18bf774a8b18edba7e4c2cb7d9a6ecde28e688164fac9d4e61296f1fc1df28ac80576337392e1ac"
+    },
+    {
         "slug":  "clumps",
         "id":  "Wnxd13zP",
         "title":  "Clumps",
@@ -1280,6 +1296,38 @@
         "sha512":  "1f6f8796469f747cff36f477b4f589a3d69613882399f9ee7f86db36c7bca9aa4828731f43db15dc6c7f5a4c1bbe3d4092a232e8cef010b09cec0581848fda90"
     },
     {
+        "slug":  "fast-paintings",
+        "id":  "z3TzcquW",
+        "title":  "Fast Paintings",
+        "version":  "1.21-1.3.2",
+        "type":  "release",
+        "date":  "2026-12-17",
+        "by":  "mods.txt",
+        "client":  "required",
+        "server":  "required",
+        "filename":  "fastpaintings-1.21-1.3.2-neoforge.jar",
+        "url":  "https://cdn.modrinth.com/data/z3TzcquW/versions/fkB3FSIm/fastpaintings-1.21-1.3.2-neoforge.jar",
+        "size":  156590,
+        "sha1":  "10696c47ded64323cdd206962c80c659e03ee952",
+        "sha512":  "84235afc8180b2efb0a285b2ce66adebdf676b08ec4b12d1e7a656a8e353c4bcd945f2d533117eb212b9e6c9e5abea87412a13bf5ef9690b381c753381528ee7"
+    },
+    {
+        "slug":  "fastsuite",
+        "id":  "roccmqou",
+        "title":  "FastSuite",
+        "version":  "1.21.1-6.0.7",
+        "type":  "release",
+        "date":  "2026-06-19",
+        "by":  "mods.txt",
+        "client":  "required",
+        "server":  "required",
+        "filename":  "FastSuite-1.21.1-6.0.7.jar",
+        "url":  "https://cdn.modrinth.com/data/roccmqou/versions/OQZRQcDM/FastSuite-1.21.1-6.0.7.jar",
+        "size":  28192,
+        "sha1":  "9dd867fe29642d9e3f2f9059f1abf372936fbabc",
+        "sha512":  "16356d513a7569d3b6815c4697b916098e0fdfbe2f2d0189c19099e95569a363d1442607b32666c7028a2c702040bdaf18b4224bcc5a39fe32dc38b00947534f"
+    },
+    {
         "slug":  "ferrite-core",
         "id":  "uXXizFIs",
         "title":  "FerriteCore",
@@ -1488,6 +1536,22 @@
         "sha512":  "549abcd0ea1847757fa1572e4c3b93ee93ab99555549b5fb9f9b79c44667e368a2aada6b7462b92f698ad7e67bc1321f30bc47554a134273baab3bccf0c35abf"
     },
     {
+        "slug":  "improved-village-placement",
+        "id":  "KA0MllEw",
+        "title":  "Improved Village Placement",
+        "version":  "1.2.0-neoforge-21.1",
+        "type":  "release",
+        "date":  "2026-07-10",
+        "by":  "mods.txt",
+        "client":  "unsupported",
+        "server":  "required",
+        "filename":  "improved-village-placement-1.2.0-neoforge-21.1.jar",
+        "url":  "https://cdn.modrinth.com/data/KA0MllEw/versions/IcUlcX5J/improved-village-placement-1.2.0-neoforge-21.1.jar",
+        "size":  141569,
+        "sha1":  "d0b9a0bdcf1ca993df47818076aeaa53aa19b878",
+        "sha512":  "3fcc28b8b50f981345277228d19c6524597c3fb8d20aeda133cc8a5708289f31886b4e91a7dda0194a2cb8a09bdb8685fbd738796d27ddff2622e05e775f4e95"
+    },
+    {
         "slug":  "interiors",
         "id":  "r4Knci2k",
         "title":  "Create: Interiors",
@@ -1534,6 +1598,22 @@
         "size":  2540723,
         "sha1":  "1bd129cf7bce65d6b1c0543045f0620c98a0f885",
         "sha512":  "33fddb430e16222902eac75b8b3d57c381b0f3cc729f3b56c4628df12ca108f23a0b11e2feb167923d6d14d1fc7e8ee1a977ec421b19d1951bdca74c4092b9c5"
+    },
+    {
+        "slug":  "ixeris",
+        "id":  "p8RJPJIC",
+        "title":  "Ixeris",
+        "version":  "4.7.1+1.21.1-neoforge",
+        "type":  "release",
+        "date":  "2026-12-14",
+        "by":  "mods.txt",
+        "client":  "required",
+        "server":  "unsupported",
+        "filename":  "Ixeris-4.7.1+1.21.1-neoforge.jar",
+        "url":  "https://cdn.modrinth.com/data/p8RJPJIC/versions/Nj3Fk2Ev/Ixeris-4.7.1%2B1.21.1-neoforge.jar",
+        "size":  698734,
+        "sha1":  "c28fee52da5107796fc837b742dee52081a5d2bf",
+        "sha512":  "5d3d46412dcfbbef35d6350b32a701552e47f1e497f99cdebeed54285f0aef62ba3c88721aece8269ddf113b4d456ed6298e3b2d2ebc1ba8dc8b32490daab821"
     },
     {
         "slug":  "jade",
@@ -1630,6 +1710,22 @@
         "size":  436428,
         "sha1":  "9e41688287925e7a65375d96f32eefca7ab2a821",
         "sha512":  "c110728232ca6eb63df43c404cc1e9c6c4e1ba22f266de71faa665a2a07efaef2941fae13117a496782747ae3f84b1706fb017a860cc0ff7876077d4f0d91984"
+    },
+    {
+        "slug":  "kerria-opt",
+        "id":  "f0ruQTF7",
+        "title":  "Kerria",
+        "version":  "1.4.0+1.21.1-neoforge",
+        "type":  "release",
+        "date":  "2026-11-16",
+        "by":  "mods.txt",
+        "client":  "required",
+        "server":  "unsupported",
+        "filename":  "Kerria-1.4.0+1.21.1-neoforge.jar",
+        "url":  "https://cdn.modrinth.com/data/f0ruQTF7/versions/POBg9RhE/Kerria-1.4.0%2B1.21.1-neoforge.jar",
+        "size":  185709,
+        "sha1":  "8ce409ce2f2ad5b4bfff4e3ed4e79d6f78495065",
+        "sha512":  "669ee3b80f749506cd9ccc406a5986f8c430b2a3b70c109222c7f827f331ba4d453634ba92d36d2f4c49bf8117e2f679b040e37975e520c51681d5715047eb85"
     },
     {
         "slug":  "konfig",
@@ -2062,6 +2158,22 @@
         "size":  2397437,
         "sha1":  "2460b0a85cd59d0e1c916c4864030b0b56b42747",
         "sha512":  "b9f1df11c479db9ff9a34bf1e84008c1d7de508b9a5924abaae17b846e2183dffa425f95ceed5414676583abe7b22e47f53f0ad3d2e593e12eb88c73e24e14e8"
+    },
+    {
+        "slug":  "moreculling",
+        "id":  "51shyZVL",
+        "title":  "More Culling",
+        "version":  "1.0.11",
+        "type":  "release",
+        "date":  "2026-11-01",
+        "by":  "mods.txt",
+        "client":  "required",
+        "server":  "unsupported",
+        "filename":  "moreculling-neoforge-1.21.1-1.0.11.jar",
+        "url":  "https://cdn.modrinth.com/data/51shyZVL/versions/ucyxnpWe/moreculling-neoforge-1.21.1-1.0.11.jar",
+        "size":  337255,
+        "sha1":  "ea5ea2c826af8d8d4682d6cd867acb8e8ea983e7",
+        "sha512":  "440573d65ac6068aa6adeb4a6851a2a49d40ac86cbb15578e96eeef736fe2967cf12fc0a288b03c0ed4a7bed325d4986c8f5186d3be6b97a57b84be52e963b24"
     },
     {
         "slug":  "mouse-tweaks",

@@ -1,0 +1,43 @@
+{
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 10387312,
+    "separation": 18,
+    "spacing": 32,
+    "frequency": 1.0
+  },
+  "structures": [
+    {
+      "structure": "igcah:plains_hangar",
+      "weight": 2
+    },
+    {
+      "structure": "igcah:birch_hangar",
+      "weight": 1
+    },
+    {
+      "structure": "igcah:taiga_hangar",
+      "weight": 1
+    },
+    {
+      "structure": "igcah:dark_oak_hangar",
+      "weight": 1
+    },
+    {
+      "structure": "igcah:cherry_hangar",
+      "weight": 1
+    },
+    {
+      "structure": "igcah:jungle_hangar",
+      "weight": 3
+    },
+    {
+      "structure": "igcah:bamboo_hangar",
+      "weight": 1
+    },
+    {
+      "structure": "igcah:savannah_hangar",
+      "weight": 1
+    }
+  ]
+}
