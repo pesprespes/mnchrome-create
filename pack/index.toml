@@ -11,6 +11,11 @@ hash = "9ee0e39ddf34e8db32a29b53c7c537abe980b248e4ecee0a5120c917e204b239"
 metafile = true
 
 [[files]]
+file = "mods/aeronautics-propeller-blur.pw.toml"
+hash = "7fd99e9561534a62906b7692b6de79d947c36687490d7a8aee5c51d06f85ee12"
+metafile = true
+
+[[files]]
 file = "mods/aeronautics-winds-and-weather.pw.toml"
 hash = "1217037a92d7a039a5493c824a2b60b0f94d70eeb3b5217f81a9e4c29f2690ee"
 metafile = true
@@ -206,6 +211,11 @@ hash = "7c89ecb61f0ecb57bea18d6f2b91da824283cf748f707c188182844f3b0489e2"
 metafile = true
 
 [[files]]
+file = "mods/create-enchantable-machinery.pw.toml"
+hash = "ff95732644994b3b955de5b0c927b3caccce9d22c19e53b95da96b887cff2525"
+metafile = true
+
+[[files]]
 file = "mods/create-enchantment-industry.pw.toml"
 hash = "9632e3a695f69473d879e285e46007fd5037cb5abc8db02a8bec79689864d0fc"
 metafile = true
@@ -261,8 +271,23 @@ hash = "0bdddcb5c48cb5fb1fee738a7dcf0d06bcdaa95c6ec3e2ac85cc87ecad2d26ce"
 metafile = true
 
 [[files]]
+file = "mods/enchanting-infuser.pw.toml"
+hash = "d59b35ab8c8501db71b5c394fbfa9a76d9652171226018af255c886e64e2747f"
+metafile = true
+
+[[files]]
 file = "mods/entityculling.pw.toml"
 hash = "d1e078300372d05e18f8e3e08b1a6cfa89f6b318a0001b2ac0025964688844c2"
+metafile = true
+
+[[files]]
+file = "mods/euphoria-patches.pw.toml"
+hash = "bf615dd658ed81b7ace04f64d533831217e1c7e36025feafd01bf83df315c04f"
+metafile = true
+
+[[files]]
+file = "mods/extended-beacon-range.pw.toml"
+hash = "b54aa5e00a73a6e364993b60d7d2b4e0ff516fa862a69a39d550b23300a532a1"
 metafile = true
 
 [[files]]
@@ -343,6 +368,11 @@ metafile = true
 [[files]]
 file = "mods/konfig.pw.toml"
 hash = "f260144221cd5495f348837cc1c9c5681e0b123b46898502d117fbe2e63dd462"
+metafile = true
+
+[[files]]
+file = "mods/kotlin-for-forge.pw.toml"
+hash = "72e9372cfead0a5d2578da09c2a5d0611a1533251a460545c57bdc89cb5f45bc"
 metafile = true
 
 [[files]]
@@ -456,6 +486,11 @@ hash = "0be17e52c97ff263054fbc21607c0d1f473167d122adeac4ff6e098d076181ae"
 metafile = true
 
 [[files]]
+file = "mods/not-enough-animations.pw.toml"
+hash = "bd9f244c4ae7f088bc66811cbacfeb8e9d75eeaf1b61e2b0f696a11d49936b85"
+metafile = true
+
+[[files]]
 file = "mods/nullscape.pw.toml"
 hash = "dcfbfa39abeaba554c2c5323f9b9a3ec58dfc386aca2d237f73948abdbdc7125"
 metafile = true
@@ -466,6 +501,11 @@ hash = "c095ab890a512fbb44916e0190240474a025d88994d3ef589fb580e4d5afbc9b"
 metafile = true
 
 [[files]]
+file = "mods/particular-reforged.pw.toml"
+hash = "24b0405e81d546fd8c1c20eb7bb98d5ceac8e6b5921544dfddf1e1e70a474ad7"
+metafile = true
+
+[[files]]
 file = "mods/placebo.pw.toml"
 hash = "d94791108548d174758d587440c656f1a56884083fa3151bf90b515126482435"
 metafile = true
@@ -473,6 +513,11 @@ metafile = true
 [[files]]
 file = "mods/project-mmo.pw.toml"
 hash = "4e244487642a21df30077d593ac57ab547922d6f4d04b4d8ded0ea23a1b5f5a5"
+metafile = true
+
+[[files]]
+file = "mods/puzzles-lib.pw.toml"
+hash = "d465abcc806c0d4fdeefb6a5e774cca4fff0ffd27d7c75954ab4688f4c9eaf05"
 metafile = true
 
 [[files]]
@@ -566,6 +611,11 @@ hash = "532b616d7f46af6134a1656ae3b39b0a26287a2a4b1bf5aa1c7ebd2304767daa"
 metafile = true
 
 [[files]]
+file = "mods/swinging-lanterns.pw.toml"
+hash = "6bece59d3b269b4451034ecec0c9c63b8db0344121f9fec42e9f74612cf19de5"
+metafile = true
+
+[[files]]
 file = "mods/tectonic.pw.toml"
 hash = "dd46fad79cf33a00123be0a74c73581da72cd98503ef23822a624a08f4b10ff2"
 metafile = true
@@ -629,10 +679,14 @@ file = "mods/mnchrome-spawners-1.0.0.jar"
 hash = "4eeeda006368766addb5086e6eebbb9ddb2c42336a34bf5bc7839935a8ec8c65"
 
 [[files]]
-file = "mods/mnchrome-tweaks-1.1.0.jar"
-hash = "d2f5c121a328cd6b3a55d54162db45c5ab1c03e1e4dae37e860e854c58987233"
+file = "mods/mnchrome-tweaks-1.2.0.jar"
+hash = "53c78a5e1c08641f2103a8b94eea5dfefd6cd6a51e942d0ee5cbc1682967557e"
 
 [[files]]
 file = "config/aeronauticswinds-common.toml"
 hash = "f86712c0d9e555e558a37dba945d284168d7ff22c56546f95ffdde35039c82cb"
 preserve = true
+
+[[files]]
+file = "config/create_enchantment_industry-server.toml"
+hash = "6688918af1ea11c310bdecfbb3a669f6695bbbf9a2eb1103159ed60847191c64"

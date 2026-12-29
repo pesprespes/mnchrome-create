@@ -128,3 +128,13 @@ create-central-kitchen
 aeronautics-delivery-quests
 create-deep-dark
 ambientsounds
+
+# --- Rozsireni 0.7.0
+enchanting-infuser   # jen vanilla maxima; nad ne az Blaze Enchanter (tweaks + config)
+create-enchantable-machinery
+extended-beacon-range
+particular-reforged
+swinging-lanterns
+aeronautics-propeller-blur
+not-enough-animations
+euphoria-patches

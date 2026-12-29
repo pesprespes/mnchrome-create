@@ -1,11 +1,11 @@
 name = "MNCHROME CREATE"
-version = "0.6.0"
+version = "0.7.0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "6eca65537d6442ebd28f423e92f6af6cf6d40eacb612d97b1333fa326706ad9a"
+hash = "ab04c77b654c626e9bb05e153f39188c74c0b2dab31392bb3bc621690f780751"
 
 [versions]
 minecraft = "1.21.1"

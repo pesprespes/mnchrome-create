@@ -1,0 +1,13 @@
+name = "Extended Beacon Range"
+filename = "extendedbeaconrange-neoforge-1.21.1-2.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/jlljFuzm/versions/rqb5q7Cz/extendedbeaconrange-neoforge-1.21.1-2.0.0.jar"
+hash-format = "sha512"
+hash = "50223a188efbc89660696310ece8c288450a93410bf202801440fbd249ed9916030dceb16146015e40195f137d1f8abfe17ab8937cb8f7696d615ef50f5ec0a5"
+
+[update]
+[update.modrinth]
+mod-id = "jlljFuzm"
+version = "rqb5q7Cz"

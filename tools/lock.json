@@ -32,6 +32,22 @@
         "sha512":  "c306dc046c3245a10a7a9eb8a888b1a33f7fdb5f64a277bde1df862ce1113b62f28145124b5e161b07759f9e0b4df9a1047ed74c1de974c2727a4a2472bee61d"
     },
     {
+        "slug":  "aeronautics-propeller-blur",
+        "id":  "uKFK3MBp",
+        "title":  "Aeronautics Propeller Blur",
+        "version":  "1.0a",
+        "type":  "release",
+        "date":  "2026-05-27",
+        "by":  "mods.txt",
+        "client":  "required",
+        "server":  "unsupported",
+        "filename":  "AeroPropBlur-1.21.1-1.0a.jar",
+        "url":  "https://cdn.modrinth.com/data/uKFK3MBp/versions/27nROiTP/AeroPropBlur-1.21.1-1.0a.jar",
+        "size":  22812,
+        "sha1":  "5081bcd2b2d32b239983d0bfaa83c2e3669b1a5a",
+        "sha512":  "f2ede22f36f535792723f035693c039dd64e7b254cc19ae53310e4446cdc24b618ae63590b688810306a1f3d4ef9166908ac8871b388250ee4f464bac186fd4a"
+    },
+    {
         "slug":  "aeronautics-winds-and-weather",
         "id":  "vh6aSn2S",
         "title":  "Create: Atmospherics",
@@ -656,6 +672,22 @@
         "sha512":  "a45688d4b94800c0627bcc895ec61f7eef9cdb1e78c6b946d703ed8d50164742ac9e06de4d05e51c8ce61c0b0ab20bb3205dc8230f27993335e6cde212000ab2"
     },
     {
+        "slug":  "create-enchantable-machinery",
+        "id":  "eqrvp4NK",
+        "title":  "Create: Enchantable Machinery",
+        "version":  "3.6.0+mc1.21.1-neoforge",
+        "type":  "release",
+        "date":  "2026-03-16",
+        "by":  "mods.txt",
+        "client":  "required",
+        "server":  "required",
+        "filename":  "createenchantablemachinery-3.6.0+mc1.21.1-neoforge.jar",
+        "url":  "https://cdn.modrinth.com/data/eqrvp4NK/versions/Cw5k6c0a/createenchantablemachinery-3.6.0%2Bmc1.21.1-neoforge.jar",
+        "size":  575739,
+        "sha1":  "ed9a5cf654235f54a3c5aced27ac654d5258e393",
+        "sha512":  "1dda17f32d92b92ac2e953f7cc28efd6be4d627ca85f4639654bbc3acdc9c879bf0c1fc2f66e0956874d6e21928c1556df1630ee2243d67683e1eefe26312fc7"
+    },
+    {
         "slug":  "create-enchantment-industry",
         "id":  "JWGBpFUP",
         "title":  "Create: Enchantment Industry",
@@ -832,6 +864,22 @@
         "sha512":  "8d74ed2130cc8b5b07b71378abb645f2e6326580b5f3a8ceb5ab3ae7be8a80d17b2e9afb302b82173d572f65e415696786de58676968c818879731404e23806e"
     },
     {
+        "slug":  "enchanting-infuser",
+        "id":  "ePv85y52",
+        "title":  "Enchanting Infuser",
+        "version":  "v21.1.4-1.21.1-NeoForge",
+        "type":  "release",
+        "date":  "2026-03-30",
+        "by":  "mods.txt",
+        "client":  "required",
+        "server":  "required",
+        "filename":  "EnchantingInfuser-v21.1.4-1.21.1-NeoForge.jar",
+        "url":  "https://cdn.modrinth.com/data/ePv85y52/versions/AoOYPAOZ/EnchantingInfuser-v21.1.4-1.21.1-NeoForge.jar",
+        "size":  200056,
+        "sha1":  "62bfa1cf50abeb3034cd4477e6c995e16ab7965c",
+        "sha512":  "2f99f87e8ebfbbb19aeb3e92844e24cb0d6f88c5aadc146779963a1a3276f1212debfd7461c740f313991ee2fcfc5046f1199fc7611976d618c5b204ce60e295"
+    },
+    {
         "slug":  "entityculling",
         "id":  "NNAgCjsB",
         "title":  "Entity Culling",
@@ -846,6 +894,38 @@
         "size":  1526850,
         "sha1":  "70b0e98f8f44c7b2d00d9249a2c88b07ae2cf604",
         "sha512":  "4cf3d3ff4ff604d40ad8695dbcda02c1bf1663a0674747f34182c2d7a06f3bcafd47719a9a434b0166f9035163037d7bac27ba5ab99003c84e5cb911d08e5e2f"
+    },
+    {
+        "slug":  "euphoria-patches",
+        "id":  "4H6sumDB",
+        "title":  "Euphoria Patches",
+        "version":  "1.11.8-r5.10.1-neoforge",
+        "type":  "release",
+        "date":  "2026-12-21",
+        "by":  "mods.txt",
+        "client":  "required",
+        "server":  "unsupported",
+        "filename":  "EuphoriaPatcher-1.11.8-r5.10.1-neoforge.jar",
+        "url":  "https://cdn.modrinth.com/data/4H6sumDB/versions/F4NUkycu/EuphoriaPatcher-1.11.8-r5.10.1-neoforge.jar",
+        "size":  4079786,
+        "sha1":  "7e555724a00d47d7ded9e0dc2a20ef25b0e644e1",
+        "sha512":  "d68e76e2e49288b7661efb2c75900774d40652fe1deec4a1ac5bb24694479dbc7025af49cf432542408fdb69b45a46f252971786102506213d3e4844b9b7da03"
+    },
+    {
+        "slug":  "extended-beacon-range",
+        "id":  "jlljFuzm",
+        "title":  "Extended Beacon Range",
+        "version":  "2.0.0-mc1.21.1",
+        "type":  "release",
+        "date":  "2026-07-25",
+        "by":  "mods.txt",
+        "client":  "optional",
+        "server":  "required",
+        "filename":  "extendedbeaconrange-neoforge-1.21.1-2.0.0.jar",
+        "url":  "https://cdn.modrinth.com/data/jlljFuzm/versions/rqb5q7Cz/extendedbeaconrange-neoforge-1.21.1-2.0.0.jar",
+        "size":  32711,
+        "sha1":  "8260c5a0a469e78f22974b0b036b3621fd792b1f",
+        "sha512":  "50223a188efbc89660696310ece8c288450a93410bf202801440fbd249ed9916030dceb16146015e40195f137d1f8abfe17ab8937cb8f7696d615ef50f5ec0a5"
     },
     {
         "slug":  "farmers-delight",
@@ -1102,6 +1182,22 @@
         "size":  1080204,
         "sha1":  "a4ec41e9fd8017eda3782b25eaaa7fc9dac30555",
         "sha512":  "08bd34166d4c66035d3d55508f9acd118295437499d47ab7c840971c64ec5c08cff8c1433a91ead5c89b5fa51b73169c2025a67c2d235a43caeb37c50b12e9fb"
+    },
+    {
+        "slug":  "kotlin-for-forge",
+        "id":  "ordsPcFz",
+        "title":  "Kotlin for Forge",
+        "version":  "5.14.0",
+        "type":  "release",
+        "date":  "2026-12-27",
+        "by":  "create-enchantable-machinery",
+        "client":  "optional",
+        "server":  "optional",
+        "filename":  "kotlinforforge-5.14.0-all.jar",
+        "url":  "https://cdn.modrinth.com/data/ordsPcFz/versions/v0NdfFtE/kotlinforforge-5.14.0-all.jar",
+        "size":  7545646,
+        "sha1":  "85b436c4fcbb72515ead36e164afae7f92411216",
+        "sha512":  "d57d343ec737e4f2eef21a5e06a946b68c5694db4bc379f39e241a153ef134bb1d40c5871a0ba5e6379cde9dc8b5993945092807503fd22a21c9c3036c47f913"
     },
     {
         "slug":  "liteminer",
@@ -1456,6 +1552,22 @@
         "sha512":  "4bb66bcac82fede4053f94bedb6e898bd23f236587c7898b0d8ed4c88e09da8ecf2d76ed58e838207c513d8b1ca30783971ff140f5b0fab7bf368ce39166877a"
     },
     {
+        "slug":  "not-enough-animations",
+        "id":  "MPCX6s5C",
+        "title":  "Not Enough Animations",
+        "version":  "1.12.8",
+        "type":  "release",
+        "date":  "2026-12-09",
+        "by":  "mods.txt",
+        "client":  "required",
+        "server":  "unsupported",
+        "filename":  "notenoughanimations-neoforge-1.12.8-mc1.21.1.jar",
+        "url":  "https://cdn.modrinth.com/data/MPCX6s5C/versions/wu7rqD9A/notenoughanimations-neoforge-1.12.8-mc1.21.1.jar",
+        "size":  1870785,
+        "sha1":  "b361827eaa73bb3224f7e468204366cc89cc6428",
+        "sha512":  "09b2e54c9b00a96ea9a781e74062209bc000651f3463a6a139e66f7400cb6ffa28d9c64c4e991f7cc89418adfbcfe4cf6d9c1d76f7efae5d1d84328a8405cb5d"
+    },
+    {
         "slug":  "nullscape",
         "id":  "LPjGiSO4",
         "title":  "Nullscape",
@@ -1488,6 +1600,22 @@
         "sha512":  "1de316399d9bc4804af443ddb31952527ae038e7b70d23c5afe35cc054703fbb65d40c2b0ae1d6ad5bb5401d9743cab1285b0aeaeb4d1fd2bf92246f0bda6370"
     },
     {
+        "slug":  "particular-reforged",
+        "id":  "pYFUU6cq",
+        "title":  "Particular â¨ Reforged",
+        "version":  "1.6.3",
+        "type":  "release",
+        "date":  "2026-12-18",
+        "by":  "mods.txt",
+        "client":  "required",
+        "server":  "unsupported",
+        "filename":  "particular-1.21.1-NeoForge-1.6.3.jar",
+        "url":  "https://cdn.modrinth.com/data/pYFUU6cq/versions/uxteaTuj/particular-1.21.1-NeoForge-1.6.3.jar",
+        "size":  408066,
+        "sha1":  "969f211007ccf9474a3e148aefb6b1df4f178e8b",
+        "sha512":  "60b112536c1805fc489ccbe26cc8b7fe9f760149cbb013dd4168f61c185c2c28feef8e1dec6b4d2c3740a3906fe0c49e9bf7cc7cc00f33ad0b2f262953c24f25"
+    },
+    {
         "slug":  "placebo",
         "id":  "tCkE8p2N",
         "title":  "Placebo",
@@ -1518,6 +1646,22 @@
         "size":  2000706,
         "sha1":  "ebaa4a6ed8ccfb7fc495be03207d45f4ea4311e7",
         "sha512":  "cf6683acf1e18e4fe84f65ce53b420140f78ebf7a3bdd8eb96ad3177778b75061d87cfa28b81e1ac72615388fabe0c396710dc7baf163e94ff6fe038950ae215"
+    },
+    {
+        "slug":  "puzzles-lib",
+        "id":  "QAGBst4M",
+        "title":  "Puzzles Lib",
+        "version":  "21.1.66",
+        "type":  "release",
+        "date":  "2026-10-26",
+        "by":  "enchanting-infuser",
+        "client":  "optional",
+        "server":  "optional",
+        "filename":  "puzzleslib-v21.1.66-mc1.21.1+neoforge.jar",
+        "url":  "https://cdn.modrinth.com/data/QAGBst4M/versions/kmN5PWk9/puzzleslib-v21.1.66-mc1.21.1%2Bneoforge.jar",
+        "size":  1451120,
+        "sha1":  "fd584167f1277aef5411a98a22390c65cabe6e07",
+        "sha512":  "d265016586d39d7e0ac63b064fcad6fd64df79ce885ae81aa1d7a51ba32b4c6849c4b3021b563667eb392599512fe193adfa52b40d99a101ab411dd0b5c5d484"
     },
     {
         "slug":  "rechiseled",
@@ -1806,6 +1950,22 @@
         "size":  13949454,
         "sha1":  "7bc1443114a509957e685eaddff7feef46961e29",
         "sha512":  "ae6b26b7ab2604c465e1ed167faffd946adf12a8c347cd8d8e489f79997fa9dd4b31d1663743f07e42f8cd0b93a717f2915a2dad3ad50ea4a63e40b64460854f"
+    },
+    {
+        "slug":  "swinging-lanterns",
+        "id":  "3IOcW74j",
+        "title":  "Swinging Lanterns \u0026 More",
+        "version":  "1.21.1-2.3.0",
+        "type":  "release",
+        "date":  "2026-12-29",
+        "by":  "mods.txt",
+        "client":  "required",
+        "server":  "unsupported",
+        "filename":  "swinginglanterns-neoforge-1.21.1-2.3.0.jar",
+        "url":  "https://cdn.modrinth.com/data/3IOcW74j/versions/LE4LeSlR/swinginglanterns-neoforge-1.21.1-2.3.0.jar",
+        "size":  2396266,
+        "sha1":  "f10b2866c1e09d22818d1d9bd2dcf4bae8990ea0",
+        "sha512":  "6f4fabd378a11e18f741f1c09d8dd3e0f2463f9d76bf6cbb4b0148cb86e20048c93c8b1bb5b14688dd1fe38e5743bf35fab93e8a676d9533e93932b56c7c7b5a"
     },
     {
         "slug":  "tectonic",

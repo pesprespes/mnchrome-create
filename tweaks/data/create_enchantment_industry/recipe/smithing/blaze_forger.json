@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": { "item": "create_dragons_plus:blaze_upgrade_smithing_template" },
+  "base": { "item": "create:blaze_burner" },
+  "addition": { "item": "minecraft:netherite_block" },
+  "result": { "id": "create_enchantment_industry:blaze_forger", "count": 1 }
+}

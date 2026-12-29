@@ -32,8 +32,9 @@ foreach ($m in (ConvertFrom-Json ([IO.File]::ReadAllText("$PSScriptRoot\lock.jso
     Add-IndexFile "mods/$($m.slug).pw.toml" 'metafile = true'
 }
 Get-ChildItem "$root\dist\mnchrome-*.jar" | ForEach-Object { Copy-Item $_.FullName "$out\mods\"; Add-IndexFile "mods/$($_.Name)" }
-# preserve = keep the player's own changes once the file exists
-Get-ChildItem "$root\config" -File | ForEach-Object { Copy-Item $_.FullName "$out\config\"; Add-IndexFile "config/$($_.Name)" 'preserve = true' }
+# preserve = keep the player's own changes once the file exists; files in $forced hold pack balance and are overwritten when they change
+$forced = @('create_enchantment_industry-server.toml')
+Get-ChildItem "$root\config" -File | ForEach-Object { Copy-Item $_.FullName "$out\config\"; if ($_.Name -in $forced) { Add-IndexFile "config/$($_.Name)" } else { Add-IndexFile "config/$($_.Name)" 'preserve = true' } }
 
 [IO.File]::WriteAllText("$out\index.toml", $index.ToString(), $utf8)
 $pack = @(
