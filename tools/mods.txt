@@ -194,3 +194,7 @@ moreculling
 kerria-opt
 fastsuite
 fast-paintings
+
+# --- Rozsireni 0.9.8
+curios   # sloty navic: batoh, bryle od Create, artefakty
+elytra-slot   # elytry spolu s brnenim
