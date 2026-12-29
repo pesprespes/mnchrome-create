@@ -51,6 +51,11 @@ hash = "a14aa30b199bcc4fb3b382327be7cabb22ce03d8e780f68c3b8307136f0589d7"
 metafile = true
 
 [[files]]
+file = "mods/badoptimizations.pw.toml"
+hash = "b6ded3d1fd7a2685f65ab5ffb8af22d79f44161344cd339952b4ef6a76cc935c"
+metafile = true
+
+[[files]]
 file = "mods/balm.pw.toml"
 hash = "a680f13dea4ffe89f04607877ea30ed670097500ca16ecbfaa72af8b4f547ea7"
 metafile = true
@@ -73,6 +78,11 @@ metafile = true
 [[files]]
 file = "mods/bocchud.pw.toml"
 hash = "60fdfdb796c24a047c7283042fb51d0c3937a4ba745c2353cf9a5f73ed24eca5"
+metafile = true
+
+[[files]]
+file = "mods/colorwheel.pw.toml"
+hash = "8c41ec59a14ea99db89ea187dd3b93d71007a092c446080b1b2c35bf01a1dc0a"
 metafile = true
 
 [[files]]
@@ -201,8 +211,23 @@ hash = "9632e3a695f69473d879e285e46007fd5037cb5abc8db02a8bec79689864d0fc"
 metafile = true
 
 [[files]]
+file = "mods/createlazytick.pw.toml"
+hash = "23367b91fd00e4c0cdc75bfd5753135985d608da672a24b2bfa8071a90311ffd"
+metafile = true
+
+[[files]]
+file = "mods/create-nowheel.pw.toml"
+hash = "b5c4217d430af59d3243e8717ad09398864b726272e1ded301f182604d704a45"
+metafile = true
+
+[[files]]
 file = "mods/create-power-loader.pw.toml"
 hash = "d1a7402cc94a8a857d380f68bb9a19d8981a2b3223068a53d9054e97232f4167"
+metafile = true
+
+[[files]]
+file = "mods/create-smart-bounds.pw.toml"
+hash = "14eb7272af04fb3d4a3a5cd93455e245a40e438c9e7fb1b762c8bfda6d8b5576"
 metafile = true
 
 [[files]]
@@ -461,6 +486,11 @@ hash = "f7758221468760a7d22b31f97e822f5a66fa1fa21d2c8b4b3bb21ca01faff3cd"
 metafile = true
 
 [[files]]
+file = "mods/resourceful-config.pw.toml"
+hash = "27721caca5a03b743bf25888e1d984142948069dace31453f103f94f7f24d2ce"
+metafile = true
+
+[[files]]
 file = "mods/resourceful-lib.pw.toml"
 hash = "c0b066684294c33972d562e0cb08ea17b2d31bcf86cd1d6c63b8e968f0eac7a2"
 metafile = true
@@ -507,7 +537,12 @@ metafile = true
 
 [[files]]
 file = "mods/ssrd.pw.toml"
-hash = "95d17691e0f204a163e0735ee82542359037a14a2d540a722007c9afc70cfc57"
+hash = "167e5e7579e0df1665be0ede62504780672e73570e498b6675e7b476207aa8f6"
+metafile = true
+
+[[files]]
+file = "mods/structure-layout-optimizer.pw.toml"
+hash = "6ac3526951f73f981adca0948c49ca197cc65a313539c346c6ce43b4b49c694b"
 metafile = true
 
 [[files]]
@@ -578,6 +613,11 @@ metafile = true
 [[files]]
 file = "mods/yungs-better-strongholds.pw.toml"
 hash = "03084966c05070b5c4b17cd89234f3c0d813940a2d76b405a6699deac10a0ab8"
+metafile = true
+
+[[files]]
+file = "mods/zfastnoise.pw.toml"
+hash = "b24c213b8727e80ca559670e97971c735c4dc4be1d1a4bd637c41450e7654c1e"
 metafile = true
 
 [[files]]

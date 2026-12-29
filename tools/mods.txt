@@ -90,6 +90,13 @@ modernfix
 entityculling
 immediatelyfast
 distanthorizons
+colorwheel   # Create + Iris shadery
+create-nowheel
+create-smart-bounds
+createlazytick
+structure-layout-optimizer
+zfastnoise
+badoptimizations
 
 # --- Vybava a cile
 advanced-netherite

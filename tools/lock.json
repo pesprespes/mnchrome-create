@@ -160,6 +160,22 @@
         "sha512":  "29d2ee1b146d91047bc265a4902d43c20a825005921aeb9c7c4e96be0ae880b1bc842ca5e2b9c607dc46bede744ab023dc5ba8876ac8892f06d3550637819349"
     },
     {
+        "slug":  "badoptimizations",
+        "id":  "g96Z4WVZ",
+        "title":  "BadOptimizations",
+        "version":  "3.0.3",
+        "type":  "release",
+        "date":  "2026-12-29",
+        "by":  "mods.txt",
+        "client":  "required",
+        "server":  "unsupported",
+        "filename":  "BadOptimizations-3.0.3-1.20.6-1.21.8.jar",
+        "url":  "https://cdn.modrinth.com/data/g96Z4WVZ/versions/W4WjnUi6/BadOptimizations-3.0.3-1.20.6-1.21.8.jar",
+        "size":  122628,
+        "sha1":  "a0ed1398f7b6a276635bfdccdebc46789c28e9fb",
+        "sha512":  "db597c8c0e33bc01b2bc5af5dfc6398fccc2ff1b63fe0c542f4a083e4a411a81c529b99e76f99f72a6fd6ea6842a0821764f657c983c999819844f0879b90687"
+    },
+    {
         "slug":  "balm",
         "id":  "MBAkmtvl",
         "title":  "Balm",
@@ -238,6 +254,22 @@
         "size":  921351,
         "sha1":  "2191c8a8a763e1d22af78226a4027ac5c3676a5e",
         "sha512":  "1fa17cb3b01bb205f38b42c10c30ac5d941d8bd4630e03ce89467fded748086434229ac715ce2258bb4033140547cb678d53f5a2082875026bfaff4b12250e16"
+    },
+    {
+        "slug":  "colorwheel",
+        "id":  "BzHgFoGz",
+        "title":  "Colorwheel",
+        "version":  "1.3.3+mc1.21.1",
+        "type":  "release",
+        "date":  "2026-12-05",
+        "by":  "mods.txt",
+        "client":  "required",
+        "server":  "unsupported",
+        "filename":  "colorwheel-neoforge-1.3.3+mc1.21.1.jar",
+        "url":  "https://cdn.modrinth.com/data/BzHgFoGz/versions/jDPIQMH7/colorwheel-neoforge-1.3.3%2Bmc1.21.1.jar",
+        "size":  514652,
+        "sha1":  "e23a8b2ca78420b438d48a945c9e9e5ae4351f65",
+        "sha512":  "b22e65aba7146c37849675f05830882b7b2bceb1e95f4c36b07b5f157141fbae3499bcf62b2ed681c7e6164b16ccef1ca88f03444727f5aa606d1faf87e99372"
     },
     {
         "slug":  "copycats",
@@ -640,6 +672,38 @@
         "sha512":  "16bd3dcd82159d6793bd9cc24dcb911b90e838c67f781581afea8c6af21f53106ac54de7f2dffe1a8576cf8908e68658538a1c76d3c44691109a24bc60460436"
     },
     {
+        "slug":  "createlazytick",
+        "id":  "Z0d7hFh4",
+        "title":  "Create: LazyTick",
+        "version":  "1.21.1-2.7.36-6.0.10",
+        "type":  "release",
+        "date":  "2026-12-06",
+        "by":  "mods.txt",
+        "client":  "required",
+        "server":  "required",
+        "filename":  "CreateLazyTick-2.7.36-6.0.10-neoforge-1.21.1.jar",
+        "url":  "https://cdn.modrinth.com/data/Z0d7hFh4/versions/SKKe0Z1S/CreateLazyTick-2.7.36-6.0.10-neoforge-1.21.1.jar",
+        "size":  504211,
+        "sha1":  "67ad3b5766c8965804cd2fcf5b3ee3fe1f1b537d",
+        "sha512":  "951e496966c416f27a576d2fd642ce915fd31a3bd6ed8a8df08bc145e9f72db496cd3143d0db15e79d69083fed4c5629e5d1758307df64e022b5fe71161d255f"
+    },
+    {
+        "slug":  "create-nowheel",
+        "id":  "c47YxuuI",
+        "title":  "Create: Nowheel",
+        "version":  "2.1.1+1.21.1neoforge",
+        "type":  "release",
+        "date":  "2026-09-21",
+        "by":  "mods.txt",
+        "client":  "required",
+        "server":  "unsupported",
+        "filename":  "nowheel-2.1.1+1.21.1neoforge.jar",
+        "url":  "https://cdn.modrinth.com/data/c47YxuuI/versions/3NKOvEei/nowheel-2.1.1%2B1.21.1neoforge.jar",
+        "size":  86568,
+        "sha1":  "83c6885a3e980ffbd458e89b6e5bcceb410e6840",
+        "sha512":  "87e71aa5c7db450c4f42242922cf192537be99ff041ae8c959c219938ddebc06455858693afe9a536c8d7fcfd6fda136a8d0f017c050e4f27d04350b7cb43956"
+    },
+    {
         "slug":  "create-power-loader",
         "id":  "wPQ6GgFE",
         "title":  "Create: Power Loader",
@@ -654,6 +718,22 @@
         "size":  442369,
         "sha1":  "5bd3ecef6fc66985e6fdf416706c98fb774ba03d",
         "sha512":  "e4f06cfe79eafa538a2edf45d0b173051475f2a20d6c2352668f6980f4433078f2cdd8ffdd047984c30dfd903142ea37eadde48ff71a3892f18154662f20eb57"
+    },
+    {
+        "slug":  "create-smart-bounds",
+        "id":  "kSok4DxT",
+        "title":  "Create Smart Bounds",
+        "version":  "1.1.0",
+        "type":  "release",
+        "date":  "2026-11-30",
+        "by":  "mods.txt",
+        "client":  "required",
+        "server":  "unsupported",
+        "filename":  "smart_bounds-1.1.0.jar",
+        "url":  "https://cdn.modrinth.com/data/kSok4DxT/versions/7hxjQATG/smart_bounds-1.1.0.jar",
+        "size":  132904,
+        "sha1":  "315a85b3996c9bff38ae974ff79164b3f60d0881",
+        "sha512":  "1376bb34aa16ec703b9dbc0f8e819387696bc91703522a176b8bd0f2e40f9ac4aec4d0937ace5144db338075f3c7734428972aae4e26295195c269d05a2af485"
     },
     {
         "slug":  "create-steam-n-rails",
@@ -1472,6 +1552,22 @@
         "sha512":  "ca77dea4dd3276105176578855b0ffd9f48256bed58701a86171b05db1116a29592871ca7d6d5acc9a023270a45654feb4ab7153026eb751d567e7bf892ca560"
     },
     {
+        "slug":  "resourceful-config",
+        "id":  "M1953qlQ",
+        "title":  "Resourceful Config",
+        "version":  "3.0.11",
+        "type":  "release",
+        "date":  "2025-04-26",
+        "by":  "structure-layout-optimizer",
+        "client":  "optional",
+        "server":  "optional",
+        "filename":  "resourcefulconfig-neoforge-1.21-3.0.11.jar",
+        "url":  "https://cdn.modrinth.com/data/M1953qlQ/versions/lSbyRD6v/resourcefulconfig-neoforge-1.21-3.0.11.jar",
+        "size":  341009,
+        "sha1":  "6bf2b6ea9c071c00a2abcdc552667fb6f7d21031",
+        "sha512":  "8e4ccc37732b3f5190e7e98df34dbc1339fe614494fcabf1aeaeab9ad8e5993522964b51be31882000c08c48a6d0096b5458364415bb81f2b2b775a7daf2eb87"
+    },
+    {
         "slug":  "resourceful-lib",
         "id":  "G1hIVOrD",
         "title":  "Resourceful Lib",
@@ -1619,17 +1715,33 @@
         "slug":  "ssrd",
         "id":  "fJ183v3D",
         "title":  "Separate Sable Render Distance (Create Aeronautics Addon)",
-        "version":  "2.1.2",
+        "version":  "2.1.3",
         "type":  "release",
-        "date":  "2026-12-26",
+        "date":  "2026-12-28",
         "by":  "mods.txt",
         "client":  "required",
         "server":  "required",
-        "filename":  "SSRD-2.1.2-1.21.1.jar",
-        "url":  "https://cdn.modrinth.com/data/fJ183v3D/versions/4xMI2jhY/SSRD-2.1.2-1.21.1.jar",
-        "size":  139564,
-        "sha1":  "ce668af89be2438c652082898f31ca9039f498bc",
-        "sha512":  "e42897bedfd43d7c3545aeda1b69da3ebdc11aa33d28415400506c38016b170acaac546f063297a64c3ccf1fe0cd22bc22c9f06fe9fb0de163a6a188611ca252"
+        "filename":  "SSRD-2.1.3-1.21.1.jar",
+        "url":  "https://cdn.modrinth.com/data/fJ183v3D/versions/tcD1DJlf/SSRD-2.1.3-1.21.1.jar",
+        "size":  139346,
+        "sha1":  "33069983cd2dd0637ec98e3f01e0999c45aba6e8",
+        "sha512":  "0409e0b555cb04a2a52e214743a88c772dd1291fabc99d07b03828cecec7b1f5b1d146d9538afba8af757290e79381163f347f37ac4aa550e8b30127ac3c2aa8"
+    },
+    {
+        "slug":  "structure-layout-optimizer",
+        "id":  "ayPU0OHc",
+        "title":  "Structure Layout Optimizer",
+        "version":  "1.0.14+1.21.1-neoforge",
+        "type":  "release",
+        "date":  "2026-12-19",
+        "by":  "mods.txt",
+        "client":  "unsupported",
+        "server":  "required",
+        "filename":  "structure_layout_optimizer-neoforge-1.0.14.jar",
+        "url":  "https://cdn.modrinth.com/data/ayPU0OHc/versions/aLLYkEeX/structure_layout_optimizer-neoforge-1.0.14.jar",
+        "size":  94978,
+        "sha1":  "b674b1e8828851e54a364eee542161448e4aa494",
+        "sha512":  "f55c7f7fd20beb6bf6988f8192e328a5599eca236f484f212149aa6671042930ac6781b65d257bcbecfae5e394e1814dbb32f461dbea19c108849ff675e3cb0c"
     },
     {
         "slug":  "strut-your-stuff",
@@ -1854,5 +1966,21 @@
         "size":  461244,
         "sha1":  "5d06a5850af7c577612d4592706a8e156bbe1cbf",
         "sha512":  "385d67e07f2c67af5ea387d92d92949d8f671e8f99204457b6396dbe987ac3b14c2bff765df5fcbaa68016604f82a1fc6ec5a69c012ca22ad088d1a7c9bc135d"
+    },
+    {
+        "slug":  "zfastnoise",
+        "id":  "OnlVIpq5",
+        "title":  "Fast Noise",
+        "version":  "1.0.13+1.21.1+neoforge",
+        "type":  "release",
+        "date":  "2026-07-08",
+        "by":  "mods.txt",
+        "client":  "unsupported",
+        "server":  "required",
+        "filename":  "zfastnoise-1.0.13+1.21.1+neoforge.jar",
+        "url":  "https://cdn.modrinth.com/data/OnlVIpq5/versions/9vSFkDAr/zfastnoise-1.0.13%2B1.21.1%2Bneoforge.jar",
+        "size":  39526,
+        "sha1":  "7b9f0b4d62a6e30505f8e64ebb58dfd2dc46c81e",
+        "sha512":  "23c50dc3d75da96d87b065381e32a979528017f872d056bf1cb012e085122734ab218ea8af7b5570403d83c88ebfb53296969af47198fdb637058753d3974278"
     }
 ]
