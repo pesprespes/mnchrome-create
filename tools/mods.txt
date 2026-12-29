@@ -60,11 +60,8 @@ apothic-spawners
 super-bosses
 
 # --- Generace sveta
-terralith
-tectonic
-biomes-o-plenty
+tectonic   # jen tvar terenu, biomy zustavaji vanilla
 sparsestructures   # config/sparse-structures.json5
-nullscape
 mns-moogs-nether-structures
 moogs-voyager-structures
 yungs-better-dungeons
