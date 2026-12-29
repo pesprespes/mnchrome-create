@@ -1,5 +1,5 @@
 # Builds dist/MNCHROME-CREATE-<version>.mrpack from tools/lock.json + spawner-treasure/ + goals/ + tweaks/ + treasure/
-param([string]$Version = '0.8.0', [string]$NeoForge = '21.1.269')
+param([string]$Version = '0.9.0', [string]$NeoForge = '21.1.269')
 $ErrorActionPreference = 'Stop'
 Add-Type -AssemblyName System.IO.Compression, System.IO.Compression.FileSystem
 $root = Split-Path $PSScriptRoot
@@ -33,7 +33,7 @@ function Add-TreasureLoot($zip) {
 
 # 1) data-only mods copied as they are (zip entries need forward slashes)
 $local = @()
-foreach ($m in @(@('spawner-treasure', 'mnchrome-spawners-1.0.0.jar'), @('tweaks', 'mnchrome-tweaks-1.3.0.jar'))) {
+foreach ($m in @(@('spawner-treasure', 'mnchrome-spawners-1.0.0.jar'), @('tweaks', 'mnchrome-tweaks-1.4.0.jar'))) {
     $src = "$root\$($m[0])"; $jar = "$dist\$($m[1])"; $local += $jar
     $fs = [IO.File]::Create($jar); $zip = New-Object IO.Compression.ZipArchive($fs, 'Create')
     Get-ChildItem $src -Recurse -File | ForEach-Object {
@@ -76,6 +76,16 @@ $files = @($lock | ForEach-Object {
         fileSize = $_.size
     }
 })
+# global datapacks (tools/datapacks.json), downloaded from Modrinth like the mods
+$files += @((ConvertFrom-Json ([IO.File]::ReadAllText("$PSScriptRoot\datapacks.json"))) | ForEach-Object {
+    [ordered]@{
+        path = "$($_.folder)/$($_.filename)"
+        hashes = [ordered]@{ sha1 = $_.sha1; sha512 = $_.sha512 }
+        env = [ordered]@{ client = 'required'; server = 'required' }
+        downloads = @($_.url)
+        fileSize = $_.size
+    }
+})
 $index = [ordered]@{
     formatVersion = 1; game = 'minecraft'; versionId = $Version; name = 'MNCHROME CREATE'
     summary = 'Create + Aeronautics, zoo, building, treasure mining and boss mobs'
@@ -88,4 +98,4 @@ Add-ZipBytes $zip 'modrinth.index.json' ($utf8.GetBytes((ConvertTo-Json $index -
 foreach ($l in $local) { Add-ZipBytes $zip "overrides/mods/$(Split-Path $l -Leaf)" ([IO.File]::ReadAllBytes($l)) }
 Get-ChildItem "$root\config" -File | ForEach-Object { Add-ZipBytes $zip "overrides/config/$($_.Name)" ([IO.File]::ReadAllBytes($_.FullName)) }
 $zip.Dispose(); $fs.Dispose()
-"Built $out ($($files.Count) mods + $($local.Count) local)"
+"Built $out ($($lock.Count) mods + $($local.Count) local + $($files.Count - $lock.Count) datapack)"

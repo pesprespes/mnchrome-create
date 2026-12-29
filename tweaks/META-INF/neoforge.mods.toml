@@ -4,9 +4,9 @@ license = "MIT"
 
 [[mods]]
 modId = "mnchrome_tweaks"
-version = "1.3.0"
+version = "1.4.0"
 displayName = "MNCHROME Tweaks"
-description = "Project MMO without item locks, mob scaling and vein mining. Mine Treasure rolls for every block mined by Liteminer. Late-game Blaze Enchanter and Forger. Create loot, stones, oil and hangars matched to biomes."
+description = "Project MMO without item locks, mob scaling and vein mining. Mine Treasure rolls for every block mined by Liteminer. Late-game Blaze Enchanter and Forger. Create loot, stones, oil and hangars matched to biomes. Bigger ore veins. Villages only on flat ground."
 
 [[dependencies.mnchrome_tweaks]]
 modId = "neoforge"
@@ -79,7 +79,7 @@ ordering = "AFTER"
 side = "BOTH"
 
 [[dependencies.mnchrome_tweaks]]
-modId = "terralith"
+modId = "biomesoplenty"
 type = "required"
 versionRange = "[0,)"
 ordering = "AFTER"
@@ -94,6 +94,28 @@ side = "BOTH"
 
 [[dependencies.mnchrome_tweaks]]
 modId = "carryon"
+type = "required"
+versionRange = "[0,)"
+ordering = "AFTER"
+side = "BOTH"
+
+
+[[dependencies.mnchrome_tweaks]]
+modId = "lithostitched"
+type = "required"
+versionRange = "[1.8,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.mnchrome_tweaks]]
+modId = "ctov"
+type = "required"
+versionRange = "[0,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.mnchrome_tweaks]]
+modId = "terralith"
 type = "required"
 versionRange = "[0,)"
 ordering = "AFTER"

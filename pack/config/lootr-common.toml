@@ -1,0 +1,3 @@
+# Poklady z Mine Treasure zustavaji normalni sudy: jsou odmenou toho, kdo je vykopal
+[whitelist]
+	loot_modid_blacklist = ["mt"]

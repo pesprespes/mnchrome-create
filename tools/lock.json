@@ -256,6 +256,22 @@
         "sha512":  "1df21a9eb6aaf3bcd3ae0f3d841f815b972e17a2b00b20dc765796b9dffc7daf30b6d6a4cdb182e5bce7bc8440870206ebfa6beea16e9d96e5226dd0e742f788"
     },
     {
+        "slug":  "biomes-o-plenty",
+        "id":  "HXF82T3G",
+        "title":  "Biomes O\u0027 Plenty",
+        "version":  "21.1.0.15",
+        "type":  "beta",
+        "date":  "2026-12-27",
+        "by":  "mods.txt",
+        "client":  "required",
+        "server":  "required",
+        "filename":  "BiomesOPlenty-neoforge-1.21.1-21.1.0.15.jar",
+        "url":  "https://cdn.modrinth.com/data/HXF82T3G/versions/JNZAHK4D/BiomesOPlenty-neoforge-1.21.1-21.1.0.15.jar",
+        "size":  22339488,
+        "sha1":  "ed925c3d9cad3212747b283511534354f008a9a4",
+        "sha512":  "50ec460801be7f0eed563a4a858e034dc7f92fea8c4de3cf78c910163efb225c8904c607241f11b119c0fd6f4968e891fa95a650335cc850a6566d80add7c66e"
+    },
+    {
         "slug":  "bocchud",
         "id":  "zfPoD7Tm",
         "title":  "BoccHUD",
@@ -270,6 +286,38 @@
         "size":  921351,
         "sha1":  "2191c8a8a763e1d22af78226a4027ac5c3676a5e",
         "sha512":  "1fa17cb3b01bb205f38b42c10c30ac5d941d8bd4630e03ce89467fded748086434229ac715ce2258bb4033140547cb678d53f5a2082875026bfaff4b12250e16"
+    },
+    {
+        "slug":  "bountiful",
+        "id":  "BpwWFOVM",
+        "title":  "Bountiful",
+        "version":  "8.0.0-beta.2",
+        "type":  "beta",
+        "date":  "2026-04-13",
+        "by":  "mods.txt",
+        "client":  "required",
+        "server":  "required",
+        "filename":  "bountiful-neoforge-8.0.0-beta.2.jar",
+        "url":  "https://cdn.modrinth.com/data/BpwWFOVM/versions/swTb6NU9/bountiful-neoforge-8.0.0-beta.2.jar",
+        "size":  721006,
+        "sha1":  "8c1786d2850bd15c3a2dd0f50fccfda09125faa5",
+        "sha512":  "a30c55813348a1f1f2869996e627f7357b9a47de478c477ef02b767d36a33f4ffad8836c60974146d4c6be3e75e42eba9285a84ad95e544c6f0549a12ceb08fb"
+    },
+    {
+        "slug":  "bygone-nether",
+        "id":  "kt3BLgXB",
+        "title":  "Bygone Nether",
+        "version":  "1.4.0",
+        "type":  "release",
+        "date":  "2026-12-12",
+        "by":  "mods.txt",
+        "client":  "required",
+        "server":  "required",
+        "filename":  "bygonenether-1.4.0-1.21.1-neoforge.jar",
+        "url":  "https://cdn.modrinth.com/data/kt3BLgXB/versions/qFsShuNa/bygonenether-1.4.0-1.21.1-neoforge.jar",
+        "size":  9115190,
+        "sha1":  "799c5767138bf7de991281ffb0ca8c6155e80a0a",
+        "sha512":  "924f5f1f1205c06560fd5209912184f2688f86d4d2d2c88c2ba7e59d63f15932da0648eb68dab4c42aedb524b8c289fe7c1ecfab8dbac2547fc23dcc53dc1cef"
     },
     {
         "slug":  "carry-on",
@@ -912,6 +960,22 @@
         "sha512":  "8d74ed2130cc8b5b07b71378abb645f2e6326580b5f3a8ceb5ab3ae7be8a80d17b2e9afb302b82173d572f65e415696786de58676968c818879731404e23806e"
     },
     {
+        "slug":  "emi",
+        "id":  "fRiHVvU7",
+        "title":  "EMI",
+        "version":  "1.1.24+1.21.1+neoforge",
+        "type":  "release",
+        "date":  "2026-05-13",
+        "by":  "mods.txt",
+        "client":  "required",
+        "server":  "optional",
+        "filename":  "emi-1.1.24+1.21.1+neoforge.jar",
+        "url":  "https://cdn.modrinth.com/data/fRiHVvU7/versions/5sIPA1To/emi-1.1.24%2B1.21.1%2Bneoforge.jar",
+        "size":  1111538,
+        "sha1":  "3fd494b37027dfbc7f78414d7cbf251c9eb6738a",
+        "sha512":  "f4c45ed686fe617311d6debadcb6ace5963e66f8cfe0cfed398231f081f87407070efc7a73c8b695d158f1d87a97180737b9107a46771e77df2bc9a7dc715ebd"
+    },
+    {
         "slug":  "enchanting-infuser",
         "id":  "ePv85y52",
         "title":  "Enchanting Infuser",
@@ -1024,6 +1088,22 @@
         "sha512":  "babad424d23c39f196d931f4c63ba0d9f35791f59d5dee03daca3b9c3700430e7677f10a580f1567db6ae93e59fa5bd5b59b73a6d0a160e5a7200f7a15c7bdd0"
     },
     {
+        "slug":  "fragmentum",
+        "id":  "49C5QgTK",
+        "title":  "Fragmentum",
+        "version":  "5.6.0",
+        "type":  "release",
+        "date":  "2026-12-06",
+        "by":  "loot-journal",
+        "client":  "required",
+        "server":  "required",
+        "filename":  "fragmentum-5.6.0+1.21.1-neoforge.jar",
+        "url":  "https://cdn.modrinth.com/data/49C5QgTK/versions/7eF6sqOL/fragmentum-5.6.0%2B1.21.1-neoforge.jar",
+        "size":  8066262,
+        "sha1":  "f45259ce47f103f353420f20d78b863e49cd0ffb",
+        "sha512":  "08705dad6f71a55b6d87dc16894c8400b7c7a8435cd12cd91581360c49d9657ef2b65f67d65380147d6312ed03ce8875c91f70d06caafe4fd7879c9d6d0d29d6"
+    },
+    {
         "slug":  "freecam",
         "id":  "XeEZ3fK2",
         "title":  "Freecam",
@@ -1054,6 +1134,22 @@
         "size":  951992,
         "sha1":  "46c0b55ac3cae1a8355db18a4d319bb682388792",
         "sha512":  "3790399197d7f679724054cc7044b77ed2de0e7bb60ca75817e3aad5b78a4a94effece3321ad24509cd2349ec6be270c13fa7590b2f9c79154f46f621178d872"
+    },
+    {
+        "slug":  "glitchcore",
+        "id":  "s3dmwKy5",
+        "title":  "GlitchCore",
+        "version":  "2.1.0.2",
+        "type":  "beta",
+        "date":  "2026-05-18",
+        "by":  "biomes-o-plenty",
+        "client":  "required",
+        "server":  "required",
+        "filename":  "GlitchCore-neoforge-1.21.1-2.1.0.2.jar",
+        "url":  "https://cdn.modrinth.com/data/s3dmwKy5/versions/S2TfWrZR/GlitchCore-neoforge-1.21.1-2.1.0.2.jar",
+        "size":  90717,
+        "sha1":  "e3d4bb80a06f619be989ab529d0cd4e33e076943",
+        "sha512":  "7a009ed163d03536fdfaee7b37cb1ec3073204dffcb06a683369aa88da8dbc3780b0ac69d466bb32a3ad9394c97b698d0fda676e1b4dd4edfc50ac5aa2283c32"
     },
     {
         "slug":  "gravestone-and-sable-compatibility-patch",
@@ -1216,6 +1312,22 @@
         "sha512":  "ba1534370217b888f4cec4381139029745ff99339fe8b0a787c10d9aa1544d178fa621766a26b01a4ea6503a249e1a3ae20275de5787aa107dff4ac007d9a9e8"
     },
     {
+        "slug":  "kambrik",
+        "id":  "zfbCkvdZ",
+        "title":  "Kambrik",
+        "version":  "8.0.0-beta.2",
+        "type":  "beta",
+        "date":  "2026-04-13",
+        "by":  "mods.txt",
+        "client":  "required",
+        "server":  "required",
+        "filename":  "kambrik-neoforge-8.0.0-beta.2.jar",
+        "url":  "https://cdn.modrinth.com/data/zfbCkvdZ/versions/rCSmCZpX/kambrik-neoforge-8.0.0-beta.2.jar",
+        "size":  436428,
+        "sha1":  "9e41688287925e7a65375d96f32eefca7ab2a821",
+        "sha512":  "c110728232ca6eb63df43c404cc1e9c6c4e1ba22f266de71faa665a2a07efaef2941fae13117a496782747ae3f84b1706fb017a860cc0ff7876077d4f0d91984"
+    },
+    {
         "slug":  "konfig",
         "id":  "pp7kIrlM",
         "title":  "Konfig",
@@ -1294,6 +1406,38 @@
         "size":  1023751,
         "sha1":  "88cdded5b617e19b4d2676948b5550699de23578",
         "sha512":  "6c02b8b269269d5aa84cb03bf824a1b5d52838e806c2fec8727eb4049925592dac9bb65c996858751fbb722f22ac59c4be09860e1f01e8f7b97c95be3faf7a57"
+    },
+    {
+        "slug":  "loot-journal",
+        "id":  "OJ6ZYz5L",
+        "title":  "Loot Journal: Pickup Notifier",
+        "version":  "7.1.0",
+        "type":  "release",
+        "date":  "2026-12-09",
+        "by":  "mods.txt",
+        "client":  "required",
+        "server":  "unsupported",
+        "filename":  "loot_journal-7.1.0+1.21.1-neoforge.jar",
+        "url":  "https://cdn.modrinth.com/data/OJ6ZYz5L/versions/5QsbbVYz/loot_journal-7.1.0%2B1.21.1-neoforge.jar",
+        "size":  589452,
+        "sha1":  "9ee50167f4b99054a14f56ec15a44064e98ab2a2",
+        "sha512":  "dcaed1b8b8d21fffead02be97e7d279bd8bf157172df09198828dbecdd63b541b089ea9da2663c2966f3e8682e3607b74b0d09f97a518bc94998121f9fe63f50"
+    },
+    {
+        "slug":  "lootr",
+        "id":  "EltpO5cN",
+        "title":  "Lootr",
+        "version":  "1.21.1-1.11.38.128",
+        "type":  "release",
+        "date":  "2026-12-19",
+        "by":  "mods.txt",
+        "client":  "required",
+        "server":  "required",
+        "filename":  "lootr-neoforge-1.21.1-1.11.38.128.jar",
+        "url":  "https://cdn.modrinth.com/data/EltpO5cN/versions/ptToQiRD/lootr-neoforge-1.21.1-1.11.38.128.jar",
+        "size":  1177461,
+        "sha1":  "29c6b2b42aa3e6b6fd5df8a9277871185c859fd6",
+        "sha512":  "6e40c6f6fa3e8a82ad018a8bfe39b79b3117d6567d6dd8205780d823dd8af1785d4a5a85137a620c12a37af8fd666d60f4fb27d71717ece44171f62fab97dbc1"
     },
     {
         "slug":  "macaws-bridges",
@@ -1438,6 +1582,22 @@
         "size":  1314767,
         "sha1":  "9f62df832b1d5c9fe1aead873bd65cb8defacac7",
         "sha512":  "b28b0552022ba22a729c917b848d119b84236689b550b99ba1fe11f2353551abcd2d9e23b190689be82376a9b2a47ffc22cdb116f413d6f76a5d19f075a9e78d"
+    },
+    {
+        "slug":  "mes-moogs-end-structures",
+        "id":  "r4PuRGfV",
+        "title":  "MES - Moog\u0027s End Structures",
+        "version":  "2.2.1",
+        "type":  "release",
+        "date":  "2026-12-09",
+        "by":  "mods.txt",
+        "client":  "unsupported",
+        "server":  "required",
+        "filename":  "MoogsEndStructures-universal-1.21-2.2.1.jar",
+        "url":  "https://cdn.modrinth.com/data/r4PuRGfV/versions/dhC9IOqq/MoogsEndStructures-universal-1.21-2.2.1.jar",
+        "size":  3362389,
+        "sha1":  "add5fd8b7d9ddcbf37b3cdc84c818b198843beb7",
+        "sha512":  "a7c8f9ee1e9bd4abb6a3ac8e74b7b23b23a511b4df6e576d742ca3933f93e2ea1d802f1af71ee3a05cd4b9dbb33f54d8d7b07a005463aab0e7231643810b6ee5"
     },
     {
         "slug":  "mezzconfig",
@@ -1808,6 +1968,38 @@
         "sha512":  "3256611d44bb29e496e529adbaa00e9c7afea63b8f78241ee75bc8109d84526e32d92f040affa5491b8d4e5165d3c307474256607fe10545eb7ee130dd31f3eb"
     },
     {
+        "slug":  "seasonhud",
+        "id":  "VNjUn3NA",
+        "title":  "SeasonHud",
+        "version":  "1.21.1-2.0.12",
+        "type":  "release",
+        "date":  "2026-11-13",
+        "by":  "mods.txt",
+        "client":  "required",
+        "server":  "optional",
+        "filename":  "seasonhud-neoforge-1.21.1-2.0.12.jar",
+        "url":  "https://cdn.modrinth.com/data/VNjUn3NA/versions/re5UdGel/seasonhud-neoforge-1.21.1-2.0.12.jar",
+        "size":  222925,
+        "sha1":  "4812994d16ece2b52154b2491da9d74b3b37df01",
+        "sha512":  "00d5c44f814483c73374af43e42b6613277683ad4c7f914775e830db2c8e1287be77d57d75f5d851e5881116a3b5201023ef2ca0eda61d49352f63623facbae3"
+    },
+    {
+        "slug":  "serene-seasons",
+        "id":  "e0bNACJD",
+        "title":  "Serene Seasons",
+        "version":  "10.1.0.9",
+        "type":  "beta",
+        "date":  "2026-09-05",
+        "by":  "mods.txt",
+        "client":  "required",
+        "server":  "required",
+        "filename":  "SereneSeasons-neoforge-1.21.1-10.1.0.9.jar",
+        "url":  "https://cdn.modrinth.com/data/e0bNACJD/versions/pHEgQQUE/SereneSeasons-neoforge-1.21.1-10.1.0.9.jar",
+        "size":  163020,
+        "sha1":  "6b98eb4e64344bb8aba424187ed08bf04e59dccf",
+        "sha512":  "a85209de65af7999b29af850e05ad3a045c208a005ec3a7e4e66a58f1c9d90fda501ba80a6245209a4aad856ee053c21c4f679efe8c02981746e907915e31fe1"
+    },
+    {
         "slug":  "slice-and-dice",
         "id":  "GmjmRQ0A",
         "title":  "Create Slice \u0026 Dice",
@@ -1918,6 +2110,22 @@
         "size":  181937,
         "sha1":  "3fe3d26c5fc786dcc11e30ca725f796c05f16f9f",
         "sha512":  "2674e4b2ac599ad972dc3bdb7cde275d38fbb9c0058b43b086a3176b211f0083b03fdca9ffae897060e1e7296f4cf3a00002ca64d6d49da15dc1a114d469352e"
+    },
+    {
+        "slug":  "sparsestructures",
+        "id":  "qwvI41y9",
+        "title":  "Sparse Structures",
+        "version":  "3.0",
+        "type":  "release",
+        "date":  "2025-04-23",
+        "by":  "mods.txt",
+        "client":  "unsupported",
+        "server":  "required",
+        "filename":  "sparsestructures-neoforge-1.21.1-3.0.jar",
+        "url":  "https://cdn.modrinth.com/data/qwvI41y9/versions/MoJZpi20/sparsestructures-neoforge-1.21.1-3.0.jar",
+        "size":  117743,
+        "sha1":  "daa7235c52c822524e9a4edd8b382a68ec78b1f8",
+        "sha512":  "adef915104fe7a010b7e3305f3bb85c3336cc764fb2b8c6dfec3b749e08d0d0b7d36b6ca470699ec85ba2474d6c726d96a2bb9c1952668202d9dfe0382fbdae9"
     },
     {
         "slug":  "ssrd",
@@ -2048,6 +2256,22 @@
         "sha512":  "e07b9cb54f078b7bf74c925c5cebd6643f0b4c210b8f94474e68659b69468ece7d61432f70eafe7abaa1dfa798e4638aad297987c121dc127588c2623b7f7a81"
     },
     {
+        "slug":  "terrablender",
+        "id":  "kkmrDlKT",
+        "title":  "TerraBlender",
+        "version":  "4.1.0.8",
+        "type":  "beta",
+        "date":  "2025-01-05",
+        "by":  "biomes-o-plenty",
+        "client":  "required",
+        "server":  "required",
+        "filename":  "TerraBlender-neoforge-1.21.1-4.1.0.8.jar",
+        "url":  "https://cdn.modrinth.com/data/kkmrDlKT/versions/6e8GCrLb/TerraBlender-neoforge-1.21.1-4.1.0.8.jar",
+        "size":  120365,
+        "sha1":  "744394d979b422be560babf9df7a6800ede9ac5b",
+        "sha512":  "9d4b2a1be5139c0fb2fad92ed21805b17d9e83b6ea48e637e018bb14063c1823a206390755dbfe8d025c20fd62ac11cdd84db53ddb956dabaeda01bff57bac50"
+    },
+    {
         "slug":  "terralith",
         "id":  "8oi3bsk5",
         "title":  "Terralith",
@@ -2160,6 +2384,22 @@
         "sha512":  "40513bacd13fa9860abcab507b1fc09dc51649af4b615ce466e0ec361557f02d35e6e44bea1cc17cb4120805f862aad01394eb185f46611e7be63dfd97f272df"
     },
     {
+        "slug":  "yungs-better-end-island",
+        "id":  "2BwBOmBQ",
+        "title":  "YUNG\u0027s Better End Island",
+        "version":  "1.21.1-NeoForge-3.1.2",
+        "type":  "release",
+        "date":  "2025-03-13",
+        "by":  "mods.txt",
+        "client":  "unsupported",
+        "server":  "required",
+        "filename":  "YungsBetterEndIsland-1.21.1-NeoForge-3.1.2.jar",
+        "url":  "https://cdn.modrinth.com/data/2BwBOmBQ/versions/I52NZ1qK/YungsBetterEndIsland-1.21.1-NeoForge-3.1.2.jar",
+        "size":  398130,
+        "sha1":  "832f2c17425debe74a9f267f4136f1a0f0221d19",
+        "sha512":  "02923a1a97eb81ec13d69bdc6b7e8b36dfb9e6f1a98adfcf103707ec3afde35831ccd4b210e9b3a9c7662541c38ea593a3d94c12171b4072ea7feafa75c95f96"
+    },
+    {
         "slug":  "yungs-better-mineshafts",
         "id":  "HjmxVlSr",
         "title":  "YUNG\u0027s Better Mineshafts",
@@ -2174,6 +2414,22 @@
         "size":  493967,
         "sha1":  "6a14e1d8201f068ca87ef8333e471c5378955906",
         "sha512":  "8b01b386f53feeaa55f0c62697578b82e00501e45e428b2a68df6bda34efb6a4b3b4e3582abf13fe767ebcb61aef9368186f53c03999958bef38f31c41a7f8b2"
+    },
+    {
+        "slug":  "yungs-better-nether-fortresses",
+        "id":  "Z2mXHnxP",
+        "title":  "YUNG\u0027s Better Nether Fortresses",
+        "version":  "1.21.1-NeoForge-3.1.5",
+        "type":  "release",
+        "date":  "2025-06-02",
+        "by":  "mods.txt",
+        "client":  "unsupported",
+        "server":  "required",
+        "filename":  "YungsBetterNetherFortresses-1.21.1-NeoForge-3.1.5.jar",
+        "url":  "https://cdn.modrinth.com/data/Z2mXHnxP/versions/iopJiJQp/YungsBetterNetherFortresses-1.21.1-NeoForge-3.1.5.jar",
+        "size":  609639,
+        "sha1":  "4061ece2141475227646649046fc14c2da505922",
+        "sha512":  "18b461298d3df1215fa3b4d2c0cb2ef1c7ed76701d8a0bb140277b21923e31abd939f0fd9b400c5bd676d739f1cda31c43b4dc753f9187251542223f3424d336"
     },
     {
         "slug":  "yungs-better-strongholds",

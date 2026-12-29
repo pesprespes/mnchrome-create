@@ -81,8 +81,23 @@ hash = "171a056136678847dff39e5f49ffb7e7ea4d61b40d3afe4db783d0200a122f6b"
 metafile = true
 
 [[files]]
+file = "mods/biomes-o-plenty.pw.toml"
+hash = "97b081b248aa6b5da77afed2108a7b8ca3753efd59b66bfbc0396a911fe53a1f"
+metafile = true
+
+[[files]]
 file = "mods/bocchud.pw.toml"
 hash = "60fdfdb796c24a047c7283042fb51d0c3937a4ba745c2353cf9a5f73ed24eca5"
+metafile = true
+
+[[files]]
+file = "mods/bountiful.pw.toml"
+hash = "ba3b9990bc44bedb8eacbe11b2beffb7457cc6ddd854e78fcaf8d73d8f2578db"
+metafile = true
+
+[[files]]
+file = "mods/bygone-nether.pw.toml"
+hash = "52bb6b81cdd0f343611cac3e937d094ac31d2d72f0f12575bbe4e81612df39d6"
 metafile = true
 
 [[files]]
@@ -286,6 +301,11 @@ hash = "0bdddcb5c48cb5fb1fee738a7dcf0d06bcdaa95c6ec3e2ac85cc87ecad2d26ce"
 metafile = true
 
 [[files]]
+file = "mods/emi.pw.toml"
+hash = "67bb77eae0b644960be3b1074178ceb5d54facbb42f326981b9d94625238a54a"
+metafile = true
+
+[[files]]
 file = "mods/enchanting-infuser.pw.toml"
 hash = "d59b35ab8c8501db71b5c394fbfa9a76d9652171226018af255c886e64e2747f"
 metafile = true
@@ -321,6 +341,11 @@ hash = "24c4a1b6574271181dee4c36fca49fab0cba30e8f5ec6851cb2dc05453bde0b4"
 metafile = true
 
 [[files]]
+file = "mods/fragmentum.pw.toml"
+hash = "54eed6cea4cc28e8859b7b4ed926b88cbf1e156e54af6936379712e5ef3222f9"
+metafile = true
+
+[[files]]
 file = "mods/freecam.pw.toml"
 hash = "184c6768f11e0c33c22c104397ad559c5b9337c709d1d05c8e9c93891dcddaee"
 metafile = true
@@ -328,6 +353,11 @@ metafile = true
 [[files]]
 file = "mods/fusion-connected-textures.pw.toml"
 hash = "b10ee8581376f3ca0cd8f9f9504af763b2a1bd63e863446c757c04a584f079fd"
+metafile = true
+
+[[files]]
+file = "mods/glitchcore.pw.toml"
+hash = "e53646f88aeb6bd54c38db50da972abdac91e83c145a8f974107b0ca103b15bc"
 metafile = true
 
 [[files]]
@@ -381,6 +411,11 @@ hash = "ceae33d762a9e4d3fda14f576fec5d00f93983cbfdee6aef27fe24e009937d78"
 metafile = true
 
 [[files]]
+file = "mods/kambrik.pw.toml"
+hash = "8a5e76693f22343bb2306011ad8018337971256a6f3b25cb03680b1d7d7470c1"
+metafile = true
+
+[[files]]
 file = "mods/konfig.pw.toml"
 hash = "f260144221cd5495f348837cc1c9c5681e0b123b46898502d117fbe2e63dd462"
 metafile = true
@@ -403,6 +438,16 @@ metafile = true
 [[files]]
 file = "mods/lithostitched.pw.toml"
 hash = "c0611d8448bc043f372a008a435e14aa238ba8fca52fd1d79634424576ea9e12"
+metafile = true
+
+[[files]]
+file = "mods/loot-journal.pw.toml"
+hash = "af4b623cd9a4b726cdf80e1c991c67762071df0356fd83c3483d385c12866419"
+metafile = true
+
+[[files]]
+file = "mods/lootr.pw.toml"
+hash = "3007a93d57ed086b0b9edb4e486afd00f35113cb06fda44fea6724afc6074b8c"
 metafile = true
 
 [[files]]
@@ -448,6 +493,11 @@ metafile = true
 [[files]]
 file = "mods/mafglib.pw.toml"
 hash = "2726c6991c3cc6ee3644725fd98759b6d8b2cfd96d0fcb7ad8e266924f741f52"
+metafile = true
+
+[[files]]
+file = "mods/mes-moogs-end-structures.pw.toml"
+hash = "af7b81e327aee4dc4b5f1eea5c3cbf34572bd3771d2cbae980e7b24ec507f7a6"
 metafile = true
 
 [[files]]
@@ -566,6 +616,16 @@ hash = "00838cfa74376ea3a0cf52292d541f6a03f782ed0c2391211b3275a19984566d"
 metafile = true
 
 [[files]]
+file = "mods/seasonhud.pw.toml"
+hash = "2d73bfdcecc5803448fb17590fad0595c7b937a7b8dd283e72ef29f8725fbbec"
+metafile = true
+
+[[files]]
+file = "mods/serene-seasons.pw.toml"
+hash = "bcaac076ac981463ee57b7469430e5fb7ff99f8e2387681e7ac737ca5d22596b"
+metafile = true
+
+[[files]]
 file = "mods/slice-and-dice.pw.toml"
 hash = "3c24accda8011a6a5e04c49c40e39617bb04ab3a549d8f2e8180d3246fddac39"
 metafile = true
@@ -598,6 +658,11 @@ metafile = true
 [[files]]
 file = "mods/sophisticated-storage-create-integration.pw.toml"
 hash = "37cd64ed445dd700ac7c4e3fcbec40d82f7056fb5b01a4c42f8cb342d97c6fbb"
+metafile = true
+
+[[files]]
+file = "mods/sparsestructures.pw.toml"
+hash = "993b4e4970e1a5ef2fe7c6712212f57a84dcf8b31d4b6863540b6395c4f9ce09"
 metafile = true
 
 [[files]]
@@ -641,6 +706,11 @@ hash = "dd46fad79cf33a00123be0a74c73581da72cd98503ef23822a624a08f4b10ff2"
 metafile = true
 
 [[files]]
+file = "mods/terrablender.pw.toml"
+hash = "15962183bec2468058c70e87aa32e902a08489b0f86741088cdc9aa958ba4931"
+metafile = true
+
+[[files]]
 file = "mods/terralith.pw.toml"
 hash = "81c5c05f9ed4c07b9f027ff6c421939bb04e476075091f135d34aaa05af1f950"
 metafile = true
@@ -676,8 +746,18 @@ hash = "1496ffa30020676979e65921b91e583a2fdc77e50001e2ed55f99edf1a0ae880"
 metafile = true
 
 [[files]]
+file = "mods/yungs-better-end-island.pw.toml"
+hash = "03d964cba45be30fbcbef52f89f3953185737f55c8934d12e199b67194c2b368"
+metafile = true
+
+[[files]]
 file = "mods/yungs-better-mineshafts.pw.toml"
 hash = "e839608ebc974e9e7819adc7bf29132ea86fc41b46af540fe0fa39b2007b2439"
+metafile = true
+
+[[files]]
+file = "mods/yungs-better-nether-fortresses.pw.toml"
+hash = "50c1731148d91a4ef05cfc47f759ca8fb3dad254e15ce4ecc5732d6fbfa68637"
 metafile = true
 
 [[files]]
@@ -691,6 +771,11 @@ hash = "b24c213b8727e80ca559670e97971c735c4dc4be1d1a4bd637c41450e7654c1e"
 metafile = true
 
 [[files]]
+file = "moonlight-global-datapacks/typewriter-daycounter.pw.toml"
+hash = "c6581383efbe0a05bf36a7b25cf3ba568d84280184ec839fd83b441054b100c4"
+metafile = true
+
+[[files]]
 file = "mods/mnchrome-goals-1.0.0.jar"
 hash = "0c1ef189544eadd2852042612d4e39ba84986a3fdf06971b2fc835b41dce76af"
 
@@ -699,8 +784,8 @@ file = "mods/mnchrome-spawners-1.0.0.jar"
 hash = "4eeeda006368766addb5086e6eebbb9ddb2c42336a34bf5bc7839935a8ec8c65"
 
 [[files]]
-file = "mods/mnchrome-tweaks-1.3.0.jar"
-hash = "a6fba696e53c4b0ec26449fa0ae2ac187724ecb5df60f1fd0099e1f65107862b"
+file = "mods/mnchrome-tweaks-1.4.0.jar"
+hash = "36ba3e88f802466e08117b934410160d68c3ec15842c77de8e389946d96e7903"
 
 [[files]]
 file = "config/aeronauticswinds-common.toml"
@@ -715,3 +800,13 @@ preserve = true
 [[files]]
 file = "config/create_enchantment_industry-server.toml"
 hash = "6688918af1ea11c310bdecfbb3a669f6695bbbf9a2eb1103159ed60847191c64"
+
+[[files]]
+file = "config/lootr-common.toml"
+hash = "7d5675bb809e6e26b4a65476ff9848678e61a5e1971b03943c6a215efc8a2f11"
+preserve = true
+
+[[files]]
+file = "config/sparsestructures.json5"
+hash = "48158b2adf9c0149b2a9d4b0402b876747df6a31e4020a67343ed4a287567c0f"
+preserve = true

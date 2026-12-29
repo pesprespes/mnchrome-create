@@ -1,1 +1,1 @@
-{ "values": ["minecraft:spawner", "minecraft:trial_spawner", "minecraft:vault"] }
+{ "values": ["minecraft:spawner", "minecraft:trial_spawner", "minecraft:vault", "#lootr:containers"] }

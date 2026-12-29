@@ -31,6 +31,17 @@ foreach ($m in (ConvertFrom-Json ([IO.File]::ReadAllText("$PSScriptRoot\lock.jso
     [IO.File]::WriteAllText("$out\mods\$($m.slug).pw.toml", $t, $utf8)
     Add-IndexFile "mods/$($m.slug).pw.toml" 'metafile = true'
 }
+foreach ($m in (ConvertFrom-Json ([IO.File]::ReadAllText("$PSScriptRoot\datapacks.json")))) {
+    $vid = ($m.url -split '/versions/')[1].Split('/')[0]
+    $t = @(
+        "name = $(ConvertTo-TomlString $m.title)", "filename = $(ConvertTo-TomlString $m.filename)", 'side = "both"', '',
+        '[download]', "url = $(ConvertTo-TomlString $m.url)", 'hash-format = "sha512"', "hash = `"$($m.sha512)`"", '',
+        '[update]', '[update.modrinth]', "mod-id = `"$($m.id)`"", "version = `"$vid`"", ''
+    ) -join "`n"
+    New-Item -ItemType Directory -Force "$out\$($m.folder)" | Out-Null
+    [IO.File]::WriteAllText("$out\$($m.folder)\$($m.slug).pw.toml", $t, $utf8)
+    Add-IndexFile "$($m.folder)/$($m.slug).pw.toml" 'metafile = true'
+}
 # dist keeps jars of older builds: ship only the newest version of each local mod
 Get-ChildItem "$root\dist\mnchrome-*.jar" | Group-Object { $_.BaseName -replace '-[\d.]+$' } | ForEach-Object { $_.Group | Sort-Object { [version]($_.BaseName -replace '^.*-') } | Select-Object -Last 1 } | ForEach-Object { Copy-Item $_.FullName "$out\mods\"; Add-IndexFile "mods/$($_.Name)" }
 # preserve = keep the player's own changes once the file exists; files in $forced hold pack balance and are overwritten when they change

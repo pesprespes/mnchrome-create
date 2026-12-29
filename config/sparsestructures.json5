@@ -1,0 +1,13 @@
+// Spread factor 1 = beze zmeny, 2 = dvakrat dal od sebe. Zmena plati po restartu a jen v novem terenu.
+{
+  "spreadFactor": 1.5,
+  "idBasedSalt": true,
+  "customSpreadFactors": [
+    // vesnice uz omezuje kontrola roviny (tweaks); pevnosti a strongholdy jsou potreba k postupu
+    { "structure": "minecraft:villages", "factor": 1 },
+    { "structure": "minecraft:strongholds", "factor": 1 },
+    { "structure": "minecraft:nether_complexes", "factor": 1 },
+    { "structure": "betterstrongholds:stronghold", "factor": 1 },
+    { "structure": "betterfortresses:fortress", "factor": 1 }
+  ]
+}
