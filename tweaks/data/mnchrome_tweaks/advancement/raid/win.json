@@ -1,0 +1,4 @@
+{
+  "criteria": { "win": { "trigger": "minecraft:hero_of_the_village" } },
+  "rewards": { "experience": 500, "loot": ["mnchrome_tweaks:raid/reward"], "function": "mnchrome_tweaks:raid/win" }
+}

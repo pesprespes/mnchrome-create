@@ -105,8 +105,6 @@ advanced-netherite
 better-advancements
 
 # --- Vesnicane a vesnice
-easy-villagers
-guard-villagers
 create-better-villagers
 ct-overhaul-village
 
@@ -120,7 +118,6 @@ sophisticated-backpacks-create-integration
 project-mmo
 
 # --- Rozsireni 0.4.0
-aeronautics-winds-and-weather   # Create: Atmospherics
 gravestone-mod
 gravestone-and-sable-compatibility-patch
 waystones
@@ -198,3 +195,21 @@ fast-paintings
 # --- Rozsireni 0.9.8
 curios   # sloty navic: batoh, bryle od Create, artefakty
 elytra-slot   # elytry spolu s brnenim
+
+# --- Rozsireni 0.9.9 (misto Easy Villagers)
+trade-cycling   # tlacitko na zmenu nabidky primo v obchode
+infinite-trading   # obchody se nezamykaji
+
+# --- Rozsireni 0.9.9
+create-cyber-goggles
+create-fast-schematic-cannon
+xaeros-minimap-world-map-waystones-compatibility-forge   # waystony na mape; xaeros-maps-x-waystones odmita minimapu 26.2+
+travelers-titles
+animal_feeding_trough
+enchlevel-langpatch   # urovne enchantu nad 10 cislem
+durability-tooltip
+wavey-capes
+sound
+simple-voice-chat   # server potrebuje otevreny UDP port 24454
+the-roads-more-travelled
+better-ping-display

@@ -48,22 +48,6 @@
         "sha512":  "f2ede22f36f535792723f035693c039dd64e7b254cc19ae53310e4446cdc24b618ae63590b688810306a1f3d4ef9166908ac8871b388250ee4f464bac186fd4a"
     },
     {
-        "slug":  "aeronautics-winds-and-weather",
-        "id":  "vh6aSn2S",
-        "title":  "Create: Atmospherics",
-        "version":  "2.1.1",
-        "type":  "release",
-        "date":  "2026-12-25",
-        "by":  "mods.txt",
-        "client":  "required",
-        "server":  "required",
-        "filename":  "create_atmospherics-2.1.1.jar",
-        "url":  "https://cdn.modrinth.com/data/vh6aSn2S/versions/9DYBICB7/create_atmospherics-2.1.1.jar",
-        "size":  14988608,
-        "sha1":  "d3a49526cb551ac7c629c66fad9d8f76c905c4b5",
-        "sha512":  "4a76e8edd5fa1028e90a7c7003dda3990841159eca0c35a02c88754329d9b720dac625067fc41dbfcd2284d98d0c84a352bd7335159c26bf6f5d1deb218a3efc"
-    },
-    {
         "slug":  "amber",
         "id":  "vjGZJDu5",
         "title":  "Amber",
@@ -94,6 +78,22 @@
         "size":  85233801,
         "sha1":  "79d620effc6e99d9158cb9bd3cf6ae965716388a",
         "sha512":  "f423d37e95c82f29c24c1c6983304989f49ed74566aa134f64841062b5621aa0e59bcf40891785d390768f16adc0cf360192eb8d3b1399441b0bafd288525706"
+    },
+    {
+        "slug":  "animal_feeding_trough",
+        "id":  "bRFWnJ87",
+        "title":  "Animal Feeding Trough",
+        "version":  "1.1.2+1.21(.1)-neoforge",
+        "type":  "release",
+        "date":  "2024-09-22",
+        "by":  "mods.txt",
+        "client":  "required",
+        "server":  "required",
+        "filename":  "animal_feeding_trough-1.1.2+1.21-neoforge.jar",
+        "url":  "https://cdn.modrinth.com/data/bRFWnJ87/versions/9u4bmtUp/animal_feeding_trough-1.1.2%2B1.21-neoforge.jar",
+        "size":  229880,
+        "sha1":  "6c29bbeab4b2c174d9f66d6a3e9ef4e136705c5b",
+        "sha512":  "d9d5df677432ae68040ce413c6123e876d77a663ddcdc8bd06ee7d9e4f0b04b67872ce6b639cebc4bbb12259742168820a6a713032e4f1376e98a01f6e23ecb8"
     },
     {
         "slug":  "another-furniture",
@@ -304,6 +304,22 @@
         "sha512":  "1df21a9eb6aaf3bcd3ae0f3d841f815b972e17a2b00b20dc765796b9dffc7daf30b6d6a4cdb182e5bce7bc8440870206ebfa6beea16e9d96e5226dd0e742f788"
     },
     {
+        "slug":  "better-ping-display",
+        "id":  "ZvaHbwoZ",
+        "title":  "Better Ping Display [Forge/NeoForge]",
+        "version":  "1.21.1-1.1",
+        "type":  "release",
+        "date":  "2024-11-25",
+        "by":  "mods.txt",
+        "client":  "required",
+        "server":  "unsupported",
+        "filename":  "BetterPingDisplay-1.21.1-1.1.jar",
+        "url":  "https://cdn.modrinth.com/data/ZvaHbwoZ/versions/AzKubcBR/BetterPingDisplay-1.21.1-1.1.jar",
+        "size":  13871,
+        "sha1":  "66702459c2a87b9943af3347c4df1ae6ff14c897",
+        "sha512":  "301362230f1e66a6725eb20fae106435f2d9561df631a54091956b052f9a2111a230b238dbeb0ae58a5bfa261be43474ab40315e50eebeeacef5a592e2c3bfbb"
+    },
+    {
         "slug":  "blossom-blade",
         "id":  "UMmSTwE0",
         "title":  "Blossom Blade",
@@ -462,6 +478,22 @@
         "size":  18382,
         "sha1":  "fa2576297c7bd12b28aa7070e8141792bd66da4c",
         "sha512":  "314d8d8e640d73041f27e0f3f2cad7aad8b4c77dbd7fb31700ef7760362261f77085eed5289555c725d99c3f47a114e7290cd608f39c9f0f12ef74958463bdcc"
+    },
+    {
+        "slug":  "collective",
+        "id":  "e0M1UDsY",
+        "title":  "Collective",
+        "version":  "1.21.1-9.11-fabric+forge+neo",
+        "type":  "release",
+        "date":  "2026-12-29",
+        "by":  "infinite-trading",
+        "client":  "optional",
+        "server":  "optional",
+        "filename":  "collective-1.21.1-9.11.jar",
+        "url":  "https://cdn.modrinth.com/data/e0M1UDsY/versions/vGwZDl8E/collective-1.21.1-9.11.jar",
+        "size":  1837827,
+        "sha1":  "cdac13ec2086bb827b70b23edd87f9f97c5225d3",
+        "sha512":  "c4204d459899eac3c13f4694a7c88c5a166238a870407e6d4c32dd54a289e3de1de386e8d3a0eb2a13cfa5a2296f20ee2d68ebb85035dbd36f7611d9ef7dcf09"
     },
     {
         "slug":  "colorwheel",
@@ -864,6 +896,22 @@
         "sha512":  "c7aa3c1c35ff7aa232c0627fc9552b845f834c0319c24bf313539bac755c2f3e3a7454f34b7fd6114b7738598b3aaeb0018775914d3bcbc03f68b797060d3fa9"
     },
     {
+        "slug":  "create-cyber-goggles",
+        "id":  "TlQAWQCY",
+        "title":  "Create: Cyber Goggles",
+        "version":  "neoforge-1.21.1-8.12.2",
+        "type":  "release",
+        "date":  "2026-12-27",
+        "by":  "mods.txt",
+        "client":  "required",
+        "server":  "unsupported",
+        "filename":  "create_cyber_goggles-neoforge-1.21.1-8.12.2.jar",
+        "url":  "https://cdn.modrinth.com/data/TlQAWQCY/versions/7RGkKVSt/create_cyber_goggles-neoforge-1.21.1-8.12.2.jar",
+        "size":  1535665,
+        "sha1":  "5fa095ea113a14bae2f67259c7ebd5e0aa5f4355",
+        "sha512":  "e9ca8a6310f2f53875ab3ca16e0ef5d1a614afaf5326991108106ca399accd7607f28cdc40868ffe5640ca6988950a2f9f5ef18030f434fe50607338ba78b58b"
+    },
+    {
         "slug":  "create-deco",
         "id":  "sMvUb4Rb",
         "title":  "Create Deco",
@@ -1006,6 +1054,22 @@
         "size":  1283517,
         "sha1":  "4ad5c181c805a548e15892500b07c0c0f88f0734",
         "sha512":  "16bd3dcd82159d6793bd9cc24dcb911b90e838c67f781581afea8c6af21f53106ac54de7f2dffe1a8576cf8908e68658538a1c76d3c44691109a24bc60460436"
+    },
+    {
+        "slug":  "create-fast-schematic-cannon",
+        "id":  "DebMSCVn",
+        "title":  "Create: FastSchematicCannon",
+        "version":  "1.21.1-2.6.5-neoforge",
+        "type":  "release",
+        "date":  "2026-12-28",
+        "by":  "mods.txt",
+        "client":  "optional",
+        "server":  "optional",
+        "filename":  "CreateFastSchematicCannon-2.6.5-neoforge-1.21.1.jar",
+        "url":  "https://cdn.modrinth.com/data/DebMSCVn/versions/ijjPHGdo/CreateFastSchematicCannon-2.6.5-neoforge-1.21.1.jar",
+        "size":  80933,
+        "sha1":  "250a7938585dc439472f2ec83d9c020de72e72eb",
+        "sha512":  "32be00acaa90e1dba19ad3c8098d0ccaba7e6ac8ba5cfc4b5494aecf4eafa429894414625819d98403c5b1a152a0a6862f9cc03b48db63aab04f7979170e6b6f"
     },
     {
         "slug":  "create-hangars",
@@ -1168,20 +1232,20 @@
         "sha512":  "83069dc336bcc212059f753923373d9522aa5953bf4b4fe2a8cfa666b4e28d2d017daa66c4b35e315c3be8d1ad60c2872879dd47cc1f47665ebbfd102da76976"
     },
     {
-        "slug":  "easy-villagers",
-        "id":  "Kaov2qgi",
-        "title":  "Easy Villagers",
-        "version":  "neoforge-1.21.1-1.1.49",
+        "slug":  "durability-tooltip",
+        "id":  "smUP7V3r",
+        "title":  "Durability Tooltip",
+        "version":  "1.3.0.1-neoforge-mc1.21",
         "type":  "release",
-        "date":  "2026-10-22",
+        "date":  "2026-12-29",
         "by":  "mods.txt",
         "client":  "required",
-        "server":  "required",
-        "filename":  "easy-villagers-neoforge-1.21.1-1.1.49.jar",
-        "url":  "https://cdn.modrinth.com/data/Kaov2qgi/versions/Z8Z2WZUm/easy-villagers-neoforge-1.21.1-1.1.49.jar",
-        "size":  456636,
-        "sha1":  "bb021918037fb2ceba03456948eaa966c7f28d53",
-        "sha512":  "8d74ed2130cc8b5b07b71378abb645f2e6326580b5f3a8ceb5ab3ae7be8a80d17b2e9afb302b82173d572f65e415696786de58676968c818879731404e23806e"
+        "server":  "unsupported",
+        "filename":  "durabilitytooltip-1.3.0.1-neoforge-mc1.21.jar",
+        "url":  "https://cdn.modrinth.com/data/smUP7V3r/versions/Cg4uxA59/durabilitytooltip-1.3.0.1-neoforge-mc1.21.jar",
+        "size":  45088,
+        "sha1":  "6421d17df9663b6645891f50cbd1ada52dd98a3a",
+        "sha512":  "8876f502055215976f8ce2c54ca272de34e5b2202cb794cb8af7376cabf9555cfcc3f2ab207ce9b1cb1c34d63ba59f27db6ec458501a7ec5cb1dbd1aae110732"
     },
     {
         "slug":  "elysium-api",
@@ -1278,6 +1342,22 @@
         "size":  82648,
         "sha1":  "4d453df785ac21e0e7389cba949f4fa460c3e267",
         "sha512":  "b12eb7f5fe460b865d54c23aee04bb72ea47fd9681d29cf46d96ad672cbe8e5bb5cbce5b87baafc69146aee468c567cf6eeedc42fec08169fb4395c39ef92252"
+    },
+    {
+        "slug":  "enchlevel-langpatch",
+        "id":  "Lf4kDKU9",
+        "title":  "Enchantment Level Language Patch",
+        "version":  "3.14.1",
+        "type":  "release",
+        "date":  "2026-12-22",
+        "by":  "mods.txt",
+        "client":  "required",
+        "server":  "unsupported",
+        "filename":  "enchlevel-langpatch-3.14.1.jar",
+        "url":  "https://cdn.modrinth.com/data/Lf4kDKU9/versions/DAbLeIri/enchlevel-langpatch-3.14.1.jar",
+        "size":  104083,
+        "sha1":  "2c534c3057fd417581f71cf4eea25e05808296ea",
+        "sha512":  "b3320f214e5df355111adeb7d700ca2688cc831c047cecb94f10379a86ffcc91ab42f2768d20262dabb6a46cd2fcbf8ceb103a722d5f51f161e50c3ca84f3cd1"
     },
     {
         "slug":  "entityculling",
@@ -1520,22 +1600,6 @@
         "sha512":  "5504a222d4085da1898ff6d4dff8eb1821fd14a8caaaac785554277147f984262e63925a411db3f1a34e9c7874652fb6737176bea4c0c3f01243f5eae4ea6eaa"
     },
     {
-        "slug":  "guard-villagers",
-        "id":  "H1sntfo8",
-        "title":  "Guard Villagers",
-        "version":  "2.4.14",
-        "type":  "release",
-        "date":  "2026-12-16",
-        "by":  "mods.txt",
-        "client":  "required",
-        "server":  "required",
-        "filename":  "guardvillagers-2.4.14-1.21.1.jar",
-        "url":  "https://cdn.modrinth.com/data/H1sntfo8/versions/QsyeOCGv/guardvillagers-2.4.14-1.21.1.jar",
-        "size":  286295,
-        "sha1":  "56481369efaaa58369575972fa5dde6ba17006b2",
-        "sha512":  "e12e68247c4dbc3e6c1b89869b3c95f7115a1ed04a3fe14f3d9a25c7cfa99552e9091a420bb314132c5bf33d257a52291f32c807303b3175b0d9827acd3b4edd"
-    },
-    {
         "slug":  "chipped",
         "id":  "BAscRYKm",
         "title":  "Chipped",
@@ -1598,6 +1662,22 @@
         "size":  141569,
         "sha1":  "d0b9a0bdcf1ca993df47818076aeaa53aa19b878",
         "sha512":  "3fcc28b8b50f981345277228d19c6524597c3fb8d20aeda133cc8a5708289f31886b4e91a7dda0194a2cb8a09bdb8685fbd738796d27ddff2622e05e775f4e95"
+    },
+    {
+        "slug":  "infinite-trading",
+        "id":  "U3eoZT3o",
+        "title":  "Infinite Trading",
+        "version":  "1.21.1-6.1-fabric+forge+neo",
+        "type":  "release",
+        "date":  "2026-12-19",
+        "by":  "mods.txt",
+        "client":  "unsupported",
+        "server":  "required",
+        "filename":  "infinitetrading-1.21.1-6.1.jar",
+        "url":  "https://cdn.modrinth.com/data/U3eoZT3o/versions/MtOthU7W/infinitetrading-1.21.1-6.1.jar",
+        "size":  79157,
+        "sha1":  "3c6023622a067934ce294fbbeaa85438d16bc682",
+        "sha512":  "dddea7f6af7b58253e1e7efc16fbfa2416431d4cb66b765db538d5d54bdb8b5917162fe527fd470efd65bbc8c7b13b8ab740e475dd6f7634960fbc20735ef14f"
     },
     {
         "slug":  "interiors",
@@ -2224,6 +2304,22 @@
         "sha512":  "f95c0cc881211ee0442434976775e07aae40b4a2ba4e3a85455bc57ca9d3c991e239cd98374a8abd442dc9c378dcd9001e2caa1bf69991d424b5652dd7f3483b"
     },
     {
+        "slug":  "mru",
+        "id":  "SNVQ2c0g",
+        "title":  "MRU",
+        "version":  "1.0.48+1.21.1-neoforge",
+        "type":  "release",
+        "date":  "2026-12-24",
+        "by":  "sound",
+        "client":  "optional",
+        "server":  "optional",
+        "filename":  "mru-1.0.48+1.21.1-neoforge.jar",
+        "url":  "https://cdn.modrinth.com/data/SNVQ2c0g/versions/Cnyc5Slp/mru-1.0.48%2B1.21.1-neoforge.jar",
+        "size":  162474,
+        "sha1":  "517c06d8add3b6371f6bbf6af25da0eceb17ebc1",
+        "sha512":  "c83f4f1c4ea83a195ce487f27f89e5b304ccdb5bbc06caa141cf04b42a21443679e45a1b2c72de03c0a7f97e7b5a388cf3463e35a620301c0c0b33b4c9e4c873"
+    },
+    {
         "slug":  "naturalist",
         "id":  "F8BQNPWX",
         "title":  "Naturalist",
@@ -2576,6 +2672,22 @@
         "sha512":  "805e4566c63d240d9ec01fa0b785e1b6d5be323db9476a041b96cb026e19496f00d5a14d3a94ce999884e44bc5cd7e725ece6f13f7d5952acc274ffb1fc183ab"
     },
     {
+        "slug":  "simple-voice-chat",
+        "id":  "9eGKb6K1",
+        "title":  "Simple Voice Chat",
+        "version":  "neoforge-1.21.1-2.6.22",
+        "type":  "release",
+        "date":  "2026-08-08",
+        "by":  "mods.txt",
+        "client":  "optional",
+        "server":  "optional",
+        "filename":  "voicechat-neoforge-1.21.1-2.6.22.jar",
+        "url":  "https://cdn.modrinth.com/data/9eGKb6K1/versions/2s7zUspF/voicechat-neoforge-1.21.1-2.6.22.jar",
+        "size":  4918442,
+        "sha1":  "3b2001d8df61fe6dc03dcd5f5cd4a8f49821feb0",
+        "sha512":  "309e3b18e299b2bccf9128dbb05c2603a9860f7cd68858d23f8fdb8265ea85ec7fb1655c95b87c0a9522ae1fd6380b26e4a4c31207f9c7af80870fcc6207abad"
+    },
+    {
         "slug":  "slice-and-dice",
         "id":  "GmjmRQ0A",
         "title":  "Create Slice \u0026 Dice",
@@ -2702,6 +2814,22 @@
         "size":  181937,
         "sha1":  "3fe3d26c5fc786dcc11e30ca725f796c05f16f9f",
         "sha512":  "2674e4b2ac599ad972dc3bdb7cde275d38fbb9c0058b43b086a3176b211f0083b03fdca9ffae897060e1e7296f4cf3a00002ca64d6d49da15dc1a114d469352e"
+    },
+    {
+        "slug":  "sound",
+        "id":  "ZouiUX7t",
+        "title":  "Sounds",
+        "version":  "2.8.0+1.21.1-neoforge",
+        "type":  "release",
+        "date":  "2026-12-24",
+        "by":  "mods.txt",
+        "client":  "required",
+        "server":  "unsupported",
+        "filename":  "sounds-2.8.0+1.21.1-neoforge.jar",
+        "url":  "https://cdn.modrinth.com/data/ZouiUX7t/versions/E2ombJFd/sounds-2.8.0%2B1.21.1-neoforge.jar",
+        "size":  8111641,
+        "sha1":  "ed1ddd8a97b47fa570ace140a138d8de3e14a4af",
+        "sha512":  "89ac222dd2689e8887f242d8042b319f326c9418d2db23ed8303ba35b6d75777841fe2a47de37a8089932e4a91eb2d20a811ca105294e80a59897456ba81c125"
     },
     {
         "slug":  "sparsestructures",
@@ -2864,6 +2992,54 @@
         "sha512":  "9d4b2a1be5139c0fb2fad92ed21805b17d9e83b6ea48e637e018bb14063c1823a206390755dbfe8d025c20fd62ac11cdd84db53ddb956dabaeda01bff57bac50"
     },
     {
+        "slug":  "the-roads-more-travelled",
+        "id":  "74oZhrEe",
+        "title":  "The Roads More Travelled [TRMT]",
+        "version":  "0.6-1.21.1-neoforge",
+        "type":  "release",
+        "date":  "2026-11-23",
+        "by":  "mods.txt",
+        "client":  "required",
+        "server":  "required",
+        "filename":  "trmt-0.6-1.21.1-neoforge.jar",
+        "url":  "https://cdn.modrinth.com/data/74oZhrEe/versions/fMPjYQoj/trmt-0.6-1.21.1-neoforge.jar",
+        "size":  233765,
+        "sha1":  "ddea7b215199d1d50177b58f29be6bd59740b6fe",
+        "sha512":  "805fe8ef1d26b9ea415f8e41a32d10ea384dc6a36772348d5e0de6870628fdc1b1e5d3a8468edf693bc37923c81ba662c6e4fb8144075613b933ea3d94b0447f"
+    },
+    {
+        "slug":  "trade-cycling",
+        "id":  "qpPoAL6m",
+        "title":  "Trade Cycling",
+        "version":  "neoforge-1.21.1-1.0.23",
+        "type":  "release",
+        "date":  "2026-10-13",
+        "by":  "mods.txt",
+        "client":  "required",
+        "server":  "required",
+        "filename":  "trade-cycling-neoforge-1.21.1-1.0.23.jar",
+        "url":  "https://cdn.modrinth.com/data/qpPoAL6m/versions/9dxmi65z/trade-cycling-neoforge-1.21.1-1.0.23.jar",
+        "size":  86678,
+        "sha1":  "e72bceb0d118839658f3eda9a60301b50fcef01c",
+        "sha512":  "0a9b440da43f6946299fe69627969e5403a79a3d7b5ce8da3effde905d3acb179da4c2d86d32f2eeda33df2574cc908323c4f884e1e762956bbfd66d153a48bc"
+    },
+    {
+        "slug":  "travelers-titles",
+        "id":  "JtifUr64",
+        "title":  "Traveler\u0027s Titles",
+        "version":  "1.21.1-NeoForge-5.1.3",
+        "type":  "release",
+        "date":  "2025-03-12",
+        "by":  "mods.txt",
+        "client":  "required",
+        "server":  "unsupported",
+        "filename":  "TravelersTitles-1.21.1-NeoForge-5.1.3.jar",
+        "url":  "https://cdn.modrinth.com/data/JtifUr64/versions/2y01mBUy/TravelersTitles-1.21.1-NeoForge-5.1.3.jar",
+        "size":  235345,
+        "sha1":  "166cba4d367c6dd103d1d5dcab7a31174bec799e",
+        "sha512":  "eed7ed02277e32f374da0999bbb24410c04543ca39e6e349ca9e441c468e218cf0cad59173f8b98c3f45140b24552efa3672ff48feb311ec01b19ab2f02b2e64"
+    },
+    {
         "slug":  "voxy",
         "id":  "fxxUqruK",
         "title":  "voxy",
@@ -2894,6 +3070,22 @@
         "size":  1363106,
         "sha1":  "c650ceefd51a96cf4983c93b21140300b8477cea",
         "sha512":  "8a2c61ae5b08d68b5aebb14572e5be792716761650ec92f4ef2afdca32e7341a8ac476c1086e9ef4f614329093f58f5ee81c989928f08c1632a5e25017ba2e4c"
+    },
+    {
+        "slug":  "wavey-capes",
+        "id":  "kYuIpRLv",
+        "title":  "Wavey Capes",
+        "version":  "1.11.4",
+        "type":  "release",
+        "date":  "2026-12-21",
+        "by":  "mods.txt",
+        "client":  "required",
+        "server":  "unsupported",
+        "filename":  "waveycapes-neoforge-1.11.4-mc1.21.1.jar",
+        "url":  "https://cdn.modrinth.com/data/kYuIpRLv/versions/btVVAcnY/waveycapes-neoforge-1.11.4-mc1.21.1.jar",
+        "size":  1773837,
+        "sha1":  "0daa3cd7712f3d179481877c26f29324e6079a24",
+        "sha512":  "efd16efc6102ed47f5f603a0d901adf1f955b693f6a47275a15d1931ca4fc0e693b633f942cf1d2e8b3520c27e4a551b5279054f35d235dfd325f44f8a9088c8"
     },
     {
         "slug":  "waystones",
@@ -2944,6 +3136,22 @@
         "sha512":  "d56b93ddb921285624b491d6a85aba23748bec9974867399c881c257eb25a746df92a735473adf3a6875e0928a56ff78245d5238eb9207b0e45c3fec20c896dc"
     },
     {
+        "slug":  "xaeros-minimap-world-map-waystones-compatibility-forge",
+        "id":  "7mLhyqIY",
+        "title":  "Xaero\u0027s Minimap \u0026 World Map - Waystones Compatibility",
+        "version":  "2.1.0",
+        "type":  "release",
+        "date":  "2026-04-24",
+        "by":  "mods.txt",
+        "client":  "required",
+        "server":  "required",
+        "filename":  "xaeros_waystones_compatibility-NeoForge-1.21.1-2.1.0.jar",
+        "url":  "https://cdn.modrinth.com/data/7mLhyqIY/versions/k8wIAiWT/xaeros_waystones_compatibility-NeoForge-1.21.1-2.1.0.jar",
+        "size":  7308,
+        "sha1":  "88abd70fae3e78dc6c2fdfc726bc453f97494c19",
+        "sha512":  "440da659b1c406ff410841248a28adba60b73f3d91f513ba335b9e5d44b3e48ab63d5ecc86484ff1e3d1a4f7830ad7566fc1efec2a03eba3c958b414b61feea0"
+    },
+    {
         "slug":  "xaeros-world-map",
         "id":  "NcUtCpym",
         "title":  "Xaero\u0027s World Map",
@@ -2958,6 +3166,22 @@
         "size":  1427078,
         "sha1":  "2936c9cb9dfbdab145fe6f1e8ae2c68915246a5f",
         "sha512":  "4d2d78bc85afa002f682ef344b7284cf1baa4903cc5a11cd1d7bd260ac63952580ae717bab47079540ead633cdd5d8e4fdf230dc99a68bcb7a269500e7dada13"
+    },
+    {
+        "slug":  "yacl",
+        "id":  "1eAoo2KR",
+        "title":  "YetAnotherConfigLib (YACL)",
+        "version":  "3.8.2+1.21.1-neoforge",
+        "type":  "release",
+        "date":  "2026-01-09",
+        "by":  "sound",
+        "client":  "optional",
+        "server":  "optional",
+        "filename":  "yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar",
+        "url":  "https://cdn.modrinth.com/data/1eAoo2KR/versions/7TVdVtxF/yet_another_config_lib_v3-3.8.2%2B1.21.1-neoforge.jar",
+        "size":  1118651,
+        "sha1":  "fe270c9f6e0a8142cf316944087f5109cef08bbb",
+        "sha512":  "583de19b927ce8050c2b7d5e60b75accc69e325e5aac85c27994c82a9dec2e4e078343fa1d4c3a10d4bd7e0e524e0b3b246a18cf03db01e363a1e6f865adcf48"
     },
     {
         "slug":  "yeetus-experimentus",

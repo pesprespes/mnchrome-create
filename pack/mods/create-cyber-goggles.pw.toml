@@ -1,0 +1,13 @@
+name = "Create: Cyber Goggles"
+filename = "create_cyber_goggles-neoforge-1.21.1-8.12.2.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/TlQAWQCY/versions/7RGkKVSt/create_cyber_goggles-neoforge-1.21.1-8.12.2.jar"
+hash-format = "sha512"
+hash = "e9ca8a6310f2f53875ab3ca16e0ef5d1a614afaf5326991108106ca399accd7607f28cdc40868ffe5640ca6988950a2f9f5ef18030f434fe50607338ba78b58b"
+
+[update]
+[update.modrinth]
+mod-id = "TlQAWQCY"
+version = "7RGkKVSt"

@@ -4,9 +4,9 @@ license = "MIT"
 
 [[mods]]
 modId = "mnchrome_tweaks"
-version = "1.5.1"
+version = "1.5.2"
 displayName = "MNCHROME Tweaks"
-description = "Project MMO without item locks, mob scaling and vein mining. Mine Treasure rolls for every block mined by Liteminer. Late-game Blaze Enchanter and Forger. Create loot, stones, oil and hangars matched to biomes. Bigger ore veins. Hangars only on flat ground. Two back slots, for a backpack and an elytra."
+description = "Project MMO without item locks, mob scaling and vein mining. Mine Treasure rolls for every block mined by Liteminer. Late-game Blaze Enchanter and Forger. Create loot, stones, oil and hangars matched to biomes. Bigger ore veins. Hangars only on flat ground. Two back slots, for a backpack and an elytra. Harder Bountiful bounties. Raid reward once an hour."
 
 [[dependencies.mnchrome_tweaks]]
 modId = "neoforge"

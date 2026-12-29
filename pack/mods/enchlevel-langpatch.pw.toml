@@ -1,0 +1,13 @@
+name = "Enchantment Level Language Patch"
+filename = "enchlevel-langpatch-3.14.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/Lf4kDKU9/versions/DAbLeIri/enchlevel-langpatch-3.14.1.jar"
+hash-format = "sha512"
+hash = "b3320f214e5df355111adeb7d700ca2688cc831c047cecb94f10379a86ffcc91ab42f2768d20262dabb6a46cd2fcbf8ceb103a722d5f51f161e50c3ca84f3cd1"
+
+[update]
+[update.modrinth]
+mod-id = "Lf4kDKU9"
+version = "DAbLeIri"
