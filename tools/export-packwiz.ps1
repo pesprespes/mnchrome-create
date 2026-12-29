@@ -31,7 +31,8 @@ foreach ($m in (ConvertFrom-Json ([IO.File]::ReadAllText("$PSScriptRoot\lock.jso
     [IO.File]::WriteAllText("$out\mods\$($m.slug).pw.toml", $t, $utf8)
     Add-IndexFile "mods/$($m.slug).pw.toml" 'metafile = true'
 }
-Get-ChildItem "$root\dist\mnchrome-*.jar" | ForEach-Object { Copy-Item $_.FullName "$out\mods\"; Add-IndexFile "mods/$($_.Name)" }
+# dist keeps jars of older builds: ship only the newest version of each local mod
+Get-ChildItem "$root\dist\mnchrome-*.jar" | Group-Object { $_.BaseName -replace '-[\d.]+$' } | ForEach-Object { $_.Group | Sort-Object { [version]($_.BaseName -replace '^.*-') } | Select-Object -Last 1 } | ForEach-Object { Copy-Item $_.FullName "$out\mods\"; Add-IndexFile "mods/$($_.Name)" }
 # preserve = keep the player's own changes once the file exists; files in $forced hold pack balance and are overwritten when they change
 $forced = @('create_enchantment_industry-server.toml')
 Get-ChildItem "$root\config" -File | ForEach-Object { Copy-Item $_.FullName "$out\config\"; if ($_.Name -in $forced) { Add-IndexFile "config/$($_.Name)" } else { Add-IndexFile "config/$($_.Name)" 'preserve = true' } }

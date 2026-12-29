@@ -5,6 +5,7 @@ Modpack pro Minecraft 1.21.1 (NeoForge): Create + Aeronautics, zoo, stavění, p
 - `pack/` – pack ve formátu packwiz, z něj se instance aktualizuje při spuštění hry
 - `tools/mods.txt` – seznam modů, jeden Modrinth slug na řádek
 - `goals/`, `spawner-treasure/`, `tweaks/` – vlastní datové mody
+- `treasure/create-loot.json` – Create kořist v pokladech Mine Treasure podle biomů
 - `config/` – přibalené nastavení
 
 ## Automatické aktualizace (Modrinth App)

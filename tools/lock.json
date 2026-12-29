@@ -272,6 +272,22 @@
         "sha512":  "1fa17cb3b01bb205f38b42c10c30ac5d941d8bd4630e03ce89467fded748086434229ac715ce2258bb4033140547cb678d53f5a2082875026bfaff4b12250e16"
     },
     {
+        "slug":  "carry-on",
+        "id":  "joEfVgkn",
+        "title":  "Carry On",
+        "version":  "2.2.8",
+        "type":  "release",
+        "date":  "2026-12-21",
+        "by":  "mods.txt",
+        "client":  "required",
+        "server":  "required",
+        "filename":  "carryon-neoforge-1.21.1-2.2.8.jar",
+        "url":  "https://cdn.modrinth.com/data/joEfVgkn/versions/2Zp8DMwR/carryon-neoforge-1.21.1-2.2.8.jar",
+        "size":  370879,
+        "sha1":  "8c82ba56cc0341633ecebde9480c69cc48d98ddf",
+        "sha512":  "c1a5915bdf3f15ebfd51bbf501fc76a5c95508d72557f7ae0cb85af2a63cf35f1b8f7844a705f02c29d86a1b2682b5ef3aae1f32e59194edcae52ea40ed402fe"
+    },
+    {
         "slug":  "colorwheel",
         "id":  "BzHgFoGz",
         "title":  "Colorwheel",
@@ -382,6 +398,22 @@
         "size":  33133981,
         "sha1":  "fc2757dad6ac888fc7624865d8ad2d2e02fad8f3",
         "sha512":  "e28026fd6447b997f2c9b81c1d939094cf26c5c8572c6194b65282106f17257729efaecec670d0f2c84c6d7b2160102b08abb4e5822cf0fc01a4f4c74e5640a8"
+    },
+    {
+        "slug":  "create-aeronautics-automated-logistics",
+        "id":  "73ZXeRfx",
+        "title":  "Create Aeronautics: Automated Logistics",
+        "version":  "0.7.0",
+        "type":  "release",
+        "date":  "2026-10-15",
+        "by":  "mods.txt",
+        "client":  "required",
+        "server":  "required",
+        "filename":  "create_aeronautics_automated_logistics-0.7.0.jar",
+        "url":  "https://cdn.modrinth.com/data/73ZXeRfx/versions/ESwTkggq/create_aeronautics_automated_logistics-0.7.0.jar",
+        "size":  1766088,
+        "sha1":  "0da40850bdb4f3eb18340e6adb466d2af5fba50f",
+        "sha512":  "7a3e7e2942bf076e545dc7abf258b0e014244bf14aae84134f31d4e27b8d50da525ff41d23eaebcd24483c6f1206f269931038b18e7be04606fccc6c752ef103"
     },
     {
         "slug":  "create-aeronautics-climbable-rope",
@@ -702,6 +734,22 @@
         "size":  1283517,
         "sha1":  "4ad5c181c805a548e15892500b07c0c0f88f0734",
         "sha512":  "16bd3dcd82159d6793bd9cc24dcb911b90e838c67f781581afea8c6af21f53106ac54de7f2dffe1a8576cf8908e68658538a1c76d3c44691109a24bc60460436"
+    },
+    {
+        "slug":  "create-hangars",
+        "id":  "en3HEaOT",
+        "title":  "Create: Hangars (Aeronautics)",
+        "version":  "V1.0.0+mod",
+        "type":  "release",
+        "date":  "2026-04-27",
+        "by":  "mods.txt",
+        "client":  "optional",
+        "server":  "required",
+        "filename":  "create-hangars-V1.0.0.jar",
+        "url":  "https://cdn.modrinth.com/data/en3HEaOT/versions/3IYW39g2/create-hangars-V1.0.0.jar",
+        "size":  483973,
+        "sha1":  "523ca07478b4b0b047a99c80e0e5a9ec3e9dde3e",
+        "sha512":  "c3867cde779e943ddb7ecdfcefddf2714bc450d4c942bcb5283fc7515ab5cfc4fa4055de24f47a4f6a70e7decbff13d4e592c08f43b2a7706fc134219156ef51"
     },
     {
         "slug":  "createlazytick",
@@ -1587,17 +1635,17 @@
         "slug":  "papyrus-config-lib",
         "id":  "LN9BxssP",
         "title":  "Papyrus Config Library",
-        "version":  "1.0.0-neoforge-mc1.21",
+        "version":  "1.1.0-neoforge-mc1.21",
         "type":  "release",
-        "date":  "2026-12-28",
+        "date":  "2026-12-29",
         "by":  "rechiseled",
         "client":  "optional",
         "server":  "optional",
-        "filename":  "papyrus-1.0.0-neoforge-mc1.21.jar",
-        "url":  "https://cdn.modrinth.com/data/LN9BxssP/versions/uZLakkSz/papyrus-1.0.0-neoforge-mc1.21.jar",
-        "size":  1041545,
-        "sha1":  "923c436dbfc09d4c92f7bfa944645b04d15fb187",
-        "sha512":  "1de316399d9bc4804af443ddb31952527ae038e7b70d23c5afe35cc054703fbb65d40c2b0ae1d6ad5bb5401d9743cab1285b0aeaeb4d1fd2bf92246f0bda6370"
+        "filename":  "papyrus-1.1.0-neoforge-mc1.21.jar",
+        "url":  "https://cdn.modrinth.com/data/LN9BxssP/versions/FPHrjOgD/papyrus-1.1.0-neoforge-mc1.21.jar",
+        "size":  1187194,
+        "sha1":  "a779402c0bb3b0cc09cec320b01b10a8fc475550",
+        "sha512":  "74e7872acac974e058875b20f119f1e884067429ee5b2b1fa205afc3c5d9774079ede41c3fb39dad946f69ffd75aee2641b4421c10162397a691671208bde40d"
     },
     {
         "slug":  "particular-reforged",
@@ -1758,6 +1806,22 @@
         "size":  13035732,
         "sha1":  "862dac46490b223a6fa1b3034a4689161a02a44c",
         "sha512":  "3256611d44bb29e496e529adbaa00e9c7afea63b8f78241ee75bc8109d84526e32d92f040affa5491b8d4e5165d3c307474256607fe10545eb7ee130dd31f3eb"
+    },
+    {
+        "slug":  "slice-and-dice",
+        "id":  "GmjmRQ0A",
+        "title":  "Create Slice \u0026 Dice",
+        "version":  "4.3.4",
+        "type":  "release",
+        "date":  "2026-09-20",
+        "by":  "mods.txt",
+        "client":  "required",
+        "server":  "required",
+        "filename":  "sliceanddice-4.3.4-neoforge.jar",
+        "url":  "https://cdn.modrinth.com/data/GmjmRQ0A/versions/D6mQaFRW/sliceanddice-4.3.4-neoforge.jar",
+        "size":  1356389,
+        "sha1":  "bfcb12d13465caf6743f200fbd755b72705011e4",
+        "sha512":  "18fc9c70d2958ad6a0e7106ca2a5659d664fe9d5001a02afbd0c7d6980749764fcd90203abb2b9c6d7b1c8e564e421be04dfca1aeb25974371d7deeabf4b96a3"
     },
     {
         "slug":  "sodium",

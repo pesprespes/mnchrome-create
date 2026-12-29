@@ -1,5 +1,5 @@
-# Builds dist/MNCHROME-CREATE-<version>.mrpack from tools/lock.json + spawner-treasure/ + goals/ + tweaks/
-param([string]$Version = '0.7.0', [string]$NeoForge = '21.1.269')
+# Builds dist/MNCHROME-CREATE-<version>.mrpack from tools/lock.json + spawner-treasure/ + goals/ + tweaks/ + treasure/
+param([string]$Version = '0.8.0', [string]$NeoForge = '21.1.269')
 $ErrorActionPreference = 'Stop'
 Add-Type -AssemblyName System.IO.Compression, System.IO.Compression.FileSystem
 $root = Split-Path $PSScriptRoot
@@ -10,14 +10,36 @@ function Add-ZipBytes($zip, $name, [byte[]]$bytes) {
     $e = $zip.CreateEntry($name); $e.LastWriteTime = [DateTimeOffset]'2026-01-01T00:00:00Z'; $s = $e.Open(); $s.Write($bytes, 0, $bytes.Length); $s.Dispose()
 }
 
+# Create loot for Mine Treasure barrels: one table and one global loot modifier per biome group and tier.
+# treasure/create-loot.json entries look like "item count[-count] [xweight]"
+function Add-TreasureLoot($zip) {
+    $rolls = @{ common = 1; rare = 2; epic = 2; legendary = 3 }; $ids = @()
+    foreach ($g in (ConvertFrom-Json ([IO.File]::ReadAllText("$root\treasure\create-loot.json"))).PSObject.Properties) {
+        foreach ($tier in 'common', 'rare', 'epic', 'legendary') {
+            $entries = @(foreach ($line in $g.Value.$tier) {
+                if ($line -notmatch '^(\S+) (\d+)(?:-(\d+))?(?: x(\d+))?$') { throw "Bad loot line: $line" }
+                $min = [int]$matches[2]; $max = $(if ($matches[3]) { [int]$matches[3] } else { $min }); $w = $(if ($matches[4]) { [int]$matches[4] } else { 1 })
+                [ordered]@{ type = 'minecraft:item'; name = $matches[1]; weight = $w; functions = @([ordered]@{ function = 'minecraft:set_count'; count = [ordered]@{ type = 'minecraft:uniform'; min = $min; max = $max } }) }
+            })
+            $name = "$($g.Name)_$tier"; $ids += "mnchrome_tweaks:treasure/$name"
+            $table = [ordered]@{ type = 'minecraft:chest'; pools = @([ordered]@{ rolls = $rolls[$tier]; entries = $entries }) }
+            $mod = [ordered]@{ type = 'neoforge:add_table'; conditions = @([ordered]@{ condition = 'neoforge:loot_table_id'; loot_table_id = "mt:chests/$($g.Value.table)_${tier}_treasure" }); table = "mnchrome_tweaks:treasure/$name" }
+            Add-ZipBytes $zip "data/mnchrome_tweaks/loot_table/treasure/$name.json" ($utf8.GetBytes((ConvertTo-Json $table -Depth 20)))
+            Add-ZipBytes $zip "data/mnchrome_tweaks/loot_modifiers/treasure/$name.json" ($utf8.GetBytes((ConvertTo-Json $mod -Depth 20)))
+        }
+    }
+    Add-ZipBytes $zip 'data/neoforge/loot_modifiers/global_loot_modifiers.json' ($utf8.GetBytes((ConvertTo-Json ([ordered]@{ replace = $false; entries = $ids }) -Depth 5)))
+}
+
 # 1) data-only mods copied as they are (zip entries need forward slashes)
 $local = @()
-foreach ($m in @(@('spawner-treasure', 'mnchrome-spawners-1.0.0.jar'), @('tweaks', 'mnchrome-tweaks-1.2.0.jar'))) {
+foreach ($m in @(@('spawner-treasure', 'mnchrome-spawners-1.0.0.jar'), @('tweaks', 'mnchrome-tweaks-1.3.0.jar'))) {
     $src = "$root\$($m[0])"; $jar = "$dist\$($m[1])"; $local += $jar
     $fs = [IO.File]::Create($jar); $zip = New-Object IO.Compression.ZipArchive($fs, 'Create')
     Get-ChildItem $src -Recurse -File | ForEach-Object {
         Add-ZipBytes $zip ($_.FullName.Substring($src.Length + 1).Replace('\', '/')) ([IO.File]::ReadAllBytes($_.FullName))
     }
+    if ($m[0] -eq 'tweaks') { Add-TreasureLoot $zip }
     $zip.Dispose(); $fs.Dispose()
 }
 # 1b) data-only mod: goal tree generated from goals/goals.json

@@ -138,3 +138,9 @@ swinging-lanterns
 aeronautics-propeller-blur
 not-enough-animations
 euphoria-patches
+
+# --- Rozsireni 0.8.0
+create-hangars
+create-aeronautics-automated-logistics
+carry-on   # config/carryon-common.toml: spawnery a hraci se neprenaseji
+slice-and-dice

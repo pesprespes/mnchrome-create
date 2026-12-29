@@ -1,0 +1,3 @@
+[settings]
+	# carrying players onto Aeronautics contraptions can hang the game
+	pickupPlayers = false

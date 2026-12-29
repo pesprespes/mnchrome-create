@@ -86,6 +86,11 @@ hash = "60fdfdb796c24a047c7283042fb51d0c3937a4ba745c2353cf9a5f73ed24eca5"
 metafile = true
 
 [[files]]
+file = "mods/carry-on.pw.toml"
+hash = "047e87498c7b59186788d70211ab2e9951d0bf15231f7929715db3d646850f2b"
+metafile = true
+
+[[files]]
 file = "mods/colorwheel.pw.toml"
 hash = "8c41ec59a14ea99db89ea187dd3b93d71007a092c446080b1b2c35bf01a1dc0a"
 metafile = true
@@ -118,6 +123,11 @@ metafile = true
 [[files]]
 file = "mods/create-aeronautics.pw.toml"
 hash = "19005d189b90d95b5b981784480f1a39bf24022535f71b9afd7175e17216a038"
+metafile = true
+
+[[files]]
+file = "mods/create-aeronautics-automated-logistics.pw.toml"
+hash = "39c088076ac598ef07bb287d525160504cb3f6aad61931a45beecd7cf4d9b7c2"
 metafile = true
 
 [[files]]
@@ -218,6 +228,11 @@ metafile = true
 [[files]]
 file = "mods/create-enchantment-industry.pw.toml"
 hash = "9632e3a695f69473d879e285e46007fd5037cb5abc8db02a8bec79689864d0fc"
+metafile = true
+
+[[files]]
+file = "mods/create-hangars.pw.toml"
+hash = "49d6ae56b14e2c737c69fdbd2943fa6047fbc63ff5089ff72504f71576a00f81"
 metafile = true
 
 [[files]]
@@ -497,7 +512,7 @@ metafile = true
 
 [[files]]
 file = "mods/papyrus-config-lib.pw.toml"
-hash = "c095ab890a512fbb44916e0190240474a025d88994d3ef589fb580e4d5afbc9b"
+hash = "55feab53b081fecec3f38be54fcbd3a772fd0722862df3fe7a3e0d49408808f6"
 metafile = true
 
 [[files]]
@@ -548,6 +563,11 @@ metafile = true
 [[files]]
 file = "mods/sable.pw.toml"
 hash = "00838cfa74376ea3a0cf52292d541f6a03f782ed0c2391211b3275a19984566d"
+metafile = true
+
+[[files]]
+file = "mods/slice-and-dice.pw.toml"
+hash = "3c24accda8011a6a5e04c49c40e39617bb04ab3a549d8f2e8180d3246fddac39"
 metafile = true
 
 [[files]]
@@ -679,12 +699,17 @@ file = "mods/mnchrome-spawners-1.0.0.jar"
 hash = "4eeeda006368766addb5086e6eebbb9ddb2c42336a34bf5bc7839935a8ec8c65"
 
 [[files]]
-file = "mods/mnchrome-tweaks-1.2.0.jar"
-hash = "53c78a5e1c08641f2103a8b94eea5dfefd6cd6a51e942d0ee5cbc1682967557e"
+file = "mods/mnchrome-tweaks-1.3.0.jar"
+hash = "a6fba696e53c4b0ec26449fa0ae2ac187724ecb5df60f1fd0099e1f65107862b"
 
 [[files]]
 file = "config/aeronauticswinds-common.toml"
 hash = "f86712c0d9e555e558a37dba945d284168d7ff22c56546f95ffdde35039c82cb"
+preserve = true
+
+[[files]]
+file = "config/carryon-common.toml"
+hash = "719f00441c40f65d5dae47b35efd98bb032393dc0c5f4205f26b0546201f54c3"
 preserve = true
 
 [[files]]
