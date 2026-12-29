@@ -1,0 +1,49 @@
+# Posts the release notes to Discord when a release is published.
+# Needs the repository secret DISCORD_WEBHOOK (webhook address without /github). Without it the message is only printed.
+name: Discord release
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Release tag, e.g. v0.9.8
+        required: true
+      send:
+        description: Really send it to Discord
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Post release notes
+        env:
+          GH_TOKEN: ${{ github.token }}
+          WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
+          TAG: ${{ github.event.release.tag_name || inputs.tag }}
+          SEND: ${{ github.event_name == 'release' || inputs.send }}
+        run: |
+          set -euo pipefail
+          gh api "repos/$GITHUB_REPOSITORY/releases/tags/$TAG" > release.json
+          # the part after the last "---" line is the install guide, which stays on GitHub only
+          jq '{
+            allowed_mentions: {parse: []},
+            embeds: [{
+              title: (.name // .tag_name),
+              url: .html_url,
+              color: 13208114,
+              description: ((.body // "") | gsub("\r"; "") | (split("\n---\n") | if length > 1 then .[:-1] else . end | join("\n"))
+                | gsub("^\\s+|\\s+$"; "") | if length > 3900 then .[:3900] + "…" else . end),
+              fields: [{name: "Stažení a návod", value: ("[Otevřít na GitHubu](" + .html_url + ")")}]
+            }]
+          }' release.json > message.json
+          cat message.json
+          if [ "$SEND" != "true" ]; then echo "Dry run, nothing sent."; exit 0; fi
+          if [ -z "$WEBHOOK" ]; then echo "::warning::Secret DISCORD_WEBHOOK is not set, nothing sent."; exit 0; fi
+          curl -sS --fail -o /dev/null -H 'Content-Type: application/json' --data @message.json "${WEBHOOK%/github}"
