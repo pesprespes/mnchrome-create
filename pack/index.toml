@@ -46,6 +46,11 @@ hash = "716d930feff599bf9ce732e05979fbae8025dc8a3c13ccf4f1cb207a70883bc6"
 metafile = true
 
 [[files]]
+file = "mods/async-locator-refined.pw.toml"
+hash = "4652f7122f9fcd06f61f40a5c299d5316fde47cdbb23e8120c339f8b80a5ab27"
+metafile = true
+
+[[files]]
 file = "mods/athena-ctm.pw.toml"
 hash = "f54cf71372645810ce22b0ba68e706139565437150e4cfd22bde4c14606099c4"
 metafile = true
@@ -784,8 +789,8 @@ file = "mods/mnchrome-spawners-1.0.0.jar"
 hash = "4eeeda006368766addb5086e6eebbb9ddb2c42336a34bf5bc7839935a8ec8c65"
 
 [[files]]
-file = "mods/mnchrome-tweaks-1.4.0.jar"
-hash = "36ba3e88f802466e08117b934410160d68c3ec15842c77de8e389946d96e7903"
+file = "mods/mnchrome-tweaks-1.4.1.jar"
+hash = "5afd46855175934b929a760a3845ee2b3226391e586a5ca7a435fd9f2174c9c6"
 
 [[files]]
 file = "config/aeronauticswinds-common.toml"

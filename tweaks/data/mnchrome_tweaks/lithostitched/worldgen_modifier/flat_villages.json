@@ -7,11 +7,14 @@
     "radius": 64,
     "distance_between_points": 32,
     "condition": {
-      "type": "lithostitched:height_filter",
-      "range_type": "heightmap_relative",
-      "heightmap": "OCEAN_FLOOR_WG",
-      "permitted_range": { "min_inclusive": -6, "max_inclusive": 6 }
+      "type": "lithostitched:not",
+      "condition": {
+        "type": "lithostitched:height_filter",
+        "range_type": "heightmap_relative",
+        "heightmap": "OCEAN_FLOOR_WG",
+        "permitted_range": { "min_inclusive": -6, "max_inclusive": 6 }
+      }
     },
-    "allowed_count": { "min_inclusive": 21, "max_inclusive": 25 }
+    "allowed_count": { "min_inclusive": 0, "max_inclusive": 4 }
   }
 }

@@ -144,6 +144,22 @@
         "sha512":  "f4ea46273e407334b63e262e2555c9a8204f7b5e60f23f272fbaa83ad9e88800e0ee186aca840710df2dbe0a18b37758695fef2ae1a902c10b3706e3de772937"
     },
     {
+        "slug":  "async-locator-refined",
+        "id":  "LUIHK4LD",
+        "title":  "Async Locator Refined",
+        "version":  "1.21.1-1.6.0",
+        "type":  "release",
+        "date":  "2026-07-24",
+        "by":  "mods.txt",
+        "client":  "unsupported",
+        "server":  "required",
+        "filename":  "async-locator-refined-neoforge-1.21.1-1.6.0.jar",
+        "url":  "https://cdn.modrinth.com/data/LUIHK4LD/versions/zHBIpxJZ/async-locator-refined-neoforge-1.21.1-1.6.0.jar",
+        "size":  299325,
+        "sha1":  "287ec5c76bf9f7f8493e789f70759ab993784f5e",
+        "sha512":  "5fca80e53239f8eb54943d790e20cbf64fc43dbf495fc227d2dda2cd65981e2df2dfea5ec5800aaa0a0d84f91915a635d2a6e492861c47aab020f74f64fb0b44"
+    },
+    {
         "slug":  "athena-ctm",
         "id":  "b1ZV3DIJ",
         "title":  "Athena",

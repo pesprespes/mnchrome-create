@@ -159,3 +159,4 @@ bygone-nether
 yungs-better-nether-fortresses
 mes-moogs-end-structures
 yungs-better-end-island
+async-locator-refined   # /locate, mapy a oci endu hledaji na pozadi, server nezamrzne
