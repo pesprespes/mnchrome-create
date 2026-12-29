@@ -144,6 +144,22 @@
         "sha512":  "f4ea46273e407334b63e262e2555c9a8204f7b5e60f23f272fbaa83ad9e88800e0ee186aca840710df2dbe0a18b37758695fef2ae1a902c10b3706e3de772937"
     },
     {
+        "slug":  "architectury-api",
+        "id":  "lhGA9TYQ",
+        "title":  "Architectury API",
+        "version":  "13.0.12+neoforge",
+        "type":  "release",
+        "date":  "2026-11-14",
+        "by":  "rightclickharvest",
+        "client":  "required",
+        "server":  "required",
+        "filename":  "architectury-13.0.12-neoforge.jar",
+        "url":  "https://cdn.modrinth.com/data/lhGA9TYQ/versions/xGfBrBzj/architectury-13.0.12-neoforge.jar",
+        "size":  584731,
+        "sha1":  "646dace27624ac08ad8d229fe15f6601a8b7fbb2",
+        "sha512":  "286127f99708d1e2723e1dcc9104ebcab258f04db92040fc2394e5b7faf36d731ef3b84e592d94ec0d0f7f899eca84f806b1e012223da4894d4d8af5030ffe0f"
+    },
+    {
         "slug":  "async-locator-refined",
         "id":  "LUIHK4LD",
         "title":  "Async Locator Refined",
@@ -304,6 +320,22 @@
         "sha512":  "1fa17cb3b01bb205f38b42c10c30ac5d941d8bd4630e03ce89467fded748086434229ac715ce2258bb4033140547cb678d53f5a2082875026bfaff4b12250e16"
     },
     {
+        "slug":  "bookshelf-lib",
+        "id":  "uy4Cnpcm",
+        "title":  "Bookshelf",
+        "version":  "21.1.81",
+        "type":  "release",
+        "date":  "2026-02-10",
+        "by":  "enchantment-descriptions",
+        "client":  "required",
+        "server":  "required",
+        "filename":  "bookshelf-neoforge-1.21.1-21.1.81.jar",
+        "url":  "https://cdn.modrinth.com/data/uy4Cnpcm/versions/1sdJl7J1/bookshelf-neoforge-1.21.1-21.1.81.jar",
+        "size":  328813,
+        "sha1":  "efc4cda6da4dd879f24d057ed0a6413764c9ba40",
+        "sha512":  "78d4577a8e8fbb241216968475dd73f5b9e5efeb7da802b18a4e6c290e49af6cb4a5676e9855d0d8ff3613f967812e4bd363bbb9196c17c954d19454f84b2214"
+    },
+    {
         "slug":  "bountiful",
         "id":  "BpwWFOVM",
         "title":  "Bountiful",
@@ -352,6 +384,22 @@
         "sha512":  "c1a5915bdf3f15ebfd51bbf501fc76a5c95508d72557f7ae0cb85af2a63cf35f1b8f7844a705f02c29d86a1b2682b5ef3aae1f32e59194edcae52ea40ed402fe"
     },
     {
+        "slug":  "clumps",
+        "id":  "Wnxd13zP",
+        "title":  "Clumps",
+        "version":  "19.0.0.1",
+        "type":  "release",
+        "date":  "2024-08-13",
+        "by":  "mods.txt",
+        "client":  "optional",
+        "server":  "optional",
+        "filename":  "Clumps-neoforge-1.21.1-19.0.0.1.jar",
+        "url":  "https://cdn.modrinth.com/data/Wnxd13zP/versions/jo7lDoK4/Clumps-neoforge-1.21.1-19.0.0.1.jar",
+        "size":  18382,
+        "sha1":  "fa2576297c7bd12b28aa7070e8141792bd66da4c",
+        "sha512":  "314d8d8e640d73041f27e0f3f2cad7aad8b4c77dbd7fb31700ef7760362261f77085eed5289555c725d99c3f47a114e7290cd608f39c9f0f12ef74958463bdcc"
+    },
+    {
         "slug":  "colorwheel",
         "id":  "BzHgFoGz",
         "title":  "Colorwheel",
@@ -366,6 +414,38 @@
         "size":  514652,
         "sha1":  "e23a8b2ca78420b438d48a945c9e9e5ae4351f65",
         "sha512":  "b22e65aba7146c37849675f05830882b7b2bceb1e95f4c36b07b5f157141fbae3499bcf62b2ed681c7e6164b16ccef1ca88f03444727f5aa606d1faf87e99372"
+    },
+    {
+        "slug":  "comforts",
+        "id":  "SaCpeal4",
+        "title":  "Comforts",
+        "version":  "9.0.5+1.21.1",
+        "type":  "release",
+        "date":  "2026-01-24",
+        "by":  "mods.txt",
+        "client":  "required",
+        "server":  "required",
+        "filename":  "comforts-neoforge-9.0.5+1.21.1.jar",
+        "url":  "https://cdn.modrinth.com/data/SaCpeal4/versions/3kpPjcTc/comforts-neoforge-9.0.5%2B1.21.1.jar",
+        "size":  422658,
+        "sha1":  "21d6bee3821d62fe3356c51fb1d697871a3087ff",
+        "sha512":  "e9de2952545e9e773a6e78fc501e8cd231ea19750c30404355b71df9928eb5bd0921a4429aeca9d0fa10e67717f77fcf7a2aae117ac953b8f7de246b0ad685e4"
+    },
+    {
+        "slug":  "controlling",
+        "id":  "xv94TkTM",
+        "title":  "Controlling",
+        "version":  "19.0.7",
+        "type":  "release",
+        "date":  "2026-11-28",
+        "by":  "mods.txt",
+        "client":  "required",
+        "server":  "unsupported",
+        "filename":  "Controlling-neoforge-1.21.1-19.0.7.jar",
+        "url":  "https://cdn.modrinth.com/data/xv94TkTM/versions/oxEkNE0l/Controlling-neoforge-1.21.1-19.0.7.jar",
+        "size":  77540,
+        "sha1":  "64b06920d5af018ae39f95fb32543e25f620e093",
+        "sha512":  "b7d2cec22a40642db9669fedd054a0277fb1f5c7750a89b5fbb3fabeae33e2a21ef1d89d1e87892c0b46fdaa4bdd4e74087bf375bf1d3f22f1492efa5406f916"
     },
     {
         "slug":  "copycats",
@@ -414,6 +494,22 @@
         "size":  19123767,
         "sha1":  "0e97e49837bed766e6f28a4c95b04885d6acc353",
         "sha512":  "11cc8fc049d2f67f6548c7abfada6b82a3adb5c7ca410a742de04bbca76e03862c518721b88d806f6e6d768a4d68531fdb903a85859b25d1484d550cc7bafd4b"
+    },
+    {
+        "slug":  "create_oxidized",
+        "id":  "X9kjRZeX",
+        "title":  "Create: Oxidized",
+        "version":  "0.1.3",
+        "type":  "release",
+        "date":  "2025-03-10",
+        "by":  "mods.txt",
+        "client":  "unsupported",
+        "server":  "required",
+        "filename":  "create_oxidized-0.1.3.jar",
+        "url":  "https://cdn.modrinth.com/data/X9kjRZeX/versions/z8PFRVBs/create_oxidized-0.1.3.jar",
+        "size":  121297,
+        "sha1":  "fe93a9575174b4993cf3fb5f2aed4dd4431096ee",
+        "sha512":  "e13c938efe11bf23360d6e23b9186cd374e08ab099159eaa51fb1531561ee9c8702cf649280068bd07be3874776dd0866c93fdea7e709d4937bc5a11db7744ca"
     },
     {
         "slug":  "createaddition",
@@ -608,6 +704,22 @@
         "sha512":  "da593d7462f100abe6b5ce2ddb661228433890dda1c66d87cbf0eff4f97637c102cd9f12be1d9e40e967e17b35a28d10a41fdfea571c2dc64be8d28eb2d5ace5"
     },
     {
+        "slug":  "createbetterfps",
+        "id":  "lMYIHZNH",
+        "title":  "CreateBetterFps",
+        "version":  "1.1.6",
+        "type":  "release",
+        "date":  "2026-12-08",
+        "by":  "mods.txt",
+        "client":  "required",
+        "server":  "unsupported",
+        "filename":  "createbetterfps-1.21.1-1.1.6.jar",
+        "url":  "https://cdn.modrinth.com/data/lMYIHZNH/versions/Ky9tEdcm/createbetterfps-1.21.1-1.1.6.jar",
+        "size":  26563,
+        "sha1":  "7e3a3d09e96f79c010b4ab168b2f95c5739f4a68",
+        "sha512":  "538565f69192af407ccf63792c4c6adabafeae22dd61faa15090e835588122fb1cd735e2d81fb40e1d0648ff4d22b88717d701480b726c12faa983920264dc9f"
+    },
+    {
         "slug":  "create-better-villagers",
         "id":  "kS90mr4y",
         "title":  "Create: Better Villagers",
@@ -670,6 +782,22 @@
         "size":  6806594,
         "sha1":  "62d5040bc2411dda50b09187d721388255b285a1",
         "sha512":  "05dd0871ae5813b4cc395be5a667e93ffd85e50a86543744331257dd65ea9ba3b801486c557d1687bf114fe446e5265ab10fce606c499f25b313d8af561641f4"
+    },
+    {
+        "slug":  "create-copper-zinc",
+        "id":  "aqYNR6rI",
+        "title":  "Create: Copper \u0026 Zinc",
+        "version":  "2.0.0",
+        "type":  "release",
+        "date":  "2026-01-13",
+        "by":  "mods.txt",
+        "client":  "required",
+        "server":  "required",
+        "filename":  "create_copper_and_zinc-2.0.0-neoforge-1.21.1.jar",
+        "url":  "https://cdn.modrinth.com/data/aqYNR6rI/versions/1Z1LCW5Z/create_copper_and_zinc-2.0.0-neoforge-1.21.1.jar",
+        "size":  98709,
+        "sha1":  "de1f363ef0ec8aeb6a9dedc1f3d8b3e224400895",
+        "sha512":  "c7aa3c1c35ff7aa232c0627fc9552b845f834c0319c24bf313539bac755c2f3e3a7454f34b7fd6114b7738598b3aaeb0018775914d3bcbc03f68b797060d3fa9"
     },
     {
         "slug":  "create-deco",
@@ -766,6 +894,22 @@
         "size":  1110283,
         "sha1":  "23b51613302186856432a1b95934eeeb844c5925",
         "sha512":  "a45688d4b94800c0627bcc895ec61f7eef9cdb1e78c6b946d703ed8d50164742ac9e06de4d05e51c8ce61c0b0ab20bb3205dc8230f27993335e6cde212000ab2"
+    },
+    {
+        "slug":  "create-encased",
+        "id":  "hSSqdyU1",
+        "title":  "Create Encased",
+        "version":  "1.21.1-1.10.1-fix1",
+        "type":  "release",
+        "date":  "2026-11-17",
+        "by":  "mods.txt",
+        "client":  "required",
+        "server":  "required",
+        "filename":  "Create Encased-1.21.1-1.10.1-fix1.jar",
+        "url":  "https://cdn.modrinth.com/data/hSSqdyU1/versions/tFR79nyG/Create%20Encased-1.21.1-1.10.1-fix1.jar",
+        "size":  3396620,
+        "sha1":  "2499c4fb1c18638206f230d55b7c8335e621ee78",
+        "sha512":  "3d0b98164205c6621bf4f3cbbf9b56c232ab760dbc9ddeaa90401c4fb5afdcef4e6bfe69c4f797d3895ee7b4c82bf1b890cfe5923bc1c927b3f5ef5308b81af4"
     },
     {
         "slug":  "create-enchantable-machinery",
@@ -992,6 +1136,22 @@
         "sha512":  "f4c45ed686fe617311d6debadcb6ace5963e66f8cfe0cfed398231f081f87407070efc7a73c8b695d158f1d87a97180737b9107a46771e77df2bc9a7dc715ebd"
     },
     {
+        "slug":  "emi-create-schematics",
+        "id":  "5bgqgixq",
+        "title":  "EMI: Create Schematics",
+        "version":  "1.1.1",
+        "type":  "release",
+        "date":  "2026-11-30",
+        "by":  "mods.txt",
+        "client":  "required",
+        "server":  "unsupported",
+        "filename":  "emi_create_schematics-1.1.1.jar",
+        "url":  "https://cdn.modrinth.com/data/5bgqgixq/versions/hGVRaiQ5/emi_create_schematics-1.1.1.jar",
+        "size":  228737,
+        "sha1":  "369c0955ae3210c7e0e5fdac637cbb9dd25f994b",
+        "sha512":  "bc71e6bfbd8ffe5bad9038302dcc155df5fe256011cc1ec5a24d77015ec84ebe46cd29d436ff2227eb94dfc04dc28eba358aa50ab825cff5a5641c9c6969f0f2"
+    },
+    {
         "slug":  "enchanting-infuser",
         "id":  "ePv85y52",
         "title":  "Enchanting Infuser",
@@ -1006,6 +1166,22 @@
         "size":  200056,
         "sha1":  "62bfa1cf50abeb3034cd4477e6c995e16ab7965c",
         "sha512":  "2f99f87e8ebfbbb19aeb3e92844e24cb0d6f88c5aadc146779963a1a3276f1212debfd7461c740f313991ee2fcfc5046f1199fc7611976d618c5b204ce60e295"
+    },
+    {
+        "slug":  "enchantment-descriptions",
+        "id":  "UVtY3ZAC",
+        "title":  "Enchantment Descriptions",
+        "version":  "21.1.11",
+        "type":  "release",
+        "date":  "2026-08-20",
+        "by":  "mods.txt",
+        "client":  "required",
+        "server":  "optional",
+        "filename":  "enchdesc-neoforge-1.21.1-21.1.11.jar",
+        "url":  "https://cdn.modrinth.com/data/UVtY3ZAC/versions/IktklYWh/enchdesc-neoforge-1.21.1-21.1.11.jar",
+        "size":  82648,
+        "sha1":  "4d453df785ac21e0e7389cba949f4fa460c3e267",
+        "sha512":  "b12eb7f5fe460b865d54c23aee04bb72ea47fd9681d29cf46d96ad672cbe8e5bb5cbce5b87baafc69146aee468c567cf6eeedc42fec08169fb4395c39ef92252"
     },
     {
         "slug":  "entityculling",
@@ -1264,6 +1440,22 @@
         "sha512":  "68b0d915e41fb0ce9d12a8c580d688a604770ded2b21e963058aa6d80cbc5661c481416d051a541395b5c79f461edcb658046e53cfcfb405179a450662ed01b5"
     },
     {
+        "slug":  "inventory-profiles-next",
+        "id":  "O7RBXm3n",
+        "title":  "Inventory Profiles Next",
+        "version":  "neoforge-1.21.1-2.2.5",
+        "type":  "release",
+        "date":  "2026-03-25",
+        "by":  "mods.txt",
+        "client":  "required",
+        "server":  "unsupported",
+        "filename":  "InventoryProfilesNext-neoforge-1.21.1-2.2.5.jar",
+        "url":  "https://cdn.modrinth.com/data/O7RBXm3n/versions/vjuNnHLv/InventoryProfilesNext-neoforge-1.21.1-2.2.5.jar",
+        "size":  1295466,
+        "sha1":  "b09d7c0820c233ea34af54d0a3ab7ed510b32dcc",
+        "sha512":  "521296cc7e4fa48e06eb0c00d430968c7b879946db5b02e632cc724672759ac152e11bd9d320bd09f7418edd6fe4ece521a1a2cac49d7f5687519c69a0bcbf12"
+    },
+    {
         "slug":  "iris",
         "id":  "YL57xq9U",
         "title":  "Iris Shaders",
@@ -1310,6 +1502,22 @@
         "size":  301532,
         "sha1":  "beb78d81a4d5768780c8566fa869ced5dbe08263",
         "sha512":  "20a0b808b5e1ea0e7251bd9ac5161bd96cf504b054f27f85343980956980210be6b364e8d6cbadbde9a6588550afd24e66ee5f17480839998772dc9de719ad64"
+    },
+    {
+        "slug":  "jamlib",
+        "id":  "IYY9Siz8",
+        "title":  "JamLib",
+        "version":  "1.3.6+1.21.1",
+        "type":  "release",
+        "date":  "2026-03-16",
+        "by":  "rightclickharvest",
+        "client":  "required",
+        "server":  "required",
+        "filename":  "jamlib-neoforge-1.3.6+1.21.1.jar",
+        "url":  "https://cdn.modrinth.com/data/IYY9Siz8/versions/n6UM6TcS/jamlib-neoforge-1.3.6%2B1.21.1.jar",
+        "size":  188553,
+        "sha1":  "0e422dd29b3f82eaf2a450a0370ace82b8d00f82",
+        "sha512":  "c544322a31b5f3fe045cf80eb39e6bd59f91f209a0e510731daa0a6403a273f582769bb26277ef767b4c1ca6438316959d31a6a08e5aa4b1b5a9184a370e5135"
     },
     {
         "slug":  "jei",
@@ -1374,6 +1582,22 @@
         "size":  7545646,
         "sha1":  "85b436c4fcbb72515ead36e164afae7f92411216",
         "sha512":  "d57d343ec737e4f2eef21a5e06a946b68c5694db4bc379f39e241a153ef134bb1d40c5871a0ba5e6379cde9dc8b5993945092807503fd22a21c9c3036c47f913"
+    },
+    {
+        "slug":  "libipn",
+        "id":  "onSQdWhM",
+        "title":  "libIPN",
+        "version":  "neoforge-1.21.1-6.6.3",
+        "type":  "release",
+        "date":  "2026-03-25",
+        "by":  "inventory-profiles-next",
+        "client":  "required",
+        "server":  "unsupported",
+        "filename":  "libIPN-neoforge-1.21.1-6.6.3.jar",
+        "url":  "https://cdn.modrinth.com/data/onSQdWhM/versions/BGe4KMlE/libIPN-neoforge-1.21.1-6.6.3.jar",
+        "size":  626146,
+        "sha1":  "baab9e8cae3d2b77b5e172b5694e465ee9f30d4a",
+        "sha512":  "89383465eb8dfa296e7518dd0e6ddc1a242f4537a3183425f2319c79a3e97843ded0f5e13f86b095f2f09beacd2a1f249f554e0f4e18291209720826031a8b93"
     },
     {
         "slug":  "liteminer",
@@ -1776,6 +2000,22 @@
         "sha512":  "4bb66bcac82fede4053f94bedb6e898bd23f236587c7898b0d8ed4c88e09da8ecf2d76ed58e838207c513d8b1ca30783971ff140f5b0fab7bf368ce39166877a"
     },
     {
+        "slug":  "natures-compass",
+        "id":  "fPetb5Kh",
+        "title":  "Nature\u0027s Compass",
+        "version":  "1.21.1-3.4.0-neoforge",
+        "type":  "release",
+        "date":  "2026-04-08",
+        "by":  "mods.txt",
+        "client":  "required",
+        "server":  "required",
+        "filename":  "NaturesCompass-1.21.1-3.4.0-neoforge.jar",
+        "url":  "https://cdn.modrinth.com/data/fPetb5Kh/versions/nFniEtJV/NaturesCompass-1.21.1-3.4.0-neoforge.jar",
+        "size":  224657,
+        "sha1":  "e19721873bebc4dbc1674bb101af39d0ea406b95",
+        "sha512":  "5314b536bcb9a594a9cf2bbd46c82468d17e1559bd6c00da9d91e96c0814f50416799a011705f0d184bd731dac3f03dec009c76fea3d02b3556a6013f9649014"
+    },
+    {
         "slug":  "not-enough-animations",
         "id":  "MPCX6s5C",
         "title":  "Not Enough Animations",
@@ -1806,6 +2046,22 @@
         "size":  355748,
         "sha1":  "ae8e1cbd5de6cf6f450bb44cd69cd284dad690dd",
         "sha512":  "b35a9dfdc7180ca851aea378ee4687e18b3aae717c16870a7762afc67dc0c77598fb2c4a62cb12d6ed0eacf7c9166520e0a3e7dce20da09817065d27e62c8b44"
+    },
+    {
+        "slug":  "ok-zoomer",
+        "id":  "aXf2OSFU",
+        "title":  "Ok Zoomer - It\u0027s Zoom!",
+        "version":  "10.0.0-beta.15",
+        "type":  "release",
+        "date":  "2026-12-15",
+        "by":  "mods.txt",
+        "client":  "required",
+        "server":  "unsupported",
+        "filename":  "ok_zoomer-neo-10.0.0-beta.15.jar",
+        "url":  "https://cdn.modrinth.com/data/aXf2OSFU/versions/byiGSVuQ/ok_zoomer-neo-10.0.0-beta.15.jar",
+        "size":  216719,
+        "sha1":  "5369f0e28e93230d04c026cb31ef4d364799ad77",
+        "sha512":  "8a38c306eb3cfa6531fa403a09921b3a50f0175f54946567c2e227cc526aae156a624ff947bede189bf5de33b828183579bc22d50f4a78206cf69940b3ef6be1"
     },
     {
         "slug":  "papyrus-config-lib",
@@ -1854,6 +2110,22 @@
         "size":  326063,
         "sha1":  "007d52a42020a331d5272495f6d676e0ad1a2c13",
         "sha512":  "4f3a9c5974132f3638c262c56b0c2886df2bc58027c961aa11d06d0ae2e608b63f24f949b2f8c240989e2a1bfe303fd237c5f2d49269453ad6c2ff1f85f2c648"
+    },
+    {
+        "slug":  "prickle",
+        "id":  "aaRl8GiW",
+        "title":  "Prickle",
+        "version":  "21.1.11",
+        "type":  "release",
+        "date":  "2025-09-04",
+        "by":  "enchantment-descriptions",
+        "client":  "required",
+        "server":  "required",
+        "filename":  "prickle-neoforge-1.21.1-21.1.11.jar",
+        "url":  "https://cdn.modrinth.com/data/aaRl8GiW/versions/EE1FHDyD/prickle-neoforge-1.21.1-21.1.11.jar",
+        "size":  84812,
+        "sha1":  "5174059ecf97340a0de5ef211b938de26c4eaa36",
+        "sha512":  "154d42795ccf1f3e07714775cdb82fd5db17574319286ced13d86b0456b64e4cf5bb89ffbcbfcefce67b73ed0b83e4e2944e493d79d9a385ff9de23006ee7bf5"
     },
     {
         "slug":  "project-mmo",
@@ -1968,6 +2240,22 @@
         "sha512":  "636ea463f104a74c47c008881def5f49ccf3cb8a1f3301681d4724ba8a721a78fd2b18cfc1c838fb001130d3d7bf4cd134a70d934e7e6d12f0c6f2f00be6580c"
     },
     {
+        "slug":  "rightclickharvest",
+        "id":  "Cnejf5xM",
+        "title":  "RightClickHarvest",
+        "version":  "4.7.2+1.21.1",
+        "type":  "release",
+        "date":  "2026-11-22",
+        "by":  "mods.txt",
+        "client":  "unsupported",
+        "server":  "required",
+        "filename":  "rightclickharvest-neoforge-4.7.2-1.21.1.jar",
+        "url":  "https://cdn.modrinth.com/data/Cnejf5xM/versions/HyE2GtVg/rightclickharvest-neoforge-4.7.2-1.21.1.jar",
+        "size":  288106,
+        "sha1":  "e3a13ebe2468dd0cfd8485a57287ee8b1db725eb",
+        "sha512":  "3179d1677baef40328ad3c46be047b6e00a0b3f8cb0a2ea3fd398642ad37d58b985b58463a5ef9cb90a26c76a1ac4dcf2707e05ac55baa1f332a208fa29ca632"
+    },
+    {
         "slug":  "sable",
         "id":  "T9PomCSv",
         "title":  "Sable",
@@ -1982,6 +2270,22 @@
         "size":  13035732,
         "sha1":  "862dac46490b223a6fa1b3034a4689161a02a44c",
         "sha512":  "3256611d44bb29e496e529adbaa00e9c7afea63b8f78241ee75bc8109d84526e32d92f040affa5491b8d4e5165d3c307474256607fe10545eb7ee130dd31f3eb"
+    },
+    {
+        "slug":  "searchables",
+        "id":  "fuuu3xnx",
+        "title":  "Searchables",
+        "version":  "1.0.2",
+        "type":  "release",
+        "date":  "2024-10-21",
+        "by":  "controlling",
+        "client":  "required",
+        "server":  "unsupported",
+        "filename":  "Searchables-neoforge-1.21.1-1.0.2.jar",
+        "url":  "https://cdn.modrinth.com/data/fuuu3xnx/versions/iEE85X0w/Searchables-neoforge-1.21.1-1.0.2.jar",
+        "size":  77326,
+        "sha1":  "5b8a0b43a474c066371b2e16f9bfb88622552a74",
+        "sha512":  "d0824bac1900142ac9a53e68f7ec3b4c0d33d9366bbd3f1d0d93eed860e5eb6b5e6f5a215a69bfffa70bcb48573ff49b5a12bbaa96096ceac6636000d506027a"
     },
     {
         "slug":  "seasonhud",
@@ -2014,6 +2318,22 @@
         "size":  163020,
         "sha1":  "6b98eb4e64344bb8aba424187ed08bf04e59dccf",
         "sha512":  "a85209de65af7999b29af850e05ad3a045c208a005ec3a7e4e66a58f1c9d90fda501ba80a6245209a4aad856ee053c21c4f679efe8c02981746e907915e31fe1"
+    },
+    {
+        "slug":  "shulkerboxtooltip",
+        "id":  "2M01OLQq",
+        "title":  "Shulker Box Tooltip",
+        "version":  "5.1.9+1.21.1-neoforge",
+        "type":  "release",
+        "date":  "2026-03-16",
+        "by":  "mods.txt",
+        "client":  "required",
+        "server":  "optional",
+        "filename":  "shulkerboxtooltip-neoforge-5.1.9+1.21.1.jar",
+        "url":  "https://cdn.modrinth.com/data/2M01OLQq/versions/IuqNIoAi/shulkerboxtooltip-neoforge-5.1.9%2B1.21.1.jar",
+        "size":  381204,
+        "sha1":  "bddbccd689529f7f7ab04479e62c5e09b0be6be5",
+        "sha512":  "805e4566c63d240d9ec01fa0b785e1b6d5be323db9476a041b96cb026e19496f00d5a14d3a94ce999884e44bc5cd7e725ece6f13f7d5952acc274ffb1fc183ab"
     },
     {
         "slug":  "slice-and-dice",

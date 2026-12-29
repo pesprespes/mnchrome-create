@@ -160,3 +160,20 @@ yungs-better-nether-fortresses
 mes-moogs-end-structures
 yungs-better-end-island
 async-locator-refined   # /locate, mapy a oci endu hledaji na pozadi, server nezamrzne
+
+# --- Rozsireni 0.9.2
+createbetterfps   # vic FPS u Create se shadery
+create-encased
+create_oxidized
+create-copper-zinc
+emi-create-schematics
+ok-zoomer
+# pomocnici pro hrace
+inventory-profiles-next   # trideni inventare, zamcene sloty
+controlling   # hledani v nastaveni klaves
+shulkerboxtooltip
+enchantment-descriptions
+natures-compass
+comforts
+rightclickharvest
+clumps
