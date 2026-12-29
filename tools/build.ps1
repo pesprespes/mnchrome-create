@@ -1,5 +1,5 @@
 # Builds dist/MNCHROME-CREATE-<version>.mrpack from tools/lock.json + spawner-treasure/ + goals/ + tweaks/ + treasure/
-param([string]$Version = '0.9.4', [string]$NeoForge = '21.1.269')
+param([string]$Version = '0.9.5', [string]$NeoForge = '21.1.269')
 $ErrorActionPreference = 'Stop'
 Add-Type -AssemblyName System.IO.Compression, System.IO.Compression.FileSystem
 $root = Split-Path $PSScriptRoot

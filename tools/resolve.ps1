@@ -16,6 +16,7 @@ $worker = {
     }
     [pscustomobject]@{ req = $id; p = $null; v = @(); err = $e }
 }
+$foreign = @('voxy'); $skip = @('P7dR8mSH')   # P7dR8mSH = Fabric API, the pack has Forgified Fabric API instead
 $by = @{}; $pin = @{}; $seen = @{}; $got = @{}; $lock = @(); $incompat = @(); $problems = @()
 $wave = @(Get-Content "$PSScriptRoot\mods.txt" | ForEach-Object { ($_ -replace '#.*', '').Trim() } | Where-Object { $_ })
 $wave = @($wave | ForEach-Object { $a = $_ -split '@'; if ($a[1]) { $pin[$a[0]] = $a[1] }; $a[0] })
@@ -33,6 +34,8 @@ while ($wave.Count) {
         $p = $r.p
         if ($got.ContainsKey($p.id)) { continue }
         $got[$p.id] = $p.slug
+        # a pinned version may be built for another MC version (Voxy 1.21.11, loaded on 1.21.1 by Roxy)
+        if ($pin[$r.req] -and @($r.v | ForEach-Object { $_.id }) -notcontains $pin[$r.req] -and $r.req -in $foreign) { $r.v = @(Invoke-RestMethod "https://api.modrinth.com/v2/version/$($pin[$r.req])" -TimeoutSec 20) }
         if (-not $r.v.Count) { $problems += "NO 1.21.1 NEOFORGE VERSION: $($p.slug) (by $($by[$r.req]))"; continue }
         $sorted = @($r.v | Sort-Object { [datetime]$_.date_published } -Descending)
         $v = $null
@@ -53,7 +56,7 @@ while ($wave.Count) {
         foreach ($d in $v.dependencies) {
             if (-not $d.project_id) { continue }
             if ($d.dependency_type -eq 'incompatible') { $incompat += [pscustomobject]@{ a = $p.slug; b = $d.project_id } }
-            if ($d.dependency_type -eq 'required') {
+            if ($d.dependency_type -eq 'required' -and $d.project_id -notin $skip) {
                 if ($d.version_id -and -not $pin[$d.project_id]) { $pin[$d.project_id] = $d.version_id }
                 if (-not $by[$d.project_id]) { $by[$d.project_id] = $p.slug }
                 $next += $d.project_id

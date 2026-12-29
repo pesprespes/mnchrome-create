@@ -160,6 +160,22 @@
         "sha512":  "286127f99708d1e2723e1dcc9104ebcab258f04db92040fc2394e5b7faf36d731ef3b84e592d94ec0d0f7f899eca84f806b1e012223da4894d4d8af5030ffe0f"
     },
     {
+        "slug":  "artifacts",
+        "id":  "P0Mu4wcQ",
+        "title":  "Artifacts",
+        "version":  "13.2.5",
+        "type":  "release",
+        "date":  "2026-09-02",
+        "by":  "mods.txt",
+        "client":  "required",
+        "server":  "required",
+        "filename":  "artifacts-neoforge-13.2.5.jar",
+        "url":  "https://cdn.modrinth.com/data/P0Mu4wcQ/versions/lMfuK0o7/artifacts-neoforge-13.2.5.jar",
+        "size":  1086922,
+        "sha1":  "fb6cd3be2d034dde369ffd7558c95c6daa44189e",
+        "sha512":  "9079bc8a22c237881b22b38027bbab2a8a2e685a1f49c1e1e0e5796f3e0a5509a130d73753c7b2980f12e4f00845f8e8c967ee969f1eadcd52139c2780afe09d"
+    },
+    {
         "slug":  "async-locator-refined",
         "id":  "LUIHK4LD",
         "title":  "Async Locator Refined",
@@ -288,6 +304,22 @@
         "sha512":  "1df21a9eb6aaf3bcd3ae0f3d841f815b972e17a2b00b20dc765796b9dffc7daf30b6d6a4cdb182e5bce7bc8440870206ebfa6beea16e9d96e5226dd0e742f788"
     },
     {
+        "slug":  "blossom-blade",
+        "id":  "UMmSTwE0",
+        "title":  "Blossom Blade",
+        "version":  "1.3+mod",
+        "type":  "release",
+        "date":  "2024-10-12",
+        "by":  "mods.txt",
+        "client":  "optional",
+        "server":  "required",
+        "filename":  "blossom-blade-1.3.jar",
+        "url":  "https://cdn.modrinth.com/data/UMmSTwE0/versions/k9trRweh/blossom-blade-1.3.jar",
+        "size":  338528,
+        "sha1":  "4bdab789fd847e96a26f305910d12d2e2a32d19d",
+        "sha512":  "07b536e60b93984d937c34497c9fed5a3b6bf6a2b75b8222a4ee667a858c8d2f3026cffffa94212d61d27e2ccd666d77e504e5c487b583f034885a72624ed158"
+    },
+    {
         "slug":  "bocchud",
         "id":  "zfPoD7Tm",
         "title":  "BoccHUD",
@@ -366,6 +398,22 @@
         "size":  370879,
         "sha1":  "8c82ba56cc0341633ecebde9480c69cc48d98ddf",
         "sha512":  "c1a5915bdf3f15ebfd51bbf501fc76a5c95508d72557f7ae0cb85af2a63cf35f1b8f7844a705f02c29d86a1b2682b5ef3aae1f32e59194edcae52ea40ed402fe"
+    },
+    {
+        "slug":  "climate-rivers",
+        "id":  "DzZWws4q",
+        "title":  "Climate Rivers",
+        "version":  "v21.1.3-1.21.1-NeoForge",
+        "type":  "release",
+        "date":  "2025-10-17",
+        "by":  "mods.txt",
+        "client":  "unsupported",
+        "server":  "required",
+        "filename":  "ClimateRivers-v21.1.3-1.21.1-NeoForge.jar",
+        "url":  "https://cdn.modrinth.com/data/DzZWws4q/versions/qHngFoBS/ClimateRivers-v21.1.3-1.21.1-NeoForge.jar",
+        "size":  56642,
+        "sha1":  "6df9f2ee359a46de5c0baa29b426c541e06f50bd",
+        "sha512":  "7d4d2c76b90149dfac47ce755efe2d809e42aefc4f43cfc8a42a777805ed75936d1adb215c15a3c08fd3b6662da05f38fe68a1cab78024d46970901fff034766"
     },
     {
         "slug":  "clumps",
@@ -1056,22 +1104,6 @@
         "sha512":  "5e8666e25e280d619a1a8c74d35918fcfe9642416bf7c4d546284467d6ba080bd026893e9e4761ce98a1fb8395b2dcfdbdc51412263d069f6db1a3ec76bbfaa8"
     },
     {
-        "slug":  "distanthorizons",
-        "id":  "uCdwusMi",
-        "title":  "Distant Horizons",
-        "version":  "3.5.0-1.21.1",
-        "type":  "release",
-        "date":  "2026-12-24",
-        "by":  "mods.txt",
-        "client":  "optional",
-        "server":  "optional",
-        "filename":  "DistantHorizons-3.5.0-1.21.1-fabric-neoforge.jar",
-        "url":  "https://cdn.modrinth.com/data/uCdwusMi/versions/tEprc6zx/DistantHorizons-3.5.0-1.21.1-fabric-neoforge.jar",
-        "size":  30336220,
-        "sha1":  "796018fcae060183766e11ae803f8064c722b9e3",
-        "sha512":  "0d939a77f8431c2c609617633b13c7fd9bc407c2a1c5fd73b8362e55c64705544e7bd2d0944f5c2069fce7cd081f7334f4e5a231cdc5cdaf156b7420e83e130b"
-    },
-    {
         "slug":  "dungeons-and-taverns",
         "id":  "tpehi7ww",
         "title":  "Dungeons and Taverns",
@@ -1102,6 +1134,22 @@
         "size":  456636,
         "sha1":  "bb021918037fb2ceba03456948eaa966c7f28d53",
         "sha512":  "8d74ed2130cc8b5b07b71378abb645f2e6326580b5f3a8ceb5ab3ae7be8a80d17b2e9afb302b82173d572f65e415696786de58676968c818879731404e23806e"
+    },
+    {
+        "slug":  "elysium-api",
+        "id":  "6YTvv3aI",
+        "title":  "Elysium API",
+        "version":  "1.21.1-2.0.1",
+        "type":  "release",
+        "date":  "2026-08-22",
+        "by":  "jadens-nether-expansion",
+        "client":  "optional",
+        "server":  "optional",
+        "filename":  "ElysiumAPI-1.21.1-2.0.1.jar",
+        "url":  "https://cdn.modrinth.com/data/6YTvv3aI/versions/d2JaQ362/ElysiumAPI-1.21.1-2.0.1.jar",
+        "size":  307526,
+        "sha1":  "01754addbc1d0607d81fcd37e0605138bec4ceaf",
+        "sha512":  "22daa9fa8018baeeaaec1d5c3e91e13099300208ca2c6d57fbba63d9fddef583a097b9ebe0b590b5095f48a449c6230cdf193d22d4d7501c9725918d984448db"
     },
     {
         "slug":  "emi",
@@ -1264,6 +1312,22 @@
         "sha512":  "babad424d23c39f196d931f4c63ba0d9f35791f59d5dee03daca3b9c3700430e7677f10a580f1567db6ae93e59fa5bd5b59b73a6d0a160e5a7200f7a15c7bdd0"
     },
     {
+        "slug":  "forgified-fabric-api",
+        "id":  "Aqlf1Shp",
+        "title":  "Forgified Fabric API",
+        "version":  "0.116.15+2.3.6+1.21.1",
+        "type":  "release",
+        "date":  "2026-10-15",
+        "by":  "roxy",
+        "client":  "required",
+        "server":  "required",
+        "filename":  "forgified-fabric-api-0.116.15+2.3.6+1.21.1.jar",
+        "url":  "https://cdn.modrinth.com/data/Aqlf1Shp/versions/C4eskNuR/forgified-fabric-api-0.116.15%2B2.3.6%2B1.21.1.jar",
+        "size":  5612888,
+        "sha1":  "1fe1ca9f440cd30c86186e42505694b70ececc11",
+        "sha512":  "470ae4e8569484e6942a2f7e09a37ae58a58e0ad44f49f0d483db88024db19d41bfac3c68221c38623829871ade9d89bc5aa31cf0e682e798b2f9029b808011d"
+    },
+    {
         "slug":  "fragmentum",
         "id":  "49C5QgTK",
         "title":  "Fragmentum",
@@ -1392,6 +1456,22 @@
         "sha512":  "f3083b01267e7c674c4b42f45a317c93ee7723443cba2051fe5bc593638b533b0fe90699e2101661c934dff458eab693cce4e188533bfe977778c249563a2fa5"
     },
     {
+        "slug":  "chunky",
+        "id":  "fALzjamp",
+        "title":  "Chunky",
+        "version":  "1.4.23",
+        "type":  "release",
+        "date":  "2025-04-04",
+        "by":  "mods.txt",
+        "client":  "optional",
+        "server":  "optional",
+        "filename":  "Chunky-NeoForge-1.4.23.jar",
+        "url":  "https://cdn.modrinth.com/data/fALzjamp/versions/LuFhm4eU/Chunky-NeoForge-1.4.23.jar",
+        "size":  340572,
+        "sha1":  "ab0c74743a653020fe2dfc4986b43e893947f3e9",
+        "sha512":  "2db769dd723f243a21e1881e7c9f825e9c193da6f2bed454b70cb6fa9e51c57f63fdcf017c0657bbd26f7bba30815413e27c74d3c7be0783390a96ee9baa4bf7"
+    },
+    {
         "slug":  "immediatelyfast",
         "id":  "5ZwdcRci",
         "title":  "ImmediatelyFast",
@@ -1470,6 +1550,22 @@
         "size":  726853,
         "sha1":  "88ee316e68900080b017f60c12162e2731924cf8",
         "sha512":  "dad9755dce8d85d914fc4df2baa0211f13e5839a71c1925fdd01f69081a95e30a2934e6273f8b01f0169adebe7a9dae57a8d904de0c4cb36dc17369bb474f0f2"
+    },
+    {
+        "slug":  "jadens-nether-expansion",
+        "id":  "v3UlehfS",
+        "title":  "Jaden\u0027s Nether Expansion",
+        "version":  "2.4.1",
+        "type":  "release",
+        "date":  "2026-08-22",
+        "by":  "mods.txt",
+        "client":  "required",
+        "server":  "required",
+        "filename":  "Jadens-Nether-Expansion-2.4.1.jar",
+        "url":  "https://cdn.modrinth.com/data/v3UlehfS/versions/NactTrv2/Jadens-Nether-Expansion-2.4.1.jar",
+        "size":  21052417,
+        "sha1":  "ccbf6bce83cb9c73c3160a5395fb898132205117",
+        "sha512":  "61a88089177a957999c244decd07683559f1d452552c4fc4fd61cafb721bb85c4752558d57777b2cb0e82719b079178c3c6bd67c509b870c7bb279dce9dfb675"
     },
     {
         "slug":  "jade-sable-compat",
@@ -1630,6 +1726,22 @@
         "size":  1023751,
         "sha1":  "88cdded5b617e19b4d2676948b5550699de23578",
         "sha512":  "6c02b8b269269d5aa84cb03bf824a1b5d52838e806c2fec8727eb4049925592dac9bb65c996858751fbb722f22ac59c4be09860e1f01e8f7b97c95be3faf7a57"
+    },
+    {
+        "slug":  "lodestonelib",
+        "id":  "bN3xUWdo",
+        "title":  "Lodestone",
+        "version":  "1.8.2",
+        "type":  "release",
+        "date":  "2026-01-12",
+        "by":  "jadens-nether-expansion",
+        "client":  "required",
+        "server":  "required",
+        "filename":  "lodestone-1.21.1-1.8.2.jar",
+        "url":  "https://cdn.modrinth.com/data/bN3xUWdo/versions/CohX6yP1/lodestone-1.21.1-1.8.2.jar",
+        "size":  818829,
+        "sha1":  "d1f7c638fac5192e01b1873f27e694a3c262ad11",
+        "sha512":  "6917080339b982d96cb4a7c98205ade5d89730191bc9113f4f8cd36bb1a760a91ad2421c8869c7063f8dea22a200d7d1896e0bb5e0e64119bb7590e32a998a23"
     },
     {
         "slug":  "loot-journal",
@@ -2224,6 +2336,22 @@
         "sha512":  "3179d1677baef40328ad3c46be047b6e00a0b3f8cb0a2ea3fd398642ad37d58b985b58463a5ef9cb90a26c76a1ac4dcf2707e05ac55baa1f332a208fa29ca632"
     },
     {
+        "slug":  "roxy",
+        "id":  "Ap78bKTp",
+        "title":  "Roxy",
+        "version":  "0.5.1+1.21.1-neoforge",
+        "type":  "release",
+        "date":  "2026-12-27",
+        "by":  "mods.txt",
+        "client":  "required",
+        "server":  "unsupported",
+        "filename":  "roxy-1.21.1-NeoForge-0.5.1.jar",
+        "url":  "https://cdn.modrinth.com/data/Ap78bKTp/versions/SQcEe4E5/roxy-1.21.1-NeoForge-0.5.1.jar",
+        "size":  6420300,
+        "sha1":  "2425bc5551dfb176354973b83cce89ef88a77d03",
+        "sha512":  "fc794cc1d8ef9e4535612ad0cb32f7999d42ee25de8c1aa8b4b2f3816df6067b09e25cd581544b7eb6447f1218f2d41b91ea6c55d292309d5a771edc8ba7223b"
+    },
+    {
         "slug":  "sable",
         "id":  "T9PomCSv",
         "title":  "Sable",
@@ -2318,6 +2446,22 @@
         "size":  1356389,
         "sha1":  "bfcb12d13465caf6743f200fbd755b72705011e4",
         "sha512":  "18fc9c70d2958ad6a0e7106ca2a5659d664fe9d5001a02afbd0c7d6980749764fcd90203abb2b9c6d7b1c8e564e421be04dfca1aeb25974371d7deeabf4b96a3"
+    },
+    {
+        "slug":  "snow-under-trees",
+        "id":  "Q3vyMuj2",
+        "title":  "Snow Under Trees",
+        "version":  "v1.7",
+        "type":  "release",
+        "date":  "2026-11-15",
+        "by":  "mods.txt",
+        "client":  "unsupported",
+        "server":  "required",
+        "filename":  "snowundertrees-1.21.1-1.7.jar",
+        "url":  "https://cdn.modrinth.com/data/Q3vyMuj2/versions/OYaUDns6/snowundertrees-1.21.1-1.7.jar",
+        "size":  33281,
+        "sha1":  "6efae152672029a2347943e7d38850b07aa0e27e",
+        "sha512":  "1dfa76b08955af43652732360670b08fb2cb363ab9ac2531d81df16fc86f59f835ef8259fa61bbe86744a7729df6eeea7cb0328da268200f0e2d2ac8b23711d9"
     },
     {
         "slug":  "sodium",
@@ -2560,6 +2704,54 @@
         "sha512":  "e07b9cb54f078b7bf74c925c5cebd6643f0b4c210b8f94474e68659b69468ece7d61432f70eafe7abaa1dfa798e4638aad297987c121dc127588c2623b7f7a81"
     },
     {
+        "slug":  "terrablender",
+        "id":  "kkmrDlKT",
+        "title":  "TerraBlender",
+        "version":  "4.1.0.8",
+        "type":  "beta",
+        "date":  "2025-01-05",
+        "by":  "climate-rivers",
+        "client":  "required",
+        "server":  "required",
+        "filename":  "TerraBlender-neoforge-1.21.1-4.1.0.8.jar",
+        "url":  "https://cdn.modrinth.com/data/kkmrDlKT/versions/6e8GCrLb/TerraBlender-neoforge-1.21.1-4.1.0.8.jar",
+        "size":  120365,
+        "sha1":  "744394d979b422be560babf9df7a6800ede9ac5b",
+        "sha512":  "9d4b2a1be5139c0fb2fad92ed21805b17d9e83b6ea48e637e018bb14063c1823a206390755dbfe8d025c20fd62ac11cdd84db53ddb956dabaeda01bff57bac50"
+    },
+    {
+        "slug":  "voxy",
+        "id":  "fxxUqruK",
+        "title":  "voxy",
+        "version":  "0.2.16-beta",
+        "type":  "beta",
+        "date":  "2026-05-25",
+        "by":  "mods.txt",
+        "client":  "required",
+        "server":  "unsupported",
+        "filename":  "voxy-0.2.16-beta+1.21.11.jar",
+        "url":  "https://cdn.modrinth.com/data/fxxUqruK/versions/H3w2nVdU/voxy-0.2.16-beta%2B1.21.11.jar",
+        "size":  12620254,
+        "sha1":  "280a55279e0860d29146d908cd8a0246a12e2537",
+        "sha512":  "d5159e2e745a9c50f16c67c54303b8a991dc5a1954e5cd7edc235c6f24ad2a045cb493e128717ed4e97352366ae83b03b3d73815342421e631c2a8995c48cccb"
+    },
+    {
+        "slug":  "voxy-seedgen",
+        "id":  "Ey3OuBuM",
+        "title":  "Voxy SeedGen",
+        "version":  "0.3.1",
+        "type":  "beta",
+        "date":  "2026-10-27",
+        "by":  "mods.txt",
+        "client":  "required",
+        "server":  "unsupported",
+        "filename":  "Voxy SeedGen 0.3.1 1.21.1 NeoForge.jar",
+        "url":  "https://cdn.modrinth.com/data/Ey3OuBuM/versions/d4Wve2GS/Voxy%20SeedGen%200.3.1%201.21.1%20NeoForge.jar",
+        "size":  1363106,
+        "sha1":  "c650ceefd51a96cf4983c93b21140300b8477cea",
+        "sha512":  "8a2c61ae5b08d68b5aebb14572e5be792716761650ec92f4ef2afdca32e7341a8ac476c1086e9ef4f614329093f58f5ee81c989928f08c1632a5e25017ba2e4c"
+    },
+    {
         "slug":  "waystones",
         "id":  "LOpKHB2A",
         "title":  "Waystones",
@@ -2624,6 +2816,22 @@
         "sha512":  "4d2d78bc85afa002f682ef344b7284cf1baa4903cc5a11cd1d7bd260ac63952580ae717bab47079540ead633cdd5d8e4fdf230dc99a68bcb7a269500e7dada13"
     },
     {
+        "slug":  "yeetus-experimentus",
+        "id":  "HaaH232J",
+        "title":  "Yeetus Experimentus",
+        "version":  "87.0.0",
+        "type":  "release",
+        "date":  "2024-06-19",
+        "by":  "mods.txt",
+        "client":  "required",
+        "server":  "unsupported",
+        "filename":  "yeetusexperimentus-neoforge-87.0.0.jar",
+        "url":  "https://cdn.modrinth.com/data/HaaH232J/versions/Pp0TjcvD/yeetusexperimentus-neoforge-87.0.0.jar",
+        "size":  570057,
+        "sha1":  "7132c346103d75a7c84da64b35b92e3a6f1ce3da",
+        "sha512":  "cc2dc46dcaa0424c820cb7931fd2ceb3826669934189c011fd1ebd5692cdf7652c725034abec2828bfea2238c9615d6f9c36e3e01e21fc9eb44551eb51e06fe3"
+    },
+    {
         "slug":  "yungs-api",
         "id":  "Ua7DFN59",
         "title":  "YUNG\u0027s API",
@@ -2670,6 +2878,22 @@
         "size":  398130,
         "sha1":  "832f2c17425debe74a9f267f4136f1a0f0221d19",
         "sha512":  "02923a1a97eb81ec13d69bdc6b7e8b36dfb9e6f1a98adfcf103707ec3afde35831ccd4b210e9b3a9c7662541c38ea593a3d94c12171b4072ea7feafa75c95f96"
+    },
+    {
+        "slug":  "yungs-better-jungle-temples",
+        "id":  "z9Ve58Ih",
+        "title":  "YUNG\u0027s Better Jungle Temples",
+        "version":  "1.21.1-NeoForge-3.1.2",
+        "type":  "release",
+        "date":  "2024-11-21",
+        "by":  "mods.txt",
+        "client":  "unsupported",
+        "server":  "required",
+        "filename":  "YungsBetterJungleTemples-1.21.1-NeoForge-3.1.2.jar",
+        "url":  "https://cdn.modrinth.com/data/z9Ve58Ih/versions/P00i2hJn/YungsBetterJungleTemples-1.21.1-NeoForge-3.1.2.jar",
+        "size":  795839,
+        "sha1":  "d6b7ce6cf351b09cbd23147ff166c35cfdc572e8",
+        "sha512":  "eca4233e874a55886c63d2111b8685d479771d3627bad2922582e65b78c51ba74733dc4624aabf91f2a2178a940a72d9209ae33eef74e34f84f07d62256709d9"
     },
     {
         "slug":  "yungs-better-mineshafts",

@@ -89,7 +89,9 @@ ferrite-core
 modernfix
 entityculling
 immediatelyfast
-distanthorizons
+voxy@H3w2nVdU   # misto Distant Horizons; 0.2.16-beta je verze, kterou umi Roxy
+roxy   # nacte Voxy na NeoForge 1.21.1
+voxy-seedgen   # dopocita vzdaleny teren ze seedu
 colorwheel   # Create + Iris shadery
 create-nowheel
 create-smart-bounds
@@ -174,3 +176,13 @@ natures-compass
 comforts
 rightclickharvest
 clumps
+
+# --- Rozsireni 0.9.5
+yungs-better-jungle-temples
+chunky
+yeetus-experimentus
+artifacts
+blossom-blade
+jadens-nether-expansion
+snow-under-trees
+climate-rivers   # tri nove biomy rek (tepla, vlazna, studena)
