@@ -10,5 +10,56 @@
     "size": 57748,
     "sha1": "de3fe2fb936ddefdf6148cd1763dbd915b702377",
     "sha512": "69ffd2499c053ae9c5c2a3d470f1ba1e3401ad3f8a56f8c3fdc1fd186af4b9d423682bfcd047a811b97a9bbe7a476a7b3f6bfc9ebe4d5f08fa6e833812bb5718"
+  },
+  {
+    "comment": "Truhly ze Sophisticated Storage v texturach Quarku; zapnute v defaults/options.txt (musi byt nad mod_resources)",
+    "title": "Sophisticated Quark",
+    "id": "v3S3PGn8",
+    "slug": "sophisticated-quark",
+    "folder": "resourcepacks",
+    "side": "client",
+    "filename": "Sophisticated Quark.zip",
+    "url": "https://cdn.modrinth.com/data/v3S3PGn8/versions/U3RXovkh/Sophisticated%20Quark.zip",
+    "size": 92190,
+    "sha1": "4daee2337e909ddb3dfa308e89b988f7bad0a807",
+    "sha512": "e382ccc4932052cac96de8ba6b34d92ef6eadd9f1eaa07c8948852302276909e9820f6167f19c3353ed7ea38e8210e331ff3843390cc87c7b43555696c95c165"
+  },
+  {
+    "comment": "Shadery k Euphoria Patches; predvybrane, ale vypnute v config/iris.properties (klavesa K)",
+    "title": "Complementary Shaders - Reimagined",
+    "id": "HVnmMxH1",
+    "slug": "complementary-reimagined",
+    "folder": "shaderpacks",
+    "side": "client",
+    "filename": "ComplementaryReimagined_r5.10.1.zip",
+    "url": "https://cdn.modrinth.com/data/HVnmMxH1/versions/fokAwHpM/ComplementaryReimagined_r5.10.1.zip",
+    "size": 567666,
+    "sha1": "7fc947d1e7032616e39d6adf8a7c5e6fc171b807",
+    "sha512": "0dd864b05e7682b7321111ffce667b7599bf61f8e99a53790a5fd6911cd16809e4b8f381b5d6b316e930e14eafafe1eb8b6e69a99c51459f931078edb224321e"
+  },
+  {
+    "comment": "Dalsi zvuky vesnicanu; zapnute v defaults/options.txt. Puvodni nazev souboru ma znaky paragraf, proto jiny",
+    "title": "Vocal Villagers",
+    "id": "SEt2q8cl",
+    "slug": "vvi",
+    "folder": "resourcepacks",
+    "side": "client",
+    "filename": "Vocal Villagers.zip",
+    "url": "https://cdn.modrinth.com/data/SEt2q8cl/versions/dYoh6GWk/%C2%A7a%C2%A7lVocal%20Villagers%20%C2%A7r%C2%A771.5.zip",
+    "size": 1148267,
+    "sha1": "1f1022ee1a87b6524dce5fa7b6c51188ea161d38",
+    "sha512": "a23021136442512a150a06c557ffd995763d6a4ced24e6b9e2c6ab0c185b243d24bbcafd6a81064d8abdcb4063c59957e2e7efbc70d55f1a93182f3181079c56"
+  },
+  {
+    "comment": "XP i za tezbu, kaceni, farmareni a cestovani. Datapack, protoze jar ma spatne napsany rozsah verzi a hra by nenabehla",
+    "title": "Skelun's XP Reward System",
+    "id": "p48gwXW4",
+    "slug": "xp-reward-system",
+    "folder": "moonlight-global-datapacks",
+    "filename": "SkelunXPRewardSystem-v2.6.2.zip",
+    "url": "https://cdn.modrinth.com/data/p48gwXW4/versions/AyWgJNu3/SkelunXPRewardSystem-v2.6.2%2B1.21-1.21.4.zip",
+    "size": 91009,
+    "sha1": "35fad643bf1fd08efbe3d010d67f4551abc7c1c1",
+    "sha512": "f3f36f835acae4b389e67a22b030366b61fd2807c12171468c0448fa1d461250ff35941f77cae934129e038f5fd08cb1403794fa73929d4b467d51eaa9d4a6aa"
   }
 ]

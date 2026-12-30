@@ -1,0 +1,13 @@
+name = "Better Bees"
+filename = "betterbees-1.6.0-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/zMjnE1QT/versions/8ufyx6Qg/betterbees-1.6.0-neoforge-1.21.1.jar"
+hash-format = "sha512"
+hash = "18121c41fb51e7aca8ceeb5b356e23337845ebc0e12cf8d7a415af7c5f03d56c7b00b97f330678965124399b787594367d252bcfab196d7ebd839a58bc6f852a"
+
+[update]
+[update.modrinth]
+mod-id = "zMjnE1QT"
+version = "8ufyx6Qg"

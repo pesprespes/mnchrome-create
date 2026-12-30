@@ -76,12 +76,12 @@ $files = @($lock | ForEach-Object {
         fileSize = $_.size
     }
 })
-# global datapacks (tools/datapacks.json), downloaded from Modrinth like the mods
+# datapacks and resource packs (tools/datapacks.json), downloaded from Modrinth like the mods; side = client keeps a file off servers
 $files += @((ConvertFrom-Json ([IO.File]::ReadAllText("$PSScriptRoot\datapacks.json"))) | ForEach-Object {
     [ordered]@{
         path = "$($_.folder)/$($_.filename)"
         hashes = [ordered]@{ sha1 = $_.sha1; sha512 = $_.sha512 }
-        env = [ordered]@{ client = 'required'; server = 'required' }
+        env = [ordered]@{ client = 'required'; server = $(if ($_.side -eq 'client') { 'unsupported' } else { 'required' }) }
         downloads = @($_.url)
         fileSize = $_.size
     }
@@ -97,5 +97,7 @@ $fs = [IO.File]::Create($out); $zip = New-Object IO.Compression.ZipArchive($fs, 
 Add-ZipBytes $zip 'modrinth.index.json' ($utf8.GetBytes((ConvertTo-Json $index -Depth 8)))
 foreach ($l in $local) { Add-ZipBytes $zip "overrides/mods/$(Split-Path $l -Leaf)" ([IO.File]::ReadAllBytes($l)) }
 Get-ChildItem "$root\config" -File -Recurse | ForEach-Object { Add-ZipBytes $zip "overrides/config/$($_.FullName.Substring("$root\config\".Length).Replace('\', '/'))" ([IO.File]::ReadAllBytes($_.FullName)) }
+# defaults/ = first-start game options, placed next to config/
+Get-ChildItem "$root\defaults" -File | ForEach-Object { Add-ZipBytes $zip "overrides/$($_.Name)" ([IO.File]::ReadAllBytes($_.FullName)) }
 $zip.Dispose(); $fs.Dispose()
-"Built $out ($($lock.Count) mods + $($local.Count) local + $($files.Count - $lock.Count) datapack)"
+"Built $out ($($lock.Count) mods + $($local.Count) local + $($files.Count - $lock.Count) datapack/resource pack/shaders)"

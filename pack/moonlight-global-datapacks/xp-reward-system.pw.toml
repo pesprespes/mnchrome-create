@@ -1,0 +1,13 @@
+name = "Skelun's XP Reward System"
+filename = "SkelunXPRewardSystem-v2.6.2.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/p48gwXW4/versions/AyWgJNu3/SkelunXPRewardSystem-v2.6.2%2B1.21-1.21.4.zip"
+hash-format = "sha512"
+hash = "f3f36f835acae4b389e67a22b030366b61fd2807c12171468c0448fa1d461250ff35941f77cae934129e038f5fd08cb1403794fa73929d4b467d51eaa9d4a6aa"
+
+[update]
+[update.modrinth]
+mod-id = "p48gwXW4"
+version = "AyWgJNu3"

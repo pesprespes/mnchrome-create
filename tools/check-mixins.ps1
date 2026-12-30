@@ -1,4 +1,5 @@
-# Reports mixin classes that a mod declares but does not contain (crashes the game at launch).
+# Reports mixin classes that a mod declares but does not contain, and mixins built for old Forge (m_123_ / f_123_ names).
+# Both crash the game at launch.
 param([Parameter(Mandatory)][string]$Jars)
 Add-Type -AssemblyName System.IO.Compression, System.IO.Compression.FileSystem
 function Read-Entry($e) { $s = New-Object IO.StreamReader($e.Open()); $x = $s.ReadToEnd(); $s.Dispose(); $x }
@@ -20,6 +21,7 @@ function Scan-Zip($zip, $name) {
             foreach ($q in [regex]::Matches($a, '"([^"]+)"')) {
                 $p = ($pkg + '.' + $q.Groups[1].Value).Replace('.', '/') + '.class'
                 if (-not $names.Contains($p)) { "MISSING  $name : $c [$k] $($q.Groups[1].Value)" }
+                elseif ((Read-Entry $zip.GetEntry($p)) -match '\b[mf]_\d+_') { "SRGNAME  $name : $c [$k] $($q.Groups[1].Value) targets $($Matches[0])" }
             }
         }
     }

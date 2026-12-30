@@ -1,0 +1,13 @@
+name = "Armorer Heal Golem"
+filename = "armorer-heal-golem-1.10.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/CPKlbUiJ/versions/ZuxfFigr/armorer-heal-golem-1.10.0.jar"
+hash-format = "sha512"
+hash = "37d9a0de9d7c6c17763af5edd7554872ca03cf8499259fd7bcabefceaa37e31d72532927c464bef157ab5aaf24ab91cf59954dfb6295a2bd4b48d333e8b6d6ed"
+
+[update]
+[update.modrinth]
+mod-id = "CPKlbUiJ"
+version = "ZuxfFigr"

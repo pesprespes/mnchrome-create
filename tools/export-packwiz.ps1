@@ -34,7 +34,7 @@ foreach ($m in (ConvertFrom-Json ([IO.File]::ReadAllText("$PSScriptRoot\lock.jso
 foreach ($m in (ConvertFrom-Json ([IO.File]::ReadAllText("$PSScriptRoot\datapacks.json")))) {
     $vid = ($m.url -split '/versions/')[1].Split('/')[0]
     $t = @(
-        "name = $(ConvertTo-TomlString $m.title)", "filename = $(ConvertTo-TomlString $m.filename)", 'side = "both"', '',
+        "name = $(ConvertTo-TomlString $m.title)", "filename = $(ConvertTo-TomlString $m.filename)", "side = `"$(if ($m.side) { $m.side } else { 'both' })`"", '',
         '[download]', "url = $(ConvertTo-TomlString $m.url)", 'hash-format = "sha512"', "hash = `"$($m.sha512)`"", '',
         '[update]', '[update.modrinth]', "mod-id = `"$($m.id)`"", "version = `"$vid`"", ''
     ) -join "`n"
@@ -45,13 +45,15 @@ foreach ($m in (ConvertFrom-Json ([IO.File]::ReadAllText("$PSScriptRoot\datapack
 # dist keeps jars of older builds: ship only the newest version of each local mod
 Get-ChildItem "$root\dist\mnchrome-*.jar" | Group-Object { $_.BaseName -replace '-[\d.]+$' } | ForEach-Object { $_.Group | Sort-Object { [version]($_.BaseName -replace '^.*-') } | Select-Object -Last 1 } | ForEach-Object { Copy-Item $_.FullName "$out\mods\"; Add-IndexFile "mods/$($_.Name)" }
 # preserve = keep the player's own changes once the file exists; files in $forced hold pack balance and are overwritten when they change
-$forced = @('create_enchantment_industry-server.toml')
+$forced = @('create_enchantment_industry-server.toml', 'servercore/config.yml', 'gravestone-server.toml', 'superbosses-common.toml', 'waystones-common.toml', 'sereneseasons/seasons.toml', 'trmt.json', 'create-server.toml', 'create_aeronautics_toolgun-server.toml')
 Get-ChildItem "$root\config" -File -Recurse | ForEach-Object {
     $rel = $_.FullName.Substring("$root\config\".Length).Replace('\', '/')
     [void](New-Item -ItemType Directory -Force (Split-Path "$out\config\$rel"))
     Copy-Item $_.FullName "$out\config\$rel"
     if ($rel -in $forced) { Add-IndexFile "config/$rel" } else { Add-IndexFile "config/$rel" 'preserve = true' }
 }
+# first-start game options: only written when the player has none yet
+Get-ChildItem "$root\defaults" -File | ForEach-Object { Copy-Item $_.FullName "$out\$($_.Name)" -Force; Add-IndexFile $_.Name 'preserve = true' }
 
 [IO.File]::WriteAllText("$out\index.toml", $index.ToString(), $utf8)
 $pack = @(

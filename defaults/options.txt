@@ -1,0 +1,26 @@
+version:3955
+renderDistance:8
+simulationDistance:6
+resourcePacks:["vanilla","fabric","mod_resources","file/Vocal Villagers.zip","file/Sophisticated Quark.zip"]
+incompatibleResourcePacks:["file/Sophisticated Quark.zip"]
+key_key.push_to_talk:key.keyboard.v
+key_key.voice_chat:key.keyboard.comma
+key_key.mute_microphone:key.keyboard.period
+key_key.disable_voice_chat:key.keyboard.unknown
+key_key.hide_icons:key.keyboard.unknown
+key_key.voice_chat_group:key.keyboard.unknown
+key_gui.xaero_new_waypoint:key.keyboard.i
+key_key.sophisticatedbackpacks.inventory_interaction:key.keyboard.c:ALT
+key_supplementaries.keybind.quiver:key.keyboard.x
+key_talkingheads.keybinding.modToggle:key.keyboard.unknown
+key_desc.seasonhud.keybind.options:key.keyboard.unknown
+key_key.extendedbeaconrange.toggle_overlay:key.keyboard.semicolon
+key_key.dungeonconfig.open:key.keyboard.unknown
+key_iris.keybind.reload:key.keyboard.unknown
+key_quark.keybind.lock_rotation:key.keyboard.apostrophe
+key_quark.keybind.change_hotbar:key.keyboard.j
+key_key.createthrusters.physics_goggles.toggle_force_gizmo:key.keyboard.g:ALT
+key_key.createthrusters.physics_goggles.toggle_diagram:key.keyboard.h:ALT
+key_key.createthrusters.physics_goggles.edit_overlays_mode:key.keyboard.k:ALT
+key_key.createthrusters.physics_goggles.diagram_interactive_mode:key.keyboard.j:ALT
+key_key.createthrusters.entity_launcher.cycle_power_mode:key.keyboard.v:ALT

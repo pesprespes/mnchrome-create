@@ -208,6 +208,22 @@
         "sha512":  "f4ea46273e407334b63e262e2555c9a8204f7b5e60f23f272fbaa83ad9e88800e0ee186aca840710df2dbe0a18b37758695fef2ae1a902c10b3706e3de772937"
     },
     {
+        "slug":  "archies-dinosaurs",
+        "id":  "RQU6eQq9",
+        "title":  "Archie\u0027s Dinosaurs",
+        "version":  "1.0.10",
+        "type":  "release",
+        "date":  "2026-12-17",
+        "by":  "mods.txt",
+        "client":  "required",
+        "server":  "required",
+        "filename":  "ec_ad-neoforge-1.21.1-1.0.10.jar",
+        "url":  "https://cdn.modrinth.com/data/RQU6eQq9/versions/KRv9a1y2/ec_ad-neoforge-1.21.1-1.0.10.jar",
+        "size":  8760579,
+        "sha1":  "c3eb74c1c72869f0dad4d0e7bb24cdeda4a4c628",
+        "sha512":  "f3be63f0b408cf699b27dd99a74c1175567cb7abf09bf43048d3519c4423601f61b13196028aa117a690cb4e865955f4aeed399acbd22d632e8a1021e5553412"
+    },
+    {
         "slug":  "architectury-api",
         "id":  "lhGA9TYQ",
         "title":  "Architectury API",
@@ -224,6 +240,38 @@
         "sha512":  "286127f99708d1e2723e1dcc9104ebcab258f04db92040fc2394e5b7faf36d731ef3b84e592d94ec0d0f7f899eca84f806b1e012223da4894d4d8af5030ffe0f"
     },
     {
+        "slug":  "armorer-heal-golem",
+        "id":  "CPKlbUiJ",
+        "title":  "Armorer Heal Golem",
+        "version":  "1.10.0+mod",
+        "type":  "release",
+        "date":  "2026-12-16",
+        "by":  "mods.txt",
+        "client":  "optional",
+        "server":  "required",
+        "filename":  "armorer-heal-golem-1.10.0.jar",
+        "url":  "https://cdn.modrinth.com/data/CPKlbUiJ/versions/ZuxfFigr/armorer-heal-golem-1.10.0.jar",
+        "size":  211937,
+        "sha1":  "c3060d9eaaf3dc341f76df655dc5b4416c909527",
+        "sha512":  "37d9a0de9d7c6c17763af5edd7554872ca03cf8499259fd7bcabefceaa37e31d72532927c464bef157ab5aaf24ab91cf59954dfb6295a2bd4b48d333e8b6d6ed"
+    },
+    {
+        "slug":  "armor-statues",
+        "id":  "bbGCtEvb",
+        "title":  "Armor Statues",
+        "version":  "v21.1.0-1.21.1-NeoForge",
+        "type":  "release",
+        "date":  "2024-09-18",
+        "by":  "mods.txt",
+        "client":  "required",
+        "server":  "optional",
+        "filename":  "ArmorStatues-v21.1.0-1.21.1-NeoForge.jar",
+        "url":  "https://cdn.modrinth.com/data/bbGCtEvb/versions/SGpwIu7v/ArmorStatues-v21.1.0-1.21.1-NeoForge.jar",
+        "size":  263404,
+        "sha1":  "ea74e8434f23b618d3298afda8cad1ccb76f0a94",
+        "sha512":  "4160dd026b9dc03fb9c24cf8b1cac421f4393e2360862fe482ca182a3f379b70f92c0bc16bd5d8abdea826388a507fe9c9b2cd014e983ef4b2f97f276f3adc1a"
+    },
+    {
         "slug":  "artifacts",
         "id":  "P0Mu4wcQ",
         "title":  "Artifacts",
@@ -238,6 +286,22 @@
         "size":  1086922,
         "sha1":  "fb6cd3be2d034dde369ffd7558c95c6daa44189e",
         "sha512":  "9079bc8a22c237881b22b38027bbab2a8a2e685a1f49c1e1e0e5796f3e0a5509a130d73753c7b2980f12e4f00845f8e8c967ee969f1eadcd52139c2780afe09d"
+    },
+    {
+        "slug":  "astemir-re-lib",
+        "id":  "xMZpvyiF",
+        "title":  "Astemir Re Lib",
+        "version":  "NeoForge-1.21.1-1.5.1-SNAPSHOT",
+        "type":  "release",
+        "date":  "2026-12-14",
+        "by":  "archies-dinosaurs",
+        "client":  "unknown",
+        "server":  "unknown",
+        "filename":  "astemirlib_re-1.21.1-forge-1.5.1-SNAPSHOT.jar",
+        "url":  "https://cdn.modrinth.com/data/xMZpvyiF/versions/7IuH40OY/astemirlib_re-1.21.1-forge-1.5.1-SNAPSHOT.jar",
+        "size":  2003936,
+        "sha1":  "4deabd06aba13f80ead0415949c1423d4cff4498",
+        "sha512":  "1f5b017b73c9b2e376357b0422236ba2e95c93d318bc672117dcb328c1378b444e0518fe084b672ba80164d1fb70522190aaa35bdd70c621ab6d19295d915ee6"
     },
     {
         "slug":  "async-locator-refined",
@@ -320,6 +384,22 @@
         "sha512":  "a581c766b6a286e8534f7a5a18d12850e24f7665daa4a74c39bfb44c44cc93ba2b1e6f8ee3ef621040fde4436f17ab15a43741668eeee8f1b4774e0a99a0c760"
     },
     {
+        "slug":  "bartering-station",
+        "id":  "EOig9U0j",
+        "title":  "Bartering Station",
+        "version":  "v21.1.0-1.21.1-NeoForge",
+        "type":  "release",
+        "date":  "2024-09-18",
+        "by":  "mods.txt",
+        "client":  "required",
+        "server":  "required",
+        "filename":  "BarteringStation-v21.1.0-1.21.1-NeoForge.jar",
+        "url":  "https://cdn.modrinth.com/data/EOig9U0j/versions/GOAgiH0l/BarteringStation-v21.1.0-1.21.1-NeoForge.jar",
+        "size":  98226,
+        "sha1":  "f48d3cf685e11d057e00bd403988fed812756670",
+        "sha512":  "68b6a63feb16e529650ebf6b39161717454a75b4b8b233930208fc9c9db6f2c4b348ba61460b925fa358a0a02e0677aaefa2fc333040afff811431e57b9cf31e"
+    },
+    {
         "slug":  "better-advancements",
         "id":  "Q2OqKxDG",
         "title":  "Better Advancements",
@@ -334,6 +414,22 @@
         "size":  98641,
         "sha1":  "870521cfaa1a4cb6c830e2409e8b9e4cf179aff2",
         "sha512":  "b3deafd146dc3ea6e879fbc92f00de5797319a1aa620fb3b39be64c19271dab2efa07f824cda7139f8c22f2524ea413949357f5469bb6de584d1386de069c6b7"
+    },
+    {
+        "slug":  "better-bees",
+        "id":  "zMjnE1QT",
+        "title":  "Better Bees",
+        "version":  "1.6.0+neoforge.mc1.21.1",
+        "type":  "release",
+        "date":  "2026-09-23",
+        "by":  "mods.txt",
+        "client":  "required",
+        "server":  "required",
+        "filename":  "betterbees-1.6.0-neoforge-1.21.1.jar",
+        "url":  "https://cdn.modrinth.com/data/zMjnE1QT/versions/8ufyx6Qg/betterbees-1.6.0-neoforge-1.21.1.jar",
+        "size":  226275,
+        "sha1":  "5d985fcc57abcb30f05956bd21c985622369d1c2",
+        "sha512":  "18121c41fb51e7aca8ceeb5b356e23337845ebc0e12cf8d7a415af7c5f03d56c7b00b97f330678965124399b787594367d252bcfab196d7ebd839a58bc6f852a"
     },
     {
         "slug":  "better-fishtanks",
@@ -382,6 +478,22 @@
         "size":  13871,
         "sha1":  "66702459c2a87b9943af3347c4df1ae6ff14c897",
         "sha512":  "301362230f1e66a6725eb20fae106435f2d9561df631a54091956b052f9a2111a230b238dbeb0ae58a5bfa261be43474ab40315e50eebeeacef5a592e2c3bfbb"
+    },
+    {
+        "slug":  "biolith",
+        "id":  "iGEl6Crx",
+        "title":  "Biolith",
+        "version":  "3.0.14",
+        "type":  "release",
+        "date":  "2026-07-15",
+        "by":  "mods.txt",
+        "client":  "unsupported",
+        "server":  "required",
+        "filename":  "biolith-neoforge-3.0.14.jar",
+        "url":  "https://cdn.modrinth.com/data/iGEl6Crx/versions/EAjbdreT/biolith-neoforge-3.0.14.jar",
+        "size":  218062,
+        "sha1":  "8b041bce1cd0c5f5223c285784a3e8498273d6ea",
+        "sha512":  "49d225425627eca3b52514752ad297d39c571853a72f4e539c6e233a1289126fbb50593b01af2a782369e1aca55654e225ae25d494c3885baf6ed9fe212887ad"
     },
     {
         "slug":  "blossom-blade",
@@ -654,6 +766,22 @@
         "size":  14702,
         "sha1":  "3a93862421d0a8cdae1e3a3d7f0d4bd01e049007",
         "sha512":  "4f48c03a25a6f4ec022398cece20e5aa8d51f00951a0f568980e6e5419c1af2f12c8bb652500721afef119ecc455e4c5b1bc4bb7bef38d88846759f0e4c39e8c"
+    },
+    {
+        "slug":  "coroutil",
+        "id":  "rLLJ1OZM",
+        "title":  "CoroUtil",
+        "version":  "1.21.0-1.3.8",
+        "type":  "release",
+        "date":  "2024-09-14",
+        "by":  "what-are-they-up-to",
+        "client":  "required",
+        "server":  "required",
+        "filename":  "coroutil-neoforge-1.21.0-1.3.8.jar",
+        "url":  "https://cdn.modrinth.com/data/rLLJ1OZM/versions/H2YXCYUY/coroutil-neoforge-1.21.0-1.3.8.jar",
+        "size":  63981,
+        "sha1":  "b044c51d00d60b5645a0c0890812935cd933555f",
+        "sha512":  "daae9e37acddedccad05e3f8e565f8b4c237f25b2462e043428f88b32fc27e4bc3a00955ed7426a7d7f93f068b4e96b37e2e42d121d40fdf94a31b6c2b7440e0"
     },
     {
         "slug":  "create",
@@ -1360,6 +1488,54 @@
         "sha512":  "8876f502055215976f8ce2c54ca272de34e5b2202cb794cb8af7376cabf9555cfcc3f2ab207ce9b1cb1c34d63ba59f27db6ec458501a7ec5cb1dbd1aae110732"
     },
     {
+        "slug":  "easy-anvils",
+        "id":  "OZBR5JT5",
+        "title":  "Easy Anvils",
+        "version":  "v21.1.0-1.21.1-NeoForge",
+        "type":  "release",
+        "date":  "2024-09-18",
+        "by":  "mods.txt",
+        "client":  "required",
+        "server":  "required",
+        "filename":  "EasyAnvils-v21.1.0-1.21.1-NeoForge.jar",
+        "url":  "https://cdn.modrinth.com/data/OZBR5JT5/versions/fSQSKhdF/EasyAnvils-v21.1.0-1.21.1-NeoForge.jar",
+        "size":  152297,
+        "sha1":  "376c02e44dfcb44b79a494b1dba87b2ffb24277f",
+        "sha512":  "366eed1f4831e4044566833e07e5f6201ef1d178d0b30938b8a8a34bcac08c904c95ca0afe87bd55ea06b87cce85ee70c95d0cddd0ae053b1302d288252fe98f"
+    },
+    {
+        "slug":  "easy-magic",
+        "id":  "9hx3AbJM",
+        "title":  "Easy Magic",
+        "version":  "v21.1.4-1.21.1-NeoForge",
+        "type":  "release",
+        "date":  "2025-10-26",
+        "by":  "mods.txt",
+        "client":  "required",
+        "server":  "required",
+        "filename":  "EasyMagic-v21.1.4-1.21.1-NeoForge.jar",
+        "url":  "https://cdn.modrinth.com/data/9hx3AbJM/versions/MxbfrOEv/EasyMagic-v21.1.4-1.21.1-NeoForge.jar",
+        "size":  143992,
+        "sha1":  "bbd1d7afd2b803f6c8055b5342d581ea542e132e",
+        "sha512":  "30c7383c0f3b6d767652fa58c3b4e4ee7169c28f1e7653493db1cd62289447cd0698967453c4fa09dc1327b322e7c7ad8476d24a557ac0cb521d08e8ab5fc8da"
+    },
+    {
+        "slug":  "easy-shulker-boxes",
+        "id":  "gA5euN8S",
+        "title":  "Easy Shulker Boxes",
+        "version":  "v21.1.3-1.21.1-NeoForge",
+        "type":  "release",
+        "date":  "2025-06-26",
+        "by":  "mods.txt",
+        "client":  "required",
+        "server":  "required",
+        "filename":  "EasyShulkerBoxes-v21.1.3-1.21.1-NeoForge.jar",
+        "url":  "https://cdn.modrinth.com/data/gA5euN8S/versions/OBp8ltOS/EasyShulkerBoxes-v21.1.3-1.21.1-NeoForge.jar",
+        "size":  215920,
+        "sha1":  "9491302950e20bec758f67f13ff21663ecf40986",
+        "sha512":  "64d88ec77897cc34b6decb8b02520b809d62c3c9156bdb07e818a1406a120313738b18defa6c59e6e5fb6c55343f5132793031d60662672aca3fbf65d5eb7e4a"
+    },
+    {
         "slug":  "elysium-api",
         "id":  "6YTvv3aI",
         "title":  "Elysium API",
@@ -1520,6 +1696,22 @@
         "sha512":  "50223a188efbc89660696310ece8c288450a93410bf202801440fbd249ed9916030dceb16146015e40195f137d1f8abfe17ab8937cb8f7696d615ef50f5ec0a5"
     },
     {
+        "slug":  "extreme_sound_muffler",
+        "id":  "5IIKsxiL",
+        "title":  "Extreme sound muffler",
+        "version":  "4.07-1.21.1",
+        "type":  "release",
+        "date":  "2026-12-10",
+        "by":  "mods.txt",
+        "client":  "required",
+        "server":  "optional",
+        "filename":  "ExtremeSoundMuffler-4.07_NeoForge-1.21.1.jar",
+        "url":  "https://cdn.modrinth.com/data/5IIKsxiL/versions/KM1ZKFXI/ExtremeSoundMuffler-4.07_NeoForge-1.21.1.jar",
+        "size":  223299,
+        "sha1":  "0d2e6049fd1e4c3ae298754cd9cd63a35682e9f2",
+        "sha512":  "3f88a8f19e52bfb5a2be4a05209836ec796443354b939d45c3b5ba2d6659a514a633923d9e678fea5b43aae37f9ff1e437caf4e331b56d21f0c88504887407cd"
+    },
+    {
         "slug":  "farmers-delight",
         "id":  "R2OftAxM",
         "title":  "Farmer\u0027s Delight",
@@ -1534,6 +1726,22 @@
         "size":  3160490,
         "sha1":  "27675ddfcb8cc37e6ea1ab6c15051c7949d94657",
         "sha512":  "1f6f8796469f747cff36f477b4f589a3d69613882399f9ee7f86db36c7bca9aa4828731f43db15dc6c7f5a4c1bbe3d4092a232e8cef010b09cec0581848fda90"
+    },
+    {
+        "slug":  "fast-item-frames",
+        "id":  "FsoeTIV0",
+        "title":  "Fast Item Frames",
+        "version":  "v21.1.6-1.21.1-NeoForge",
+        "type":  "release",
+        "date":  "2025-09-04",
+        "by":  "mods.txt",
+        "client":  "required",
+        "server":  "required",
+        "filename":  "FastItemFrames-v21.1.6-1.21.1-NeoForge.jar",
+        "url":  "https://cdn.modrinth.com/data/FsoeTIV0/versions/gAkkWcSn/FastItemFrames-v21.1.6-1.21.1-NeoForge.jar",
+        "size":  98320,
+        "sha1":  "76bf4f0ae0117c86e0d5fda598d459537576ed2e",
+        "sha512":  "3c8a0cf3909ecf63bb6d059ee899fd6a0a326fcd1be3395447da04b4ea2dde8e991b5ae2ebf5dbe6adad8e8be1b04dde152a5ac071cf24adce1ce90608dbfb4d"
     },
     {
         "slug":  "fast-paintings",
@@ -1662,6 +1870,22 @@
         "size":  951992,
         "sha1":  "46c0b55ac3cae1a8355db18a4d319bb682388792",
         "sha512":  "3790399197d7f679724054cc7044b77ed2de0e7bb60ca75817e3aad5b78a4a94effece3321ad24509cd2349ec6be270c13fa7590b2f9c79154f46f621178d872"
+    },
+    {
+        "slug":  "geckolib",
+        "id":  "8BmcQJ2H",
+        "title":  "Geckolib",
+        "version":  "4.9.6",
+        "type":  "release",
+        "date":  "2026-11-30",
+        "by":  "ribbits",
+        "client":  "required",
+        "server":  "optional",
+        "filename":  "geckolib-neoforge-1.21.1-4.9.6.jar",
+        "url":  "https://cdn.modrinth.com/data/8BmcQJ2H/versions/k7D9pAsm/geckolib-neoforge-1.21.1-4.9.6.jar",
+        "size":  639024,
+        "sha1":  "56a92ca535021e7ebcc55c51617500d708416ca0",
+        "sha512":  "71c0a40068fcaeae30d22aae098de107a50d3584aac38f38e0479bd299e7bc1529c8bbdcf1176a7b92ed95fb841e636f07afeb41ab205a5e9ee857231409cf33"
     },
     {
         "slug":  "glitchcore",
@@ -1840,22 +2064,6 @@
         "sha512":  "68b0d915e41fb0ce9d12a8c580d688a604770ded2b21e963058aa6d80cbc5661c481416d051a541395b5c79f461edcb658046e53cfcfb405179a450662ed01b5"
     },
     {
-        "slug":  "inventory-profiles-next",
-        "id":  "O7RBXm3n",
-        "title":  "Inventory Profiles Next",
-        "version":  "neoforge-1.21.1-2.2.5",
-        "type":  "release",
-        "date":  "2026-03-25",
-        "by":  "mods.txt",
-        "client":  "required",
-        "server":  "unsupported",
-        "filename":  "InventoryProfilesNext-neoforge-1.21.1-2.2.5.jar",
-        "url":  "https://cdn.modrinth.com/data/O7RBXm3n/versions/vjuNnHLv/InventoryProfilesNext-neoforge-1.21.1-2.2.5.jar",
-        "size":  1295466,
-        "sha1":  "b09d7c0820c233ea34af54d0a3ab7ed510b32dcc",
-        "sha512":  "521296cc7e4fa48e06eb0c00d430968c7b879946db5b02e632cc724672759ac152e11bd9d320bd09f7418edd6fe4ece521a1a2cac49d7f5687519c69a0bcbf12"
-    },
-    {
         "slug":  "iris",
         "id":  "YL57xq9U",
         "title":  "Iris Shaders",
@@ -1968,6 +2176,22 @@
         "sha512":  "a75524cc986e6f1f5aabd0e321db45aeba3969aa221fd4fb444b2a45aed62e4c4ebde21101104a3d9815ac21753748e8707f77a31937ff6d2c22bff6010107e2"
     },
     {
+        "slug":  "ji-afk-cinematic",
+        "id":  "NYveE6yC",
+        "title":  "Ji AFK Cinematic",
+        "version":  "2.4.0-beta.1.1",
+        "type":  "beta",
+        "date":  "2026-11-01",
+        "by":  "mods.txt",
+        "client":  "required",
+        "server":  "unsupported",
+        "filename":  "ji-afk-cinematic-neoforge-1.21-1.21.1-2.4.0-beta.1.1.jar",
+        "url":  "https://cdn.modrinth.com/data/NYveE6yC/versions/r16Oum5Z/ji-afk-cinematic-neoforge-1.21-1.21.1-2.4.0-beta.1.1.jar",
+        "size":  1168977,
+        "sha1":  "a001b47fc5d20162c20506057ca2f05180041668",
+        "sha512":  "2ce5bf469f5b5a824afb57e507bd41228e748642ef81b0a927da161f8e0ffa88cda8dc146ea36860b886f76b121fc44226cb5bdb4771c9589bed2de9d6de092d"
+    },
+    {
         "slug":  "kambrik",
         "id":  "zfbCkvdZ",
         "title":  "Kambrik",
@@ -2048,6 +2272,22 @@
         "sha512":  "53015918a84822896fb86bcd43e0d15c4e8550c157299463f2069b031a04ae41412028f5b57ec42814fd18c694a1735fc1f6ccc9647a00fdcb15033f9e7a0948"
     },
     {
+        "slug":  "leave-my-bars-alone",
+        "id":  "gK9mebQg",
+        "title":  "Leave My Bars Alone",
+        "version":  "v21.1.2-1.21.1-NeoForge",
+        "type":  "release",
+        "date":  "2024-09-30",
+        "by":  "mods.txt",
+        "client":  "required",
+        "server":  "unsupported",
+        "filename":  "LeaveMyBarsAlone-v21.1.2-1.21.1-NeoForge.jar",
+        "url":  "https://cdn.modrinth.com/data/gK9mebQg/versions/27kYf7JI/LeaveMyBarsAlone-v21.1.2-1.21.1-NeoForge.jar",
+        "size":  51042,
+        "sha1":  "7156b542431ea057539070c0c00feb8c9f58c099",
+        "sha512":  "b42b4dc923df1557a475e3528ff7aa21ed8fd031f99dc807ce4c06035bb40008bf7f713b4ba883d97d91d43064a0d7c5b4f73ba22473c72f32e0e0e36cacd8f2"
+    },
+    {
         "slug":  "leaves-be-gone",
         "id":  "AVq17PqV",
         "title":  "Leaves Be Gone",
@@ -2062,22 +2302,6 @@
         "size":  55937,
         "sha1":  "1d8eec39ed44414af14d14c0dfb5abd097e77491",
         "sha512":  "4a9103e5c4e8da84a596c9ef70fa4a6a6ef740798d34bda8a707e5ec3ea12e0bcdc57937090b9eb30e2d5221f4033f530d86a250c8e684654728e23f0483d96d"
-    },
-    {
-        "slug":  "libipn",
-        "id":  "onSQdWhM",
-        "title":  "libIPN",
-        "version":  "neoforge-1.21.1-6.6.3",
-        "type":  "release",
-        "date":  "2026-03-25",
-        "by":  "inventory-profiles-next",
-        "client":  "required",
-        "server":  "unsupported",
-        "filename":  "libIPN-neoforge-1.21.1-6.6.3.jar",
-        "url":  "https://cdn.modrinth.com/data/onSQdWhM/versions/BGe4KMlE/libIPN-neoforge-1.21.1-6.6.3.jar",
-        "size":  626146,
-        "sha1":  "baab9e8cae3d2b77b5e172b5694e465ee9f30d4a",
-        "sha512":  "89383465eb8dfa296e7518dd0e6ddc1a242f4537a3183425f2319c79a3e97843ded0f5e13f86b095f2f09beacd2a1f249f554e0f4e18291209720826031a8b93"
     },
     {
         "slug":  "liteminer",
@@ -2688,6 +2912,22 @@
         "sha512":  "60b112536c1805fc489ccbe26cc8b7fe9f760149cbb013dd4168f61c185c2c28feef8e1dec6b4d2c3740a3906fe0c49e9bf7cc7cc00f33ad0b2f262953c24f25"
     },
     {
+        "slug":  "pillager-caravans",
+        "id":  "8jJHxtdz",
+        "title":  "Pillager Caravans",
+        "version":  "3.0.1",
+        "type":  "release",
+        "date":  "2026-09-19",
+        "by":  "mods.txt",
+        "client":  "required",
+        "server":  "required",
+        "filename":  "caravans-neoforge-1.21.1-3.0.1.jar",
+        "url":  "https://cdn.modrinth.com/data/8jJHxtdz/versions/jYXz3Oj1/caravans-neoforge-1.21.1-3.0.1.jar",
+        "size":  216202,
+        "sha1":  "5566d29201257cb778d743f5dd6929f0c938e92f",
+        "sha512":  "d5e95343f1f39880287b5f080fe921533b773d942743e867e0e07493144e43c3e08eac75ebb3694fcc898b1b046ad1ea7d537f0b7774f10ff31fd5b287862786"
+    },
+    {
         "slug":  "placebo",
         "id":  "tCkE8p2N",
         "title":  "Placebo",
@@ -2750,6 +2990,22 @@
         "size":  1451120,
         "sha1":  "fd584167f1277aef5411a98a22390c65cabe6e07",
         "sha512":  "d265016586d39d7e0ac63b064fcad6fd64df79ce885ae81aa1d7a51ba32b4c6849c4b3021b563667eb392599512fe193adfa52b40d99a101ab411dd0b5c5d484"
+    },
+    {
+        "slug":  "quark",
+        "id":  "qnQsVE2z",
+        "title":  "Quark",
+        "version":  "4.1-491",
+        "type":  "release",
+        "date":  "2026-12-25",
+        "by":  "mods.txt",
+        "client":  "required",
+        "server":  "required",
+        "filename":  "Quark-4.1-491.jar",
+        "url":  "https://cdn.modrinth.com/data/qnQsVE2z/versions/ZVTWK6HS/Quark-4.1-491.jar",
+        "size":  13871731,
+        "sha1":  "8e2e6a0066ffe3202e538ae8a54cff6aa01b1ec8",
+        "sha512":  "50492f102c6e90e96cff0c6a4d8eab76db6ae76ad589bf4b21b14f6fe9fcb83d9228ab7960c817aaf85fd52e41a6a17061794c8cdfa715b9d7cc539647f14e39"
     },
     {
         "slug":  "rechiseled",
@@ -2830,6 +3086,22 @@
         "size":  40915,
         "sha1":  "4b714160b35e06cdaf6960a5f8ed3580e4b24dcd",
         "sha512":  "636ea463f104a74c47c008881def5f49ccf3cb8a1f3301681d4724ba8a721a78fd2b18cfc1c838fb001130d3d7bf4cd134a70d934e7e6d12f0c6f2f00be6580c"
+    },
+    {
+        "slug":  "ribbits",
+        "id":  "8YcE8y4T",
+        "title":  "Ribbits",
+        "version":  "4.1.6",
+        "type":  "release",
+        "date":  "2025-12-19",
+        "by":  "mods.txt",
+        "client":  "required",
+        "server":  "required",
+        "filename":  "Ribbits-1.21.1-NeoForge-4.1.6.jar",
+        "url":  "https://cdn.modrinth.com/data/8YcE8y4T/versions/XrUKaWrw/Ribbits-1.21.1-NeoForge-4.1.6.jar",
+        "size":  2215572,
+        "sha1":  "22dfd6a52d31bcab58b93c2d4a637ae1b2a01895",
+        "sha512":  "5e78b0d63757d5904b96e0c4565d56832ca42b1cbba939b98101f848f618cfcda94d5aeadeacb0faff85bdd05fb071f2df551a42c3e7d0e3a2564adbec227931"
     },
     {
         "slug":  "rightclickharvest",
@@ -2942,22 +3214,6 @@
         "size":  1462674,
         "sha1":  "62ce692654e09271b5c55cbb3a1ef7606d067132",
         "sha512":  "55b97df4cc46f52db85b96487188d73c62d511229d98859991c115414c5f1ab37f2f40a0f2edb5692220aa94d6c48b392b0a2d8593b3c3381b1fcbde2a728c8f"
-    },
-    {
-        "slug":  "shulkerboxtooltip",
-        "id":  "2M01OLQq",
-        "title":  "Shulker Box Tooltip",
-        "version":  "5.1.9+1.21.1-neoforge",
-        "type":  "release",
-        "date":  "2026-03-16",
-        "by":  "mods.txt",
-        "client":  "required",
-        "server":  "optional",
-        "filename":  "shulkerboxtooltip-neoforge-5.1.9+1.21.1.jar",
-        "url":  "https://cdn.modrinth.com/data/2M01OLQq/versions/IuqNIoAi/shulkerboxtooltip-neoforge-5.1.9%2B1.21.1.jar",
-        "size":  381204,
-        "sha1":  "bddbccd689529f7f7ab04479e62c5e09b0be6be5",
-        "sha512":  "805e4566c63d240d9ec01fa0b785e1b6d5be323db9476a041b96cb026e19496f00d5a14d3a94ce999884e44bc5cd7e725ece6f13f7d5952acc274ffb1fc183ab"
     },
     {
         "slug":  "simple-voice-chat",
@@ -3120,6 +3376,22 @@
         "sha512":  "89ac222dd2689e8887f242d8042b319f326c9418d2db23ed8303ba35b6d75777841fe2a47de37a8089932e4a91eb2d20a811ca105294e80a59897456ba81c125"
     },
     {
+        "slug":  "sound-physics-remastered",
+        "id":  "qyVF9oeo",
+        "title":  "Sound Physics Remastered",
+        "version":  "neoforge-1.21.1-1.5.5",
+        "type":  "beta",
+        "date":  "2026-12-08",
+        "by":  "mods.txt",
+        "client":  "required",
+        "server":  "optional",
+        "filename":  "sound-physics-remastered-neoforge-1.21.1-1.5.5.jar",
+        "url":  "https://cdn.modrinth.com/data/qyVF9oeo/versions/FzWntP3D/sound-physics-remastered-neoforge-1.21.1-1.5.5.jar",
+        "size":  207659,
+        "sha1":  "e6e44dad18ace04a0fe7579a54af65a983a9b7bb",
+        "sha512":  "970410d5b9eeaf2f821c5656a7ccd546c3bc8f84b914e8f502e7e71d4ee1ab4f527c12e13398508b75cdd78cf4ce457ff751651330c330e344d74c947bdf9567"
+    },
+    {
         "slug":  "spark",
         "id":  "l6YH9Als",
         "title":  "spark",
@@ -3168,6 +3440,22 @@
         "sha512":  "0409e0b555cb04a2a52e214743a88c772dd1291fabc99d07b03828cecec7b1f5b1d146d9538afba8af757290e79381163f347f37ac4aa550e8b30127ac3c2aa8"
     },
     {
+        "slug":  "stardew-fishing",
+        "id":  "Rw1Ylmn4",
+        "title":  "Stardew Fishing",
+        "version":  "3.8",
+        "type":  "release",
+        "date":  "2026-11-19",
+        "by":  "mods.txt",
+        "client":  "required",
+        "server":  "required",
+        "filename":  "stardew_fishing-3.8-1.21.1.jar",
+        "url":  "https://cdn.modrinth.com/data/Rw1Ylmn4/versions/O7sS0wbs/stardew_fishing-3.8-1.21.1.jar",
+        "size":  689106,
+        "sha1":  "a55522a6462d1e65e7c35059b60b909fbc7fd075",
+        "sha512":  "475f014256b3d087dfd76e1ac2d1560be505284c55ee451a9786f8a95371417f921449b81e189d63630b2a82fc141bbb264067036878b625d843a8a312717fa4"
+    },
+    {
         "slug":  "structure-layout-optimizer",
         "id":  "ayPU0OHc",
         "title":  "Structure Layout Optimizer",
@@ -3198,6 +3486,22 @@
         "size":  216678,
         "sha1":  "131663d29e0dd944e03299b35bda18aefacd1932",
         "sha512":  "f7c9c3b66c926c163a8c747d3b50c45589f1796711bc9de0e3bb3f024cb18a552e9b7df6e667b813d12aba50377a39a1cd80a493925f164deb89c8a9dc709f49"
+    },
+    {
+        "slug":  "stylish-effects",
+        "id":  "onDuQF5e",
+        "title":  "Stylish Effects",
+        "version":  "v21.1.3-1.21.1-NeoForge",
+        "type":  "release",
+        "date":  "2026-06-25",
+        "by":  "mods.txt",
+        "client":  "required",
+        "server":  "unsupported",
+        "filename":  "StylishEffects-v21.1.3-1.21.1-NeoForge.jar",
+        "url":  "https://cdn.modrinth.com/data/onDuQF5e/versions/MT3yeDds/StylishEffects-v21.1.3-1.21.1-NeoForge.jar",
+        "size":  119312,
+        "sha1":  "83f764d776e2093d4e822fe784d4b17bc76c1815",
+        "sha512":  "5dbf9be82e7da514b84b0b984789d272b5e0ccf2d667dd3d669e504ed512c3b7de1eb59be6ef4895ccd1fd88c4d6aee23ae28748b36b84528d64e94ebfad6282"
     },
     {
         "slug":  "super-bosses",
@@ -3376,6 +3680,54 @@
         "sha512":  "5e250fe6871c54d5dd0b380083d6e97cc74938b03201f91cbee52dc33d07dedc98c0a09d5816194b16756c1b55af18c7981a6236761147941c477ee46f2ab161"
     },
     {
+        "slug":  "universal-bone-meal",
+        "id":  "66VIiT1y",
+        "title":  "Universal Bone Meal",
+        "version":  "v21.1.0-1.21.1-NeoForge",
+        "type":  "release",
+        "date":  "2024-09-17",
+        "by":  "mods.txt",
+        "client":  "required",
+        "server":  "required",
+        "filename":  "UniversalBoneMeal-v21.1.0-1.21.1-NeoForge.jar",
+        "url":  "https://cdn.modrinth.com/data/66VIiT1y/versions/5g9aZDW0/UniversalBoneMeal-v21.1.0-1.21.1-NeoForge.jar",
+        "size":  88949,
+        "sha1":  "bdf3f78f90b94e7557421421721d1ae5d355f689",
+        "sha512":  "6569e6283ac424290e0b941bca5feb61c35c3a770ccd5a94fab64286423e2a36e60aa742c708b40be35c100f7ddb252bdf76ab26aabf8c7346b24614e8946fe2"
+    },
+    {
+        "slug":  "visible-traders",
+        "id":  "AhllI99f",
+        "title":  "Visible Traders",
+        "version":  "0.0.7.1",
+        "type":  "release",
+        "date":  "2025-02-09",
+        "by":  "mods.txt",
+        "client":  "required",
+        "server":  "required",
+        "filename":  "visibletraders-0.0.7.1.jar",
+        "url":  "https://cdn.modrinth.com/data/AhllI99f/versions/OXoi6R1p/visibletraders-0.0.7.1.jar",
+        "size":  36843,
+        "sha1":  "35bb6de95801bfce099f029528b6b09043c852e8",
+        "sha512":  "6c63fbae2e2edad6d8befce58384a380ec6f368800098153185762f678de3833e6c8ddd64cbde3c42bd71b2e455ce1201b88321b2dece8b3e67101d107f40a72"
+    },
+    {
+        "slug":  "visual-workbench",
+        "id":  "kfqD1JRw",
+        "title":  "Visual Workbench",
+        "version":  "21.1.2",
+        "type":  "release",
+        "date":  "2026-09-02",
+        "by":  "mods.txt",
+        "client":  "required",
+        "server":  "required",
+        "filename":  "VisualWorkbench-v21.1.2-1.21.1-NeoForge.jar",
+        "url":  "https://cdn.modrinth.com/data/kfqD1JRw/versions/3646RfLS/VisualWorkbench-v21.1.2-1.21.1-NeoForge.jar",
+        "size":  76670,
+        "sha1":  "dd5b71bff42ce3f845afc9c3640d4f4f63ccdb1b",
+        "sha512":  "3737a436143acc1c6f80d0633371dafb4e24026d585bf5afa80421e1d1d6bbd2243d040c43a70d6796377227c0762d058c27c2b16a3fb20d0c2602bd04ae2038"
+    },
+    {
         "slug":  "voxy",
         "id":  "fxxUqruK",
         "title":  "voxy",
@@ -3406,6 +3758,38 @@
         "size":  1363106,
         "sha1":  "c650ceefd51a96cf4983c93b21140300b8477cea",
         "sha512":  "8a2c61ae5b08d68b5aebb14572e5be792716761650ec92f4ef2afdca32e7341a8ac476c1086e9ef4f614329093f58f5ee81c989928f08c1632a5e25017ba2e4c"
+    },
+    {
+        "slug":  "wandering-ribbit",
+        "id":  "qYSYk2ef",
+        "title":  "Wandering Ribbit",
+        "version":  "4.1.0",
+        "type":  "release",
+        "date":  "2026-10-08",
+        "by":  "mods.txt",
+        "client":  "required",
+        "server":  "required",
+        "filename":  "wandering_ribbit-1.21.1-neoforge-4.1.0.jar",
+        "url":  "https://cdn.modrinth.com/data/qYSYk2ef/versions/5UAFxKiu/wandering_ribbit-1.21.1-neoforge-4.1.0.jar",
+        "size":  227644,
+        "sha1":  "ef3c04ccf5291dea85de27730b08091a19b587a3",
+        "sha512":  "3184db93e430f9622e8836c97866fc2f4d1ecc1030f15f232ce72ed579f4b9643d4b2c2caa54bb93eb77630e52b3bcf8c6eed2f2fd42ff6da6d44459e7ffb2cc"
+    },
+    {
+        "slug":  "wandering-trader-may-leave",
+        "id":  "kj7dPTJo",
+        "title":  "Wandering Trader May Leave",
+        "version":  "1.21.1-2.1-fabric+forge+neo",
+        "type":  "release",
+        "date":  "2026-12-09",
+        "by":  "mods.txt",
+        "client":  "required",
+        "server":  "required",
+        "filename":  "wanderingtradermayleave-1.21.1-2.1.jar",
+        "url":  "https://cdn.modrinth.com/data/kj7dPTJo/versions/NV3YPMc2/wanderingtradermayleave-1.21.1-2.1.jar",
+        "size":  88888,
+        "sha1":  "f813633e51aae059b4c539bebbd6193243634aa1",
+        "sha512":  "42bb840071ca47e7a56f8c0c415e74d285711cd66fab0cd212f85202c6251e2da9eb0fa73a5f6b0e4ed7fb7009886c2ad9de6b00da275398c2f733ce8586da2b"
     },
     {
         "slug":  "wavey-capes",
@@ -3454,6 +3838,22 @@
         "size":  113903,
         "sha1":  "cebbc2cf9a7a8b2255caff04f2109d9611b28091",
         "sha512":  "20b677c77baf5fd33cccf1ac2bf80220d7162d30ca33dc04516285690f8fac9392a4789b57545b5fd20014213a1f55812ad6e2efd3518a2ba77a9a54bc6ab51a"
+    },
+    {
+        "slug":  "what-are-they-up-to",
+        "id":  "AtB5mHky",
+        "title":  "What Are They Up To (Watut)",
+        "version":  "1.21.0-1.2.7",
+        "type":  "release",
+        "date":  "2025-04-13",
+        "by":  "mods.txt",
+        "client":  "required",
+        "server":  "required",
+        "filename":  "watut-neoforge-1.21.0-1.2.7.jar",
+        "url":  "https://cdn.modrinth.com/data/AtB5mHky/versions/uWr2aTW9/watut-neoforge-1.21.0-1.2.7.jar",
+        "size":  432269,
+        "sha1":  "07cfb8fb1269f1eae1056492912e3544be979f62",
+        "sha512":  "b96bd6146344a86e4ad45fd4c274a15f0e146bcc13747940f8b9f0ea21c8ea8bca4d005444f2bf8082f29ec7ad1ce03507764ddfbdda64ac9284d8ac400b44c5"
     },
     {
         "slug":  "xaeros-minimap",
@@ -3646,6 +4046,22 @@
         "size":  461244,
         "sha1":  "5d06a5850af7c577612d4592706a8e156bbe1cbf",
         "sha512":  "385d67e07f2c67af5ea387d92d92949d8f671e8f99204457b6396dbe987ac3b14c2bff765df5fcbaa68016604f82a1fc6ec5a69c012ca22ad088d1a7c9bc135d"
+    },
+    {
+        "slug":  "zeta",
+        "id":  "MVARlG2f",
+        "title":  "Zeta",
+        "version":  "1.1-41",
+        "type":  "release",
+        "date":  "2026-11-25",
+        "by":  "quark",
+        "client":  "required",
+        "server":  "required",
+        "filename":  "Zeta-1.1-41.jar",
+        "url":  "https://cdn.modrinth.com/data/MVARlG2f/versions/K1ud4eOu/Zeta-1.1-41.jar",
+        "size":  763764,
+        "sha1":  "494fda38fd83341e5b72d026e79218e61c2d9212",
+        "sha512":  "a2953ae352d94a62a5d1f0a68cf858611eed2434ce66225aa85ad7720deda2264955a9152bd71a3fb78fda9063cf61cfe842c2068969d082bc70d39c6ab9af5b"
     },
     {
         "slug":  "zfastnoise",

@@ -1,0 +1,59 @@
+﻿MNCHROME CREATE - SERVER NA HOSTIFY.CZ
+======================================
+
+Potřebuješ: balíček s 8 GB RAM, NeoForge 21.1.269 pro Minecraft 1.21.1, Java 21.
+Než zaplatíš, zeptej se podpory, jestli umí NeoForge 21.1.269 a Javu 21.
+
+
+1. VERZE SERVERU
+   Administrace -> Reinstalace -> Modloader -> NeoForge 1.21.1 (21.1.269).
+   Jednou server zapni, počkej, až naběhne, a zase ho vypni.
+   Jestli se zeptá na EULA od Mojangu, přečti si ji a potvrď.
+
+2. NAHRÁNÍ SOUBORŮ
+   Připoj se přes FTP (FileZilla, údaje jsou v Administraci na záložce FTP).
+   Do hlavní složky serveru nahraj:
+      mods
+      config
+      moonlight-global-datapacks
+   Je to asi 450 MB. Ostatní soubory na server nepatří.
+
+3. NASTAVENÍ V server.properties
+      allow-flight=true               <- nutné, jinak server vyhodí hráče na vzducholodi
+      view-distance=8
+      simulation-distance=6
+      spawn-protection=0
+      max-tick-time=180000
+      enforce-secure-profile=false
+      white-list=true                 <- připojí se jen lidé, které přidáš
+   Řádek server-port neměň, ten nastavuje hosting.
+
+4. HLASOVÝ CHAT
+   Administrace -> Informace -> Ostatní dostupné porty. Jeden si vyber.
+   Server jednou zapni a vypni, pak v souboru config/voicechat/voicechat-server.properties
+   přepiš číslo za "port=" na vybraný port.
+
+5. PRVNÍ SPUŠTĚNÍ
+   Zapni server a v konzoli napiš:
+      whitelist add JMENO             <- pro každého hráče
+      op TVOJE_JMENO                  <- jen pro sebe
+   Pak si předem vygeneruj okolí spawnu, ať se při hraní neseká:
+      chunky radius 2000
+      chunky start
+   Může to trvat i hodiny. Nech to doběhnout, dokud nikdo nehraje.
+
+6. HRÁČI
+   Každý musí mít stejnou verzi modpacku jako server.
+
+
+AKTUALIZACE
+   1. Vypni server a v Administraci udělej zálohu.
+   2. Na svém počítači otevři PowerShell ve složce modpacku a spusť:
+         powershell -ExecutionPolicy Bypass -File tools\build-server.ps1
+      Vypíše, které mody nahrát (+) a které na serveru smazat (-).
+   3. Nahraj je, a když se měnilo nastavení, i složku config.
+      Soubor config/voicechat nepřepisuj, máš v něm svůj port.
+
+KDYŽ SE SERVER SEKÁ
+   V konzoli napiš "spark tps". Hodnota 20 je v pořádku.
+   Když je dlouho níž, sniž view-distance na 6.

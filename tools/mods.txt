@@ -162,9 +162,9 @@ create-copper-zinc
 emi-create-schematics
 ok-zoomer
 # pomocnici pro hrace
-inventory-profiles-next   # trideni inventare, zamcene sloty
+quark   # truhly ze vsech drev, stavebni bloky, trideni inventare; moby a svet vypnute v config/quark-common.toml
+biolith   # potrebuje ho Quark, na Modrinthu to nema uvedene
 controlling   # hledani v nastaveni klaves
-shulkerboxtooltip
 enchantment-descriptions
 natures-compass
 comforts
@@ -231,3 +231,28 @@ advancement-plaques
 create-mechanical-spawner   # zatim jen beta pro 1.21.1
 talkingheads
 lambdynamiclights   # svetlo z ruky i bez shaderu
+
+# --- Rozsireni po 1.0.0
+easy-magic   # veci zustanou v enchantovacim stole
+visual-workbench   # veci zustanou v crafting tablu
+easy-anvils
+fast-item-frames
+leave-my-bars-alone
+stylish-effects
+armor-statues
+bartering-station
+what-are-they-up-to   # Watut
+better-bees
+pillager-caravans
+easy-shulker-boxes   # misto shulkerboxtooltip
+stardew-fishing
+universal-bone-meal
+visible-traders   # zamcene obchody, umi trade-cycling
+extreme_sound_muffler
+sound-physics-remastered
+ribbits
+ji-afk-cinematic   # filmova kamera pri AFK, kamera pri rybareni vypnuta v configu (hada se se stardew-fishing)
+wandering-ribbit
+wandering-trader-may-leave
+armorer-heal-golem   # zelezneho golema leci jen zbrojir
+archies-dinosaurs

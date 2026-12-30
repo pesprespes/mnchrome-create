@@ -1,0 +1,56 @@
+﻿MNCHROME CREATE - SERVER V TELEFONU (ANVIL MC)
+==============================================
+
+Potřebuješ: Anvil MC s Premium, telefon na nabíječce, PC a telefon na stejné Wi-Fi.
+Tenhle balíček patří JEN do telefonu. Mod sable-android-patch nikdy nedávej
+hráčům ani na jiný hosting, na počítači by hra nenaběhla.
+
+1. NOVÝ SERVER V APLIKACI
+   Vyber Full Setup -> NeoForge -> Minecraft 1.21.1.
+   Když jde zvolit verze NeoForge, vezmi 21.1.269.
+   Paměť: 6 GB. Na telefonu s 16 GB RAM klidně 8 GB.
+   Server jednou zapni, počkej, až naběhne, a vypni ho.
+
+2. NAHRÁNÍ MODŮ Z PC
+   Na PC otevři dashboard.anvil-mc.com, přihlas se a vyber server -> Files.
+   Na telefonu potvrď Allow.
+   Do hlavní složky serveru přetáhni tyhle tři složky:
+      mods
+      config
+      moonlight-global-datapacks
+   Když se zeptá: mods nahradit (replace), zbytek sloučit (merge).
+
+3. NASTAVENÍ SERVERU
+      allow-flight=true               <- nutné, jinak server vyhodí hráče na vzducholodi
+      view-distance=6
+      simulation-distance=4
+      spawn-protection=0
+      max-tick-time=180000
+      enforce-secure-profile=false
+      white-list=true                 <- připojí se jen lidé, které přidáš
+   V aplikaci zapni Performance Mode a zálohy na Google Drive.
+   Povol jí běh na pozadí bez omezení baterie, jinak telefon server uspí.
+
+4. PRVNÍ SPUŠTĚNÍ
+   První start může trvat i několik minut, modů je hodně.
+   V konzoli pak napiš:
+      whitelist add JMENO             <- pro každého hráče
+      op TVOJE_JMENO                  <- jen pro sebe
+
+5. ZKOUŠKA, NEŽ POZVEŠ OSTATNÍ
+   V konzoli po startu hledej "Rapier scene initialized". Když to tam je, fyzika
+   vzducholodí v telefonu běží. Když server spadne s "UnsatisfiedLinkError", neběží.
+   Pak postav malou vzducholoď a zkus letět.
+   Když letí a server nespadne, fyzika v telefonu funguje.
+   Pak napiš "spark tps". Hodnota 20 je v pořádku.
+
+HLASOVÝ CHAT přes internet potřebuje tvoji vlastní adresu z Premium.
+
+KDYŽ SE SERVER SEKÁ NEBO TELEFON PŘEHŘÍVÁ
+   Sundej obal, sniž view-distance na 5 a omez počet hráčů.
+
+AKTUALIZACE
+   1. Vypni server a udělej zálohu.
+   2. Na PC otevři PowerShell ve složce modpacku a spusť:
+         powershell -ExecutionPolicy Bypass -File tools\build-server.ps1 -Phone
+   3. Nahraj znovu mods (replace) a config (merge) ze složky dist\server-telefon.
