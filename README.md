@@ -9,6 +9,13 @@ Modpack pro Minecraft 1.21.1 (NeoForge): Create + Aeronautics, zoo, stavění, p
 - `tools/datapacks.json` – datapacky pro všechny světy (načítá je Moonlight)
 - `config/` – přibalené nastavení
 
+## Instalace
+
+1. Stáhněte `.mrpack` z [poslední verze](https://github.com/pesprespes/mnchrome-create/releases/latest) a otevřete ho v Modrinth App.
+2. Modrinth App ukáže **Unknown files warning** u tří souborů: `mnchrome-goals`, `mnchrome-spawners` a `mnchrome-tweaks`. Zvolte **Install anyway**.
+
+Jsou to vlastní mody tohoto modpacku a nejsou nahrané na Modrinthu, proto je aplikace nezná. Obsahují jen data (recepty, loot, advancementy), žádný kód. Zdroj je ve složkách `goals/`, `spawner-treasure/` a `tweaks/`. Instalujte jen soubor stažený z tohoto GitHubu.
+
 ## Automatické aktualizace (Modrinth App)
 
 1. Do složky instance dej [packwiz-installer-bootstrap.jar](https://github.com/packwiz/packwiz-installer-bootstrap/releases).
