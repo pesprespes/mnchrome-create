@@ -1,8 +1,18 @@
 hash-format = "sha256"
 
 [[files]]
+file = "mods/3dskinlayers.pw.toml"
+hash = "223115b512f729b12c4605178f9c5d831ef9c697d168410b31a280442f440457"
+metafile = true
+
+[[files]]
 file = "mods/advanced-netherite.pw.toml"
 hash = "4a7568e25cac4f4bedba140135036d9481403069a6d9513a922e9901661c05ca"
+metafile = true
+
+[[files]]
+file = "mods/advancement-plaques.pw.toml"
+hash = "2b02594380f31aa857c89d296afb53bec67621b491956be09a54ab6845552e2a"
 metafile = true
 
 [[files]]
@@ -13,6 +23,16 @@ metafile = true
 [[files]]
 file = "mods/aeronautics-propeller-blur.pw.toml"
 hash = "7fd99e9561534a62906b7692b6de79d947c36687490d7a8aee5c51d06f85ee12"
+metafile = true
+
+[[files]]
+file = "mods/almanac.pw.toml"
+hash = "251d6b4f85e9436a0a5a978e35666788065c4352974f01071130107f8812e620"
+metafile = true
+
+[[files]]
+file = "mods/alternate-current.pw.toml"
+hash = "82a03261a6006cda13232610752623abf41552203e26309f4e899de8ad87ace4"
 metafile = true
 
 [[files]]
@@ -163,6 +183,11 @@ metafile = true
 [[files]]
 file = "mods/comforts.pw.toml"
 hash = "36f2f6e74b7dbeccb504572d47006582207544fa234a095093b97adfc7ecd5ac"
+metafile = true
+
+[[files]]
+file = "mods/configurable.pw.toml"
+hash = "dcd40eb17aefa2335e200f44114967260f5b5bc3dbae4e426c19dabcc89a6019"
 metafile = true
 
 [[files]]
@@ -346,6 +371,11 @@ hash = "23367b91fd00e4c0cdc75bfd5753135985d608da672a24b2bfa8071a90311ffd"
 metafile = true
 
 [[files]]
+file = "mods/create-mechanical-spawner.pw.toml"
+hash = "8d9f6438c0e03857f55b3b6fe2383fb8393c01c8d41012cf5032fdedd184575a"
+metafile = true
+
+[[files]]
 file = "mods/create-nowheel.pw.toml"
 hash = "b5c4217d430af59d3243e8717ad09398864b726272e1ded301f182604d704a45"
 metafile = true
@@ -378,6 +408,11 @@ metafile = true
 [[files]]
 file = "mods/curios.pw.toml"
 hash = "9ba9429afe373ac3b955325120adfd18d5cb342db0f7e12fb7774839a05c587d"
+metafile = true
+
+[[files]]
+file = "mods/customskinloader.pw.toml"
+hash = "5b08d4d22442cb4ff3b6b6027e8fbf5967d55ddfda249dd94319a0beb267f2f4"
 metafile = true
 
 [[files]]
@@ -501,6 +536,11 @@ hash = "d18f1ea4c6c1c2f99f18a8725d11e14c93abd29988df24c967794fc52e9c969c"
 metafile = true
 
 [[files]]
+file = "mods/chat-heads.pw.toml"
+hash = "02ce77be896d0f8de0a4df1afc2d077bdf759c1410f699db3b6566ff48878fda"
+metafile = true
+
+[[files]]
 file = "mods/chipped.pw.toml"
 hash = "24c6c3fe917ffbcef04e788dec3e003d0ed03433bc00f9cf4f23fe9b85636aa7"
 metafile = true
@@ -508,6 +548,11 @@ metafile = true
 [[files]]
 file = "mods/chunky.pw.toml"
 hash = "1d5cc2b6dcfd1fc3adba4566b1c29b57ff1175316678c1f22e63cbc3e28a5ba0"
+metafile = true
+
+[[files]]
+file = "mods/iceberg.pw.toml"
+hash = "43fe9bbdb4036ffb0e9e1ece1693c17b49b02bdbeb4188c39b819424d3a152ac"
 metafile = true
 
 [[files]]
@@ -591,6 +636,16 @@ hash = "72e9372cfead0a5d2578da09c2a5d0611a1533251a460545c57bdc89cb5f45bc"
 metafile = true
 
 [[files]]
+file = "mods/lambdynamiclights.pw.toml"
+hash = "87761c7546a40d43764d7a53253267530b3be88ddc248006e173de1311e26b03"
+metafile = true
+
+[[files]]
+file = "mods/leaves-be-gone.pw.toml"
+hash = "583a335211bc3a21bb379394344b67d64bffea421e7f7942c254903e1d607814"
+metafile = true
+
+[[files]]
 file = "mods/libipn.pw.toml"
 hash = "0d2a00252d64ed7d2d9b19994f7accb780304be61f3903d36e810714b414c6cb"
 metafile = true
@@ -608,6 +663,11 @@ metafile = true
 [[files]]
 file = "mods/lithostitched.pw.toml"
 hash = "c0611d8448bc043f372a008a435e14aa238ba8fca52fd1d79634424576ea9e12"
+metafile = true
+
+[[files]]
+file = "mods/lmd.pw.toml"
+hash = "80da9a0429682809b417e1f706aa43d6345b73e3581afe7be50b95b2aa7f2297"
 metafile = true
 
 [[files]]
@@ -668,6 +728,11 @@ metafile = true
 [[files]]
 file = "mods/mafglib.pw.toml"
 hash = "2726c6991c3cc6ee3644725fd98759b6d8b2cfd96d0fcb7ad8e266924f741f52"
+metafile = true
+
+[[files]]
+file = "mods/mechanicals-lib.pw.toml"
+hash = "c9e181185e3177d43fc9bd8d919288ac1bc0ce6b85e7049890f3eb231f5be10d"
 metafile = true
 
 [[files]]
@@ -736,6 +801,21 @@ hash = "35acdf433fe8f8599f59975e848efdb717663c2c471d3a5dc18743799795a736"
 metafile = true
 
 [[files]]
+file = "mods/neruina.pw.toml"
+hash = "2dec6835297e950b5df86d8a879e97e279b5698d14c599c5a2a192918312c5c8"
+metafile = true
+
+[[files]]
+file = "mods/netherportalfix.pw.toml"
+hash = "748bdcbc7788a77881979189827f1baf3f6ef5fdaeb58b00e51e043c2c0abe39"
+metafile = true
+
+[[files]]
+file = "mods/no-chat-reports.pw.toml"
+hash = "5da18814472be5dc93a21886983646da3a7236413800075ac75229be82d114fa"
+metafile = true
+
+[[files]]
 file = "mods/not-enough-animations.pw.toml"
 hash = "bd9f244c4ae7f088bc66811cbacfeb8e9d75eeaf1b61e2b0f696a11d49936b85"
 metafile = true
@@ -743,6 +823,11 @@ metafile = true
 [[files]]
 file = "mods/ok-zoomer.pw.toml"
 hash = "dbccb8f573d75d0a56d1cc6e6bcc2e255ba2cb25c81f469811ed2590248ad7df"
+metafile = true
+
+[[files]]
+file = "mods/packet-fixer.pw.toml"
+hash = "84cb0dcad9ac46d22adba4fb7924951affa6ac5e46027a3b25fa9a0db8d91b2b"
 metafile = true
 
 [[files]]
@@ -761,13 +846,13 @@ hash = "d94791108548d174758d587440c656f1a56884083fa3151bf90b515126482435"
 metafile = true
 
 [[files]]
-file = "mods/prickle.pw.toml"
-hash = "c99c5bac469e8d6ece5aae80f08635e3bbb8367f0c586b6288573c725faefe69"
+file = "mods/polymorph.pw.toml"
+hash = "152769b5dfbb92a836634e315898b23b6a555c60b6f05ddf38c00085f2b784f6"
 metafile = true
 
 [[files]]
-file = "mods/project-mmo.pw.toml"
-hash = "4e244487642a21df30077d593ac57ab547922d6f4d04b4d8ded0ea23a1b5f5a5"
+file = "mods/prickle.pw.toml"
+hash = "c99c5bac469e8d6ece5aae80f08635e3bbb8367f0c586b6288573c725faefe69"
 metafile = true
 
 [[files]]
@@ -831,13 +916,18 @@ hash = "bcaac076ac981463ee57b7469430e5fb7ff99f8e2387681e7ac737ca5d22596b"
 metafile = true
 
 [[files]]
+file = "mods/servercore.pw.toml"
+hash = "860d3b3e2c407980ece69e51896fb5e2e1ffcdb63b6956d440f331cf73777c83"
+metafile = true
+
+[[files]]
 file = "mods/shulkerboxtooltip.pw.toml"
 hash = "0bef7b3dd4758a661d3e6827bd390c12ff8a3ede4a66bb2e01e3c760f02bd509"
 metafile = true
 
 [[files]]
 file = "mods/simple-voice-chat.pw.toml"
-hash = "8eae737eb20a0488e9b57b6a59f0681d142732bcb22fc896ad4e5ff924ec5683"
+hash = "0072e26c15b5e885df169cfe7ae8268cf73d47da68b59de05c55fb1e1062e51a"
 metafile = true
 
 [[files]]
@@ -886,6 +976,11 @@ hash = "9de9e0826db9032500ee98dfc972b5b256ba86ca21776c1469a4b0d4eb10b390"
 metafile = true
 
 [[files]]
+file = "mods/spark.pw.toml"
+hash = "593fa7b30ab016aa45be07bd6bef3a9f160ed0f24689850d60bf84995d69b843"
+metafile = true
+
+[[files]]
 file = "mods/sparsestructures.pw.toml"
 hash = "993b4e4970e1a5ef2fe7c6712212f57a84dcf8b31d4b6863540b6395c4f9ce09"
 metafile = true
@@ -926,6 +1021,11 @@ hash = "6bece59d3b269b4451034ecec0c9c63b8db0344121f9fec42e9f74612cf19de5"
 metafile = true
 
 [[files]]
+file = "mods/talkingheads.pw.toml"
+hash = "8c38bf2cad78c9edba65c4c80db0a39675668477093c7e5be124a53f1dc0f711"
+metafile = true
+
+[[files]]
 file = "mods/tectonic.pw.toml"
 hash = "dd46fad79cf33a00123be0a74c73581da72cd98503ef23822a624a08f4b10ff2"
 metafile = true
@@ -948,6 +1048,11 @@ metafile = true
 [[files]]
 file = "mods/travelers-titles.pw.toml"
 hash = "01cab903b1a7f77aa4f28c7fab24e7fa09b376b18c77b487b7ba34e0afc57813"
+metafile = true
+
+[[files]]
+file = "mods/tree-harvester.pw.toml"
+hash = "96ad24ff87d64709c95775f9009e06cff59532c126b79aa58019a56086b25966"
 metafile = true
 
 [[files]]
@@ -1047,15 +1152,15 @@ metafile = true
 
 [[files]]
 file = "mods/mnchrome-goals-1.0.0.jar"
-hash = "0c1ef189544eadd2852042612d4e39ba84986a3fdf06971b2fc835b41dce76af"
+hash = "2c61c27b89d560f4ee3838afc753c5626166bee30ca12523df11405cec68defb"
 
 [[files]]
 file = "mods/mnchrome-spawners-1.0.0.jar"
 hash = "4eeeda006368766addb5086e6eebbb9ddb2c42336a34bf5bc7839935a8ec8c65"
 
 [[files]]
-file = "mods/mnchrome-tweaks-1.5.2.jar"
-hash = "5547af55f45e0af8299c663f48ee576a75478fb6074d92138a86ed57d87a77f8"
+file = "mods/mnchrome-tweaks-1.5.3.jar"
+hash = "3ccbbb366b4b1f9e41a43aa4456493a01cdae00f9578321d4d9ec15d13cd4d2f"
 
 [[files]]
 file = "config/carryon-common.toml"
@@ -1074,4 +1179,9 @@ preserve = true
 [[files]]
 file = "config/sparsestructures.json5"
 hash = "2de5e772cac6d4abcdcbe65e041a209657499794717d3e7194b8527cd7ca8285"
+preserve = true
+
+[[files]]
+file = "config/servercore/config.yml"
+hash = "79dc86993e5d1b4db567cf08fc221111a18f4f5b4590831860eafaa14cbd8087"
 preserve = true

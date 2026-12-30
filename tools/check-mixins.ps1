@@ -23,7 +23,8 @@ function Scan-Zip($zip, $name) {
             }
         }
     }
-    foreach ($j in $zip.Entries | Where-Object { $_.FullName -like 'META-INF/jarjar/*.jar' }) {
+    $meta = $zip.GetEntry('META-INF/jarjar/metadata.json'); $nested = @(); if ($meta) { $nested = @([regex]::Matches((Read-Entry $meta), '"path"\s*:\s*"([^"]+)"') | ForEach-Object { $_.Groups[1].Value }) }
+    foreach ($j in $zip.Entries | Where-Object { $_.FullName -in $nested }) {
         $ms = New-Object IO.MemoryStream; $s = $j.Open(); $s.CopyTo($ms); $s.Dispose(); $ms.Position = 0
         Scan-Zip (New-Object IO.Compression.ZipArchive($ms)) "$name>$($j.Name)"
     }

@@ -46,7 +46,12 @@ foreach ($m in (ConvertFrom-Json ([IO.File]::ReadAllText("$PSScriptRoot\datapack
 Get-ChildItem "$root\dist\mnchrome-*.jar" | Group-Object { $_.BaseName -replace '-[\d.]+$' } | ForEach-Object { $_.Group | Sort-Object { [version]($_.BaseName -replace '^.*-') } | Select-Object -Last 1 } | ForEach-Object { Copy-Item $_.FullName "$out\mods\"; Add-IndexFile "mods/$($_.Name)" }
 # preserve = keep the player's own changes once the file exists; files in $forced hold pack balance and are overwritten when they change
 $forced = @('create_enchantment_industry-server.toml')
-Get-ChildItem "$root\config" -File | ForEach-Object { Copy-Item $_.FullName "$out\config\"; if ($_.Name -in $forced) { Add-IndexFile "config/$($_.Name)" } else { Add-IndexFile "config/$($_.Name)" 'preserve = true' } }
+Get-ChildItem "$root\config" -File -Recurse | ForEach-Object {
+    $rel = $_.FullName.Substring("$root\config\".Length).Replace('\', '/')
+    [void](New-Item -ItemType Directory -Force (Split-Path "$out\config\$rel"))
+    Copy-Item $_.FullName "$out\config\$rel"
+    if ($rel -in $forced) { Add-IndexFile "config/$rel" } else { Add-IndexFile "config/$rel" 'preserve = true' }
+}
 
 [IO.File]::WriteAllText("$out\index.toml", $index.ToString(), $utf8)
 $pack = @(

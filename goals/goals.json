@@ -16,6 +16,9 @@
 
   {"id":"mining/spawner","parent":"root","icon":"minecraft:spawner","title":"Stěhování spawneru","desc":"Vytěž spawner pomocí Silk Touch","frame":"goal","xp":100,"items":["minecraft:spawner"]},
 
+  {"id":"blossom/find","parent":"root","icon":"minecraft:pink_petals","title":"Scatter, Senbonzakura","desc":"Najdi podstavec s mečem v třešňovém háji","xp":30,"criteria":{"find":{"trigger":"minecraft:impossible"}}},
+  {"id":"blossom/blade","parent":"blossom/find","icon":"minecraft:iron_sword","title":"Return of the Blossom Blade","desc":"Vytáhni Blossom Blade z podstavce","frame":"goal","xp":100,"criteria":{"blade":{"trigger":"minecraft:inventory_changed","conditions":{"items":[{"items":"minecraft:iron_sword","predicates":{"minecraft:custom_data":"{mnchrome_blossom_blade:1b}"}}]}}}},
+
   {"id":"gear/netherite_iron","parent":"root","icon":"advancednetherite:netherite_iron_ingot","title":"Víc než netherite","desc":"Získej Netherite-Iron Ingot","xp":50,"items":["advancednetherite:netherite_iron_ingot"]},
   {"id":"gear/netherite_gold","parent":"gear/netherite_iron","icon":"advancednetherite:netherite_gold_ingot","title":"Zlatý stupeň","desc":"Získej Netherite-Gold Ingot","xp":75,"items":["advancednetherite:netherite_gold_ingot"]},
   {"id":"gear/netherite_emerald","parent":"gear/netherite_gold","icon":"advancednetherite:netherite_emerald_ingot","title":"Smaragdový stupeň","desc":"Získej Netherite-Emerald Ingot","xp":100,"items":["advancednetherite:netherite_emerald_ingot"]},

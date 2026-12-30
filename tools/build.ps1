@@ -1,5 +1,5 @@
 # Builds dist/MNCHROME-CREATE-<version>.mrpack from tools/lock.json + spawner-treasure/ + goals/ + tweaks/ + treasure/
-param([string]$Version = '0.9.9', [string]$NeoForge = '21.1.269')
+param([string]$Version = '1.0.0', [string]$NeoForge = '21.1.269')
 $ErrorActionPreference = 'Stop'
 Add-Type -AssemblyName System.IO.Compression, System.IO.Compression.FileSystem
 $root = Split-Path $PSScriptRoot
@@ -33,7 +33,7 @@ function Add-TreasureLoot($zip) {
 
 # 1) data-only mods copied as they are (zip entries need forward slashes)
 $local = @()
-foreach ($m in @(@('spawner-treasure', 'mnchrome-spawners-1.0.0.jar'), @('tweaks', 'mnchrome-tweaks-1.5.2.jar'))) {
+foreach ($m in @(@('spawner-treasure', 'mnchrome-spawners-1.0.0.jar'), @('tweaks', 'mnchrome-tweaks-1.5.3.jar'))) {
     $src = "$root\$($m[0])"; $jar = "$dist\$($m[1])"; $local += $jar
     $fs = [IO.File]::Create($jar); $zip = New-Object IO.Compression.ZipArchive($fs, 'Create')
     Get-ChildItem $src -Recurse -File | ForEach-Object {
@@ -96,6 +96,6 @@ $out = "$dist\MNCHROME-CREATE-$Version.mrpack"
 $fs = [IO.File]::Create($out); $zip = New-Object IO.Compression.ZipArchive($fs, 'Create')
 Add-ZipBytes $zip 'modrinth.index.json' ($utf8.GetBytes((ConvertTo-Json $index -Depth 8)))
 foreach ($l in $local) { Add-ZipBytes $zip "overrides/mods/$(Split-Path $l -Leaf)" ([IO.File]::ReadAllBytes($l)) }
-Get-ChildItem "$root\config" -File | ForEach-Object { Add-ZipBytes $zip "overrides/config/$($_.Name)" ([IO.File]::ReadAllBytes($_.FullName)) }
+Get-ChildItem "$root\config" -File -Recurse | ForEach-Object { Add-ZipBytes $zip "overrides/config/$($_.FullName.Substring("$root\config\".Length).Replace('\', '/'))" ([IO.File]::ReadAllBytes($_.FullName)) }
 $zip.Dispose(); $fs.Dispose()
 "Built $out ($($lock.Count) mods + $($local.Count) local + $($files.Count - $lock.Count) datapack)"

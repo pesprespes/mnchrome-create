@@ -114,9 +114,6 @@ sophisticated-backpacks
 sophisticated-storage-create-integration
 sophisticated-backpacks-create-integration
 
-# --- Skilly (obdoba mcMMO)
-project-mmo
-
 # --- Rozsireni 0.4.0
 gravestone-mod
 gravestone-and-sable-compatibility-patch
@@ -210,6 +207,27 @@ enchlevel-langpatch   # urovne enchantu nad 10 cislem
 durability-tooltip
 wavey-capes
 sound
-simple-voice-chat   # server potrebuje otevreny UDP port 24454
+simple-voice-chat@1xbK8gcD   # 2.6.28: Talking Heads chce aspon 2.6.24, ty jsou zatim beta; server potrebuje otevreny UDP port 24454
 the-roads-more-travelled
 better-ping-display
+
+# --- Rozsireni 1.0.0 (multiplayer a server)
+no-chat-reports
+chat-heads
+netherportalfix
+polymorph   # vyber vysledku, kdyz maji dva recepty stejne suroviny
+servercore
+packet-fixer   # velke pakety a timeouty pri pripojovani
+neruina   # chyba jedne entity nebo bloku neshodi cely server
+alternate-current
+spark   # /spark: co server zpomaluje
+# noisium ne: nesnese se s zfastnoise, ktery dela totez
+tree-harvester   # cely strom sekerou se Shiftem; Liteminer zustava na tezeni
+leaves-be-gone
+lmd   # Let Me Despawn
+3dskinlayers
+customskinloader
+advancement-plaques
+create-mechanical-spawner   # zatim jen beta pro 1.21.1
+talkingheads
+lambdynamiclights   # svetlo z ruky i bez shaderu

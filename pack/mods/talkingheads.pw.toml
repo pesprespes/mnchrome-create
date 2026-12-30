@@ -1,0 +1,13 @@
+name = "Talking Heads"
+filename = "talking-heads-1.2.3+1.21.1+neoforge.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/Os35nfkh/versions/fC7fmI0t/talking-heads-1.2.3%2B1.21.1%2Bneoforge.jar"
+hash-format = "sha512"
+hash = "0e691866487c9f1ad14cceb905353cb94452af5a64f7466beafe18e02378dfaf10870fb4bac25679b47fc8f9496e5749a2844f5ae083911071e8a018cbc1426e"
+
+[update]
+[update.modrinth]
+mod-id = "Os35nfkh"
+version = "fC7fmI0t"

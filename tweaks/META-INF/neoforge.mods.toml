@@ -4,22 +4,15 @@ license = "MIT"
 
 [[mods]]
 modId = "mnchrome_tweaks"
-version = "1.5.2"
+version = "1.5.3"
 displayName = "MNCHROME Tweaks"
-description = "Project MMO without item locks, mob scaling and vein mining. Mine Treasure rolls for every block mined by Liteminer. Late-game Blaze Enchanter and Forger. Create loot, stones, oil and hangars matched to biomes. Bigger ore veins. Hangars only on flat ground. Two back slots, for a backpack and an elytra. Harder Bountiful bounties. Raid reward once an hour."
+description = "Mine Treasure rolls for every block mined by Liteminer. Late-game Blaze Enchanter and Forger. Create loot, stones, oil and hangars matched to biomes. Bigger ore veins. Hangars only on flat ground. Two back slots, for a backpack and an elytra. Harder Bountiful bounties. Raid reward once an hour. No wither from the Mechanical Spawner. Stronger Blossom Blade."
 
 [[dependencies.mnchrome_tweaks]]
 modId = "neoforge"
 type = "required"
 versionRange = "[21.1,)"
 ordering = "NONE"
-side = "BOTH"
-
-[[dependencies.mnchrome_tweaks]]
-modId = "pmmo"
-type = "required"
-versionRange = "[2.10,)"
-ordering = "AFTER"
 side = "BOTH"
 
 [[dependencies.mnchrome_tweaks]]
@@ -96,5 +89,19 @@ side = "BOTH"
 modId = "lithostitched"
 type = "required"
 versionRange = "[1.8,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.mnchrome_tweaks]]
+modId = "create_mechanical_spawner"
+type = "required"
+versionRange = "[0,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.mnchrome_tweaks]]
+modId = "mr_blossom_blade"
+type = "required"
+versionRange = "[0,)"
 ordering = "AFTER"
 side = "BOTH"
