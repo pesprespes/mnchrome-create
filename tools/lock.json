@@ -128,6 +128,22 @@
         "sha512":  "d9d5df677432ae68040ce413c6123e876d77a663ddcdc8bd06ee7d9e4f0b04b67872ce6b639cebc4bbb12259742168820a6a713032e4f1376e98a01f6e23ecb8"
     },
     {
+        "slug":  "another-furniture",
+        "id":  "ulloLmqG",
+        "title":  "Another Furniture",
+        "version":  "4.0.3",
+        "type":  "release",
+        "date":  "2026-09-23",
+        "by":  "mods.txt",
+        "client":  "required",
+        "server":  "required",
+        "filename":  "another_furniture-neoforge-4.0.3.jar",
+        "url":  "https://cdn.modrinth.com/data/ulloLmqG/versions/cugGiMKt/another_furniture-neoforge-4.0.3.jar",
+        "size":  2422436,
+        "sha1":  "36e2b147d86c31262bf8f7c571aeea683d71173d",
+        "sha512":  "790a07c354b4e729553150cdc8e7129ca7ab1260d5db5b46ced852edf284789ab69e125071bf78a3214d05c09909bea4a780a5b5b477598af78eca37c4c6c033"
+    },
+    {
         "slug":  "appleskin",
         "id":  "EsAfCjCV",
         "title":  "AppleSkin",
@@ -432,6 +448,22 @@
         "sha512":  "924f5f1f1205c06560fd5209912184f2688f86d4d2d2c88c2ba7e59d63f15932da0648eb68dab4c42aedb524b8c289fe7c1ecfab8dbac2547fc23dcc53dc1cef"
     },
     {
+        "slug":  "c2me-neoforge",
+        "id":  "COlSi5iR",
+        "title":  "Concurrent Chunk Management Engine (NeoForge)",
+        "version":  "0.4.0-alpha.0.124+1.21.1",
+        "type":  "alpha",
+        "date":  "2026-10-27",
+        "by":  "mods.txt",
+        "client":  "optional",
+        "server":  "required",
+        "filename":  "c2me-neoforge-mc1.21.1-0.4.0-alpha.0.124.jar",
+        "url":  "https://cdn.modrinth.com/data/COlSi5iR/versions/VACgDPOc/c2me-neoforge-mc1.21.1-0.4.0-alpha.0.124.jar",
+        "size":  3717706,
+        "sha1":  "469497c209e77742a85020845a361851f14d99e2",
+        "sha512":  "ad5675893a856663659b4d73285d154615e6c1924fef0f52513e3f07895ba474e3629778087aa8ec0edcfd802c21ee773f6483397bde858ff30a2b62887b208b"
+    },
+    {
         "slug":  "caelus",
         "id":  "40FYwb4z",
         "title":  "Caelus API",
@@ -590,6 +622,22 @@
         "size":  1027833,
         "sha1":  "0ea8b573acc1dd0eb4035bf7eb00ddb29e753c6b",
         "sha512":  "cacc30c6fcd28fd9c92c851f081dd716d56476589de5a09cec4fad17978f817ff91fe0b40f23805de169508212aaef20739acd2a108c2a4dae07834ab9f56b35"
+    },
+    {
+        "slug":  "contraption-lights",
+        "id":  "gUdYw8o3",
+        "title":  "Contraption Lights (Bi-directional Coloured Dynamic Lights)",
+        "version":  "1.6.3",
+        "type":  "release",
+        "date":  "2026-12-27",
+        "by":  "mods.txt",
+        "client":  "optional",
+        "server":  "optional",
+        "filename":  "contraption-lights-neoforge-1.21.1-1.6.3.jar",
+        "url":  "https://cdn.modrinth.com/data/gUdYw8o3/versions/QkXfeIGz/contraption-lights-neoforge-1.21.1-1.6.3.jar",
+        "size":  1061109,
+        "sha1":  "021e765ddafb4dae53b109f4e80404aea4ae1198",
+        "sha512":  "9685f915c74b7669badc8a6ca09adc158d0d592dc973cb173384c05159d1e27f83a983b75028d772e092a1d2295ec9ed4ffbfe1710cc62db49fd4730d390febf"
     },
     {
         "slug":  "controlling",
@@ -862,6 +910,22 @@
         "size":  736565,
         "sha1":  "408317e1fe8b44512007df662a342888acf67871",
         "sha512":  "da593d7462f100abe6b5ce2ddb661228433890dda1c66d87cbf0eff4f97637c102cd9f12be1d9e40e967e17b35a28d10a41fdfea571c2dc64be8d28eb2d5ace5"
+    },
+    {
+        "slug":  "create-ballast",
+        "id":  "5ypXYrfG",
+        "title":  "Create: Ballast",
+        "version":  "0.1.1",
+        "type":  "release",
+        "date":  "2026-09-13",
+        "by":  "mods.txt",
+        "client":  "required",
+        "server":  "required",
+        "filename":  "ballastmod-0.1.1.jar",
+        "url":  "https://cdn.modrinth.com/data/5ypXYrfG/versions/XzlV3NlT/ballastmod-0.1.1.jar",
+        "size":  30381,
+        "sha1":  "dc7a83667104c1307e40de01468f0deb6702b400",
+        "sha512":  "9b1aede6db9667d96f04efe0ee443d74fc56f7b1d336c73ee3d894bc31e850aae30ea816083e131e00a3be8690e99a7567bf36defed83d6772faf8c63bf18acb"
     },
     {
         "slug":  "createbetterfps",
@@ -1296,6 +1360,22 @@
         "sha512":  "942d96d06db05b7c8559137eecb0e74fc43b42cd307b2e8fc8cdd8b0c0f7693c668d4e5e7e914663b64c17a8ace72db3e6fab2f938d7fb27081c1ad0d59668b3"
     },
     {
+        "slug":  "create-trading-floor",
+        "id":  "WROfLLvn",
+        "title":  "Create: Trading floor",
+        "version":  "3.0.16",
+        "type":  "release",
+        "date":  "2026-02-14",
+        "by":  "mods.txt",
+        "client":  "required",
+        "server":  "required",
+        "filename":  "trading_floor-3.0.16.jar",
+        "url":  "https://cdn.modrinth.com/data/WROfLLvn/versions/K3nIvcWT/trading_floor-3.0.16.jar",
+        "size":  214343,
+        "sha1":  "7be6d8b24f3120fa6a2520c32a2e6c8c4254322c",
+        "sha512":  "6eaf42758446093c1923a9c325b955f7ec38933bc0b271559547b73b7dc9950e47a8256ca6f9baf13389ccc349da05a9e32d0f77e71a5f5b2c37080f3773148f"
+    },
+    {
         "slug":  "creativecore",
         "id":  "OsZiaDHq",
         "title":  "CreativeCore",
@@ -1440,6 +1520,22 @@
         "sha512":  "8876f502055215976f8ce2c54ca272de34e5b2202cb794cb8af7376cabf9555cfcc3f2ab207ce9b1cb1c34d63ba59f27db6ec458501a7ec5cb1dbd1aae110732"
     },
     {
+        "slug":  "dynamic-fps",
+        "id":  "LQ3K71Q1",
+        "title":  "Dynamic FPS",
+        "version":  "3.11.4",
+        "type":  "release",
+        "date":  "2026-01-29",
+        "by":  "mods.txt",
+        "client":  "required",
+        "server":  "unsupported",
+        "filename":  "dynamic-fps-3.11.4+minecraft-1.21.0-neoforge.jar",
+        "url":  "https://cdn.modrinth.com/data/LQ3K71Q1/versions/T238FZpQ/dynamic-fps-3.11.4%2Bminecraft-1.21.0-neoforge.jar",
+        "size":  220193,
+        "sha1":  "35b17e95b2b65930116ccc83e0cc358ac1bfcf9e",
+        "sha512":  "8eb18a280b265e598540306275b51a165836f4b14c6c703b6ced11fcac50bfab439e4deb69e222f62614a9f15fa0ef58e5bd84e20e37ae57755d9c2f8b134057"
+    },
+    {
         "slug":  "easy-anvils",
         "id":  "OZBR5JT5",
         "title":  "Easy Anvils",
@@ -1518,6 +1614,22 @@
         "size":  65086,
         "sha1":  "8ac6cf959fe66399aa7e86b6e6f933e07d155b7e",
         "sha512":  "257af1e8de11634c561e617ac64ce2c452aebd86bd0a6ba2c4d164cee9746a30c093aa5e913d553b34ae4c235d5b17b40e5f95db18f2fea8f6e6361bd405d819"
+    },
+    {
+        "slug":  "emi",
+        "id":  "fRiHVvU7",
+        "title":  "EMI",
+        "version":  "1.1.24+1.21.1+neoforge",
+        "type":  "release",
+        "date":  "2026-05-13",
+        "by":  "mods.txt",
+        "client":  "required",
+        "server":  "optional",
+        "filename":  "emi-1.1.24+1.21.1+neoforge.jar",
+        "url":  "https://cdn.modrinth.com/data/fRiHVvU7/versions/5sIPA1To/emi-1.1.24%2B1.21.1%2Bneoforge.jar",
+        "size":  1111538,
+        "sha1":  "3fd494b37027dfbc7f78414d7cbf251c9eb6738a",
+        "sha512":  "f4c45ed686fe617311d6debadcb6ace5963e66f8cfe0cfed398231f081f87407070efc7a73c8b695d158f1d87a97180737b9107a46771e77df2bc9a7dc715ebd"
     },
     {
         "slug":  "enchanting-infuser",
@@ -1760,6 +1872,22 @@
         "sha512":  "19af89a2075bb10a63884fa853ebf84b02c79dc3242430ecdad056fd764fdcde367a7303276b329df01b0736e2ef264c5d80c7dc92c6aebd244f556a230bb417"
     },
     {
+        "slug":  "flerovium",
+        "id":  "4Rh1Mobu",
+        "title":  "Flerovium",
+        "version":  "1.1.2",
+        "type":  "release",
+        "date":  "2026-07-14",
+        "by":  "mods.txt",
+        "client":  "required",
+        "server":  "unsupported",
+        "filename":  "flerovium-neoforge-1.21.1-1.1.2-all.jar",
+        "url":  "https://cdn.modrinth.com/data/4Rh1Mobu/versions/oU1q3eIj/flerovium-neoforge-1.21.1-1.1.2-all.jar",
+        "size":  182579,
+        "sha1":  "31491e08947da57d4af6c48e8d3237cc6d4009c1",
+        "sha512":  "6301ea6991768832fa983f61e1b0574336aea4920e027632a3df93c8a10f5d87041876fad516d16827d9cd13a84b5a8c334c1a0076ca04121e321939d5d6ea52"
+    },
+    {
         "slug":  "forgematica",
         "id":  "dCKRaeBC",
         "title":  "Forgematica",
@@ -1806,6 +1934,22 @@
         "size":  8066262,
         "sha1":  "f45259ce47f103f353420f20d78b863e49cd0ffb",
         "sha512":  "08705dad6f71a55b6d87dc16894c8400b7c7a8435cd12cd91581360c49d9657ef2b65f67d65380147d6312ed03ce8875c91f70d06caafe4fd7879c9d6d0d29d6"
+    },
+    {
+        "slug":  "framepacer",
+        "id":  "eNKAxsVp",
+        "title":  "FramePacer",
+        "version":  "1.3",
+        "type":  "release",
+        "date":  "2026-12-26",
+        "by":  "mods.txt",
+        "client":  "required",
+        "server":  "unsupported",
+        "filename":  "framepacer-1.3-[1.15-1.21.11]-multiloader.jar",
+        "url":  "https://cdn.modrinth.com/data/eNKAxsVp/versions/swmwOYVm/framepacer-1.3-%5B1.15-1.21.11%5D-multiloader.jar",
+        "size":  4414,
+        "sha1":  "f11a60b20407c83b16d202399ba473e745920677",
+        "sha512":  "33b2bfb08bc1743f4bde4b57ae98c97c8ca98dc0f60e93d0952526340f960c020599b17e32cdd6c99212b132f3185e54bc2b2b6459bfa5d423e1f7af7dc06d61"
     },
     {
         "slug":  "freecam",
@@ -1870,6 +2014,22 @@
         "size":  322082,
         "sha1":  "97230b93af34ac6581ed36b0cc98f6b16b06c04e",
         "sha512":  "5504a222d4085da1898ff6d4dff8eb1821fd14a8caaaac785554277147f984262e63925a411db3f1a34e9c7874652fb6737176bea4c0c3f01243f5eae4ea6eaa"
+    },
+    {
+        "slug":  "heimlich",
+        "id":  "DROJCr2s",
+        "title":  "Heimlich",
+        "version":  "1.0.1",
+        "type":  "release",
+        "date":  "2026-12-02",
+        "by":  "mods.txt",
+        "client":  "unsupported",
+        "server":  "required",
+        "filename":  "heimlich-neoforge-1.21.1-1.0.1.jar",
+        "url":  "https://cdn.modrinth.com/data/DROJCr2s/versions/5rLujACG/heimlich-neoforge-1.21.1-1.0.1.jar",
+        "size":  125576,
+        "sha1":  "27bca3e86babdf341b06e7e87455e10edba7ea9e",
+        "sha512":  "a868d37f47bf0621b0d56b6f3139c8cc9063293873c0cd920f1d2ee67f506f0dea6f481d3a8ca727a34f697ab4d3671385362b0dee269ecf335a800ed99eb917"
     },
     {
         "slug":  "chat-heads",
@@ -2080,36 +2240,20 @@
         "sha512":  "c544322a31b5f3fe045cf80eb39e6bd59f91f209a0e510731daa0a6403a273f582769bb26277ef767b4c1ca6438316959d31a6a08e5aa4b1b5a9184a370e5135"
     },
     {
-        "slug":  "jei",
-        "id":  "u6dRKJwZ",
-        "title":  "Just Enough Items (JEI)",
-        "version":  "19.76.1.484",
+        "slug":  "jasione",
+        "id":  "qlDkBPij",
+        "title":  "Jasione",
+        "version":  "1.1.0+1.21.1-neoforge",
         "type":  "release",
-        "date":  "2026-11-29",
+        "date":  "2026-12-16",
         "by":  "mods.txt",
         "client":  "optional",
         "server":  "optional",
-        "filename":  "jei-1.21.1-neoforge-19.76.1.484.jar",
-        "url":  "https://cdn.modrinth.com/data/u6dRKJwZ/versions/Eynzc0hl/jei-1.21.1-neoforge-19.76.1.484.jar",
-        "size":  7104181,
-        "sha1":  "fddcd847175d82282d6f406c9efa3ff1a95b71de",
-        "sha512":  "ba1534370217b888f4cec4381139029745ff99339fe8b0a787c10d9aa1544d178fa621766a26b01a4ea6503a249e1a3ae20275de5787aa107dff4ac007d9a9e8"
-    },
-    {
-        "slug":  "jeioptimizer",
-        "id":  "GRvMb5oF",
-        "title":  "JEIOptimizer",
-        "version":  "1.2.3-19.76",
-        "type":  "release",
-        "date":  "2026-12-04",
-        "by":  "mods.txt",
-        "client":  "required",
-        "server":  "unsupported",
-        "filename":  "jeioptimizer-1.21.1-1.2.3-19.76.jar",
-        "url":  "https://cdn.modrinth.com/data/GRvMb5oF/versions/EaulIFkA/jeioptimizer-1.21.1-1.2.3-19.76.jar",
-        "size":  26844,
-        "sha1":  "e9e76c0d03172bf43ab20fa819b36c3115fc8ccf",
-        "sha512":  "65dcfc0c5596ec01a52cbdc4277878f2adae3ba0a1b5cc65d0516abca0aed7f9f47b7172adcc12406cf776c9707ecebc318b8c676a4e3bbe97dadf46766fe8e4"
+        "filename":  "jasione-1.1.0+1.21.1-neoforge.jar",
+        "url":  "https://cdn.modrinth.com/data/qlDkBPij/versions/URQggTEa/jasione-1.1.0%2B1.21.1-neoforge.jar",
+        "size":  748123,
+        "sha1":  "a5e30d6e44700098b875e407aabb1bb4e5e752f2",
+        "sha512":  "02f18a9a2e37a01fc89ce0539d626e7fc2e33092d630861d10338e831de92df9baee40f737dd75e415f0c540ed5569a9006fbc67f99fe50110f14264fe231c5b"
     },
     {
         "slug":  "jei-worldgen",
@@ -2448,38 +2592,6 @@
         "sha512":  "84bfcd2cbd061eb1516fc2adbca0e599a38372b80ef9f5713de70be48d072243b1c5cb84c13177c35f333b6bcf16aa1f70dbd0964ed18e14c2bff733c531c6bc"
     },
     {
-        "slug":  "mezzconfig",
-        "id":  "7tEfOcA7",
-        "title":  "MezzConfig",
-        "version":  "0.7.6",
-        "type":  "beta",
-        "date":  "2026-12-20",
-        "by":  "jei",
-        "client":  "optional",
-        "server":  "optional",
-        "filename":  "mezz_config-1.21.1-neoforge-0.7.6-standalone.jar",
-        "url":  "https://cdn.modrinth.com/data/7tEfOcA7/versions/SRjy4ICI/mezz_config-1.21.1-neoforge-0.7.6-standalone.jar",
-        "size":  347841,
-        "sha1":  "1253984011719f6b2f34836b68c0fd0bfbba96dd",
-        "sha512":  "66c19ab4325f1e1291ec9e1c8b3c8b66c6f8deac45084eba4d2b8a4b9d1e22e4365da68963e489cf66a6fc9a8c8858b2eb09ef0ab8c18bd9ccd5d507dbd10396"
-    },
-    {
-        "slug":  "mezzconfiggui",
-        "id":  "BOHUKqOz",
-        "title":  "MezzConfigGUI",
-        "version":  "mc1.21.1-0.7.1",
-        "type":  "beta",
-        "date":  "2026-11-19",
-        "by":  "jei",
-        "client":  "optional",
-        "server":  "optional",
-        "filename":  "mezz_config_gui-1.21.1-neoforge-mc1.21.1-0.7.1.jar",
-        "url":  "https://cdn.modrinth.com/data/BOHUKqOz/versions/w3KJAJXs/mezz_config_gui-1.21.1-neoforge-mc1.21.1-0.7.1.jar",
-        "size":  852635,
-        "sha1":  "4e830d13e6d605629e63a01f8ae1d8880796cba1",
-        "sha512":  "f8b6825dadd82355efdaf2a4c2a04259a7b7bba8a258c5f48f36987a3016d31061638e4b127770be686d60a2a34fcff4b9d2d0bf8351c246a4099b0eb8beb9dc"
-    },
-    {
         "slug":  "mine-treasure",
         "id":  "5y2R1ofr",
         "title":  "Mine Treasure",
@@ -2734,6 +2846,22 @@
         "size":  1187194,
         "sha1":  "a779402c0bb3b0cc09cec320b01b10a8fc475550",
         "sha512":  "74e7872acac974e058875b20f119f1e884067429ee5b2b1fa205afc3c5d9774079ede41c3fb39dad946f69ffd75aee2641b4421c10162397a691671208bde40d"
+    },
+    {
+        "slug":  "particle-effects",
+        "id":  "PLAGcSFJ",
+        "title":  "Particle Effects",
+        "version":  "2.0.1+1.21.1+neoforge",
+        "type":  "release",
+        "date":  "2026-12-19",
+        "by":  "mods.txt",
+        "client":  "required",
+        "server":  "unsupported",
+        "filename":  "ParticleEffects-2.0.1+1.21.1+neoforge.jar",
+        "url":  "https://cdn.modrinth.com/data/PLAGcSFJ/versions/d4gnhlYh/ParticleEffects-2.0.1%2B1.21.1%2Bneoforge.jar",
+        "size":  336889,
+        "sha1":  "b445dfe405ed539557413a4027ad9434cbd0c8b7",
+        "sha512":  "840910fe5f32116cf976c5e48a12d67faf2ffa5abdb02d3a5614d2a0176592c90da4c22d5ae7e13e68af7b4f3369ff2c52b6bb8c439c562be7ecff369f5e9a6d"
     },
     {
         "slug":  "particular-reforged",
@@ -3360,6 +3488,22 @@
         "sha512":  "9d4b2a1be5139c0fb2fad92ed21805b17d9e83b6ea48e637e018bb14063c1823a206390755dbfe8d025c20fd62ac11cdd84db53ddb956dabaeda01bff57bac50"
     },
     {
+        "slug":  "tmrv",
+        "id":  "yFypjcfd",
+        "title":  "TooManyRecipeViewers",
+        "version":  "0.9.0+mc.21.1",
+        "type":  "release",
+        "date":  "2026-06-28",
+        "by":  "mods.txt",
+        "client":  "required",
+        "server":  "unsupported",
+        "filename":  "toomanyrecipeviewers-0.9.0+mc.21.1.jar",
+        "url":  "https://cdn.modrinth.com/data/yFypjcfd/versions/pEhG9g9P/toomanyrecipeviewers-0.9.0%2Bmc.21.1.jar",
+        "size":  1241625,
+        "sha1":  "d82ca1db3f4323534b1ce5f43b94a5ae31f65edb",
+        "sha512":  "d3f628928fd823dd65ffdfcf8097b5af873287616e85ce3bab7e777f6db5d5edbb792f509b8ac33e786191b5a53ea6fd8e72eab1ccaa738582ea45cdfccaa0b7"
+    },
+    {
         "slug":  "trade-cycling",
         "id":  "qpPoAL6m",
         "title":  "Trade Cycling",
@@ -3534,6 +3678,22 @@
         "size":  1363106,
         "sha1":  "c650ceefd51a96cf4983c93b21140300b8477cea",
         "sha512":  "8a2c61ae5b08d68b5aebb14572e5be792716761650ec92f4ef2afdca32e7341a8ac476c1086e9ef4f614329093f58f5ee81c989928f08c1632a5e25017ba2e4c"
+    },
+    {
+        "slug":  "voxy-server-side",
+        "id":  "84zcagOb",
+        "title":  "Voxy Server Side",
+        "version":  "0.26.0",
+        "type":  "release",
+        "date":  "2026-12-31",
+        "by":  "mods.txt",
+        "client":  "required",
+        "server":  "required",
+        "filename":  "voxy-server-side-neoforge.jar",
+        "url":  "https://cdn.modrinth.com/data/84zcagOb/versions/OvXMfFDM/voxy-server-side-neoforge.jar",
+        "size":  14799616,
+        "sha1":  "dee454b4f77b5d8e10c25dbc77cee6589de828d8",
+        "sha512":  "b310b78b90259b2e32ee16dc1bb270e75f8a32c7d35b8c2c03873b4149edce0f3004f71100d9fd14cc64c6a4b0414c343c241f4ee013ac3710731208c6e8a8d9"
     },
     {
         "slug":  "wandering-trader-may-leave",

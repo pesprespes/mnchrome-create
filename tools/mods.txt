@@ -52,7 +52,6 @@ dungeons-and-taverns
 freecam
 resource-gamma-utils
 bocchud
-jei
 jade
 xaeros-minimap
 xaeros-world-map
@@ -231,16 +230,15 @@ create-ore-excavation-deposits
 smarter-farmers-farmers-replant
 smooth-swapping
 cubes-without-borders
-notenoughrecipebook   # recepty ukazuje JEI
+notenoughrecipebook   # recepty ukazuje EMI
 villagersplus
 entitytexturefeatures
 entity-model-features   # kvuli Fresh Animations
-# doplnky k JEI
+# doplnky k receptum (EMI pres TMRV)
 create-jei-compat
 distraction-free-recipes   # seznam veci se ukaze az pri hledani
 jei-worldgen
 uei
-jeioptimizer   # delany presne pro JEI 19.76; s novejsim JEI znovu overit
 just-enough-effect-descriptions-jeed
 justenoughbreeding
 just-enough-professions-jep
@@ -248,3 +246,18 @@ continuity-neoforged   # nativni port, nepotrebuje Connector
 iron-furnaces
 xaeroplus   # hranice sveta na mape; presne verze Xaero WM 1.47.0 a MM 26.6.0, aktualizovat spolecne
 fusion-connected-textures   # spojene textury ponorek (Create Deep Seas)
+# --- Rozsireni 1.2.1
+jasione
+flerovium
+heimlich   # svet neceka na nacteni chunku, pricinu zapise do logu
+framepacer
+dynamic-fps
+contraption-lights
+voxy-server-side   # daleky vyhled na serveru
+create-ballast
+create-trading-floor
+emi
+tmrv   # misto JEI, s JEI se vylucuje; vyjimky verzi v config/fml.toml
+another-furniture
+particle-effects
+c2me-neoforge   # jen alpha; pri chybach generovani vyhodit jako prvni

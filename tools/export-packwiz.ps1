@@ -45,7 +45,7 @@ foreach ($m in (ConvertFrom-Json ([IO.File]::ReadAllText("$PSScriptRoot\datapack
 # dist keeps jars of older builds: ship only the newest version of each local mod
 Get-ChildItem "$root\dist\mnchrome-*.jar" | Group-Object { $_.BaseName -replace '-[\d.]+$' } | ForEach-Object { $_.Group | Sort-Object { [version]($_.BaseName -replace '^.*-') } | Select-Object -Last 1 } | ForEach-Object { Copy-Item $_.FullName "$out\mods\"; Add-IndexFile "mods/$($_.Name)" }
 # preserve = keep the player's own changes once the file exists; files in $forced hold pack balance and are overwritten when they change
-$forced = @('create_enchantment_industry-server.toml', 'servercore/config.yml', 'gravestone-server.toml', 'waystones-common.toml', 'create-server.toml', 'create_aeronautics_toolgun-server.toml')
+$forced = @('fml.toml', 'create_enchantment_industry-server.toml', 'servercore/config.yml', 'gravestone-server.toml', 'waystones-common.toml', 'create-server.toml', 'create_aeronautics_toolgun-server.toml')
 Get-ChildItem "$root\config" -File -Recurse | ForEach-Object {
     $rel = $_.FullName.Substring("$root\config\".Length).Replace('\', '/')
     [void](New-Item -ItemType Directory -Force (Split-Path "$out\config\$rel"))

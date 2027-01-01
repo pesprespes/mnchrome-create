@@ -1,0 +1,13 @@
+name = "Contraption Lights (Bi-directional Coloured Dynamic Lights)"
+filename = "contraption-lights-neoforge-1.21.1-1.6.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/gUdYw8o3/versions/QkXfeIGz/contraption-lights-neoforge-1.21.1-1.6.3.jar"
+hash-format = "sha512"
+hash = "9685f915c74b7669badc8a6ca09adc158d0d592dc973cb173384c05159d1e27f83a983b75028d772e092a1d2295ec9ed4ffbfe1710cc62db49fd4730d390febf"
+
+[update]
+[update.modrinth]
+mod-id = "gUdYw8o3"
+version = "QkXfeIGz"

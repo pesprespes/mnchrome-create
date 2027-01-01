@@ -1,7 +1,7 @@
 version:3955
 renderDistance:8
 simulationDistance:5
-resourcePacks:["vanilla","fabric","mod_resources","mod/continuity:resourcepacks/default","file/MoreConnectedTextures.zip","file/Fresh Animations.zip","file/Vocal Villagers.zip","file/Sophisticated Quark.zip"]
+resourcePacks:["vanilla","fabric","mod_resources","mod/continuity:resourcepacks/default","file/MoreConnectedTextures.zip","file/Fresh Animations.zip","file/Fresh Animations Objects.zip","file/Vocal Villagers.zip","file/Sophisticated Quark.zip"]
 incompatibleResourcePacks:["file/Sophisticated Quark.zip"]
 key_key.push_to_talk:key.keyboard.v
 key_key.voice_chat:key.keyboard.comma

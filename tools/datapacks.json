@@ -87,5 +87,18 @@
         "size":  441614,
         "sha1":  "dab28832dd7717d8b5c91a06e0c3670c003d786a",
         "sha512":  "5db7b8649261aad8b6376d1cf8ca937ff7621e6c548b7a7fe8eee58ec0a17d76176ec00824e1fee1f9e418e1fbf141975f2aa688a3d8b3743ddaf106ca1162c5"
+    },
+    {
+        "comment":  "Animace truhel, lodi a vozicku, musi byt nad Fresh Animations; zapnute v defaults/options.txt",
+        "title":  "Fresh Animations: Objects",
+        "id":  "23O9JVMV",
+        "slug":  "fresh-animations-objects",
+        "folder":  "resourcepacks",
+        "side":  "client",
+        "filename":  "Fresh Animations Objects.zip",
+        "url":  "https://cdn.modrinth.com/data/23O9JVMV/versions/AIGgXNdl/FA%2BObjects-v2.1.2.zip",
+        "size":  142277,
+        "sha1":  "bea6b91e4234b7223010d7ac248123d0398e7aa2",
+        "sha512":  "61b76ed37e5ecfc4b5d25c545b011bb5bb59c49c97733d0f8b3afa725c886ed82e787d177df068f7e2fb3d5bb6fc253c5822d833658ff3ba48bd53b5c6c1ed21"
     }
 ]

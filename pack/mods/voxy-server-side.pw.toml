@@ -1,0 +1,13 @@
+name = "Voxy Server Side"
+filename = "voxy-server-side-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/84zcagOb/versions/OvXMfFDM/voxy-server-side-neoforge.jar"
+hash-format = "sha512"
+hash = "b310b78b90259b2e32ee16dc1bb270e75f8a32c7d35b8c2c03873b4149edce0f3004f71100d9fd14cc64c6a4b0414c343c241f4ee013ac3710731208c6e8a8d9"
+
+[update]
+[update.modrinth]
+mod-id = "84zcagOb"
+version = "OvXMfFDM"

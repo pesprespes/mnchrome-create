@@ -1,0 +1,13 @@
+name = "Heimlich"
+filename = "heimlich-neoforge-1.21.1-1.0.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/DROJCr2s/versions/5rLujACG/heimlich-neoforge-1.21.1-1.0.1.jar"
+hash-format = "sha512"
+hash = "a868d37f47bf0621b0d56b6f3139c8cc9063293873c0cd920f1d2ee67f506f0dea6f481d3a8ca727a34f697ab4d3671385362b0dee269ecf335a800ed99eb917"
+
+[update]
+[update.modrinth]
+mod-id = "DROJCr2s"
+version = "5rLujACG"
