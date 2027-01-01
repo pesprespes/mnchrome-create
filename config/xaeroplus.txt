@@ -1,0 +1,1 @@
+[XP] Show World Border:true

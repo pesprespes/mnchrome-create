@@ -1,7 +1,7 @@
 version:3955
 renderDistance:8
-simulationDistance:6
-resourcePacks:["vanilla","fabric","mod_resources","file/Vocal Villagers.zip","file/Sophisticated Quark.zip"]
+simulationDistance:5
+resourcePacks:["vanilla","fabric","mod_resources","mod/continuity:resourcepacks/default","file/MoreConnectedTextures.zip","file/Fresh Animations.zip","file/Vocal Villagers.zip","file/Sophisticated Quark.zip"]
 incompatibleResourcePacks:["file/Sophisticated Quark.zip"]
 key_key.push_to_talk:key.keyboard.v
 key_key.voice_chat:key.keyboard.comma
@@ -13,7 +13,6 @@ key_gui.xaero_new_waypoint:key.keyboard.i
 key_key.sophisticatedbackpacks.inventory_interaction:key.keyboard.c:ALT
 key_supplementaries.keybind.quiver:key.keyboard.x
 key_talkingheads.keybinding.modToggle:key.keyboard.unknown
-key_desc.seasonhud.keybind.options:key.keyboard.unknown
 key_key.extendedbeaconrange.toggle_overlay:key.keyboard.semicolon
 key_key.dungeonconfig.open:key.keyboard.unknown
 key_iris.keybind.reload:key.keyboard.unknown
@@ -24,3 +23,10 @@ key_key.createthrusters.physics_goggles.toggle_diagram:key.keyboard.h:ALT
 key_key.createthrusters.physics_goggles.edit_overlays_mode:key.keyboard.k:ALT
 key_key.createthrusters.physics_goggles.diagram_interactive_mode:key.keyboard.j:ALT
 key_key.createthrusters.entity_launcher.cycle_power_mode:key.keyboard.v:ALT
+key_key.curios.open.desc:key.keyboard.unknown
+key_resource_gamma_util.key.toggle:key.keyboard.l:ALT
+key_gui.xaero_minimap_settings:key.keyboard.y:ALT
+key_gui.xaero_waypoints_key:key.keyboard.u:ALT
+key_iris.keybind.shaderPackSelection:key.keyboard.o:ALT
+key_iris.keybind.toggleShaders:key.keyboard.f9
+key_key.estrogen.dash:key.keyboard.r:ALT

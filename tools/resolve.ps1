@@ -16,6 +16,7 @@ $worker = {
     }
     [pscustomobject]@{ req = $id; p = $null; v = @(); err = $e }
 }
+$onServer = @('loot-journal')   # marked client-only on Modrinth, but players cannot join a server without it
 $foreign = @('voxy'); $skip = @('P7dR8mSH')   # P7dR8mSH = Fabric API, the pack has Forgified Fabric API instead
 $by = @{}; $pin = @{}; $seen = @{}; $got = @{}; $lock = @(); $incompat = @(); $problems = @()
 $wave = @(Get-Content "$PSScriptRoot\mods.txt" | ForEach-Object { ($_ -replace '#.*', '').Trim() } | Where-Object { $_ })
@@ -50,7 +51,7 @@ while ($wave.Count) {
         $lock += [pscustomobject]@{
             slug = $p.slug; id = $p.id; title = $p.title; version = $v.version_number; type = $v.version_type
             date = ([datetime]$v.date_published).ToString('yyyy-MM-dd'); by = $by[$r.req]
-            client = $p.client_side; server = $p.server_side
+            client = $p.client_side; server = $(if ($p.slug -in $onServer) { 'required' } else { $p.server_side })
             filename = $f.filename; url = $f.url; size = $f.size; sha1 = $f.hashes.sha1; sha512 = $f.hashes.sha512
         }
         foreach ($d in $v.dependencies) {

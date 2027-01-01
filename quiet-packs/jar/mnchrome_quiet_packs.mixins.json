@@ -1,0 +1,7 @@
+{
+  "required": false,
+  "package": "mnchrome.quietpacks.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["OptionsMixin"],
+  "injectors": { "defaultRequire": 0 }
+}

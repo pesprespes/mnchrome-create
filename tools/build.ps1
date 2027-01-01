@@ -33,7 +33,7 @@ function Add-TreasureLoot($zip) {
 
 # 1) data-only mods copied as they are (zip entries need forward slashes)
 $local = @()
-foreach ($m in @(@('spawner-treasure', 'mnchrome-spawners-1.0.0.jar'), @('tweaks', 'mnchrome-tweaks-1.5.3.jar'))) {
+foreach ($m in @(@('spawner-treasure', 'mnchrome-spawners-1.0.1.jar'), @('tweaks', 'mnchrome-tweaks-1.5.7.jar'), @('quiet-packs\jar', 'mnchrome-quiet-packs-1.0.1.jar'))) {
     $src = "$root\$($m[0])"; $jar = "$dist\$($m[1])"; $local += $jar
     $fs = [IO.File]::Create($jar); $zip = New-Object IO.Compression.ZipArchive($fs, 'Create')
     Get-ChildItem $src -Recurse -File | ForEach-Object {
@@ -52,8 +52,6 @@ foreach ($g in (ConvertFrom-Json ([IO.File]::ReadAllText("$root\goals\goals.json
     if ($g.criteria) { $crit = $g.criteria }
     foreach ($i in $g.items) { $crit[($i -replace '.*:')] = @{ trigger = 'minecraft:inventory_changed'; conditions = @{ items = @(@{ items = $i }) } } }
     foreach ($e in $g.look) { $crit[($e -replace '.*:')] = @{ trigger = 'minecraft:using_item'; conditions = @{ item = @{ items = 'minecraft:spyglass' }; player = @{ type_specific = @{ type = 'minecraft:player'; looking_at = @{ type = $e } } } } } }
-    # Super Bosses stores the boss class in the mob's persistent data
-    if ($g.boss) { $crit['kill'] = @{ trigger = 'minecraft:player_killed_entity'; conditions = @{ entity = @{ nbt = '{NeoForgeData:{"superbosses.boss_class_tracker_id":["' + $g.boss + '"]}}' } } } }
     $disp = [ordered]@{ icon = @{ id = $g.icon }; title = $g.title; description = $g.desc; frame = $(if ($g.frame) { $g.frame } else { 'task' }) }
     if ($g.background) { $disp.background = $g.background; $disp.show_toast = $false; $disp.announce_to_chat = $false }
     $adv = [ordered]@{ display = $disp; criteria = $crit }
@@ -88,7 +86,7 @@ $files += @((ConvertFrom-Json ([IO.File]::ReadAllText("$PSScriptRoot\datapacks.j
 })
 $index = [ordered]@{
     formatVersion = 1; game = 'minecraft'; versionId = $Version; name = 'MNCHROME CREATE'
-    summary = 'Create + Aeronautics, zoo, building, treasure mining and boss mobs'
+    summary = 'Create + Aeronautics, zoo, building and treasure mining'
     files = $files
     dependencies = [ordered]@{ minecraft = '1.21.1'; neoforge = $NeoForge }
 }

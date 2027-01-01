@@ -4,9 +4,9 @@ license = "MIT"
 
 [[mods]]
 modId = "mnchrome_spawners"
-version = "1.0.0"
+version = "1.0.1"
 displayName = "MNCHROME Spawner Treasure"
-description = "Monster spawners broken without Silk Touch drop treasure."
+description = "Monster spawners drop treasure."
 
 [[dependencies.mnchrome_spawners]]
 modId = "neoforge"

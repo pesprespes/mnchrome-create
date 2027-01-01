@@ -2,7 +2,7 @@
 ==============================================
 
 Potřebuješ: Anvil MC s Premium, telefon na nabíječce, PC a telefon na stejné Wi-Fi.
-Tenhle balíček patří JEN do telefonu. Mod sable-android-patch nikdy nedávej
+Tenhle balíček patří JEN do telefonu. Mody sable-android-patch a mnchrome-phone-patch nikdy nedávej
 hráčům ani na jiný hosting, na počítači by hra nenaběhla.
 
 1. NOVÝ SERVER V APLIKACI

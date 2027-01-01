@@ -1,0 +1,13 @@
+name = "Create Deep Seas [BETA]"
+filename = "create_submarine-3.4.9.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/mva5q4qZ/versions/TGyEQUI8/create_submarine-3.4.9.jar"
+hash-format = "sha512"
+hash = "27d4855096de85cce25aee04a55b8b9fee13f6f3521c28e091d777bf0fe64a278a9225b806c8e4d1ca2e2f1c2d3400847e05d3e0f41ae8e8cc2f63404e586491"
+
+[update]
+[update.modrinth]
+mod-id = "mva5q4qZ"
+version = "TGyEQUI8"

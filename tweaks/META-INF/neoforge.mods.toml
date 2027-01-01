@@ -4,7 +4,7 @@ license = "MIT"
 
 [[mods]]
 modId = "mnchrome_tweaks"
-version = "1.5.3"
+version = "1.5.7"
 displayName = "MNCHROME Tweaks"
 description = "Mine Treasure rolls for every block mined by Liteminer. Late-game Blaze Enchanter and Forger. Create loot, stones, oil and hangars matched to biomes. Bigger ore veins. Hangars only on flat ground. Two back slots, for a backpack and an elytra. Harder Bountiful bounties. Raid reward once an hour. No wither from the Mechanical Spawner. Stronger Blossom Blade."
 
@@ -101,6 +101,13 @@ side = "BOTH"
 
 [[dependencies.mnchrome_tweaks]]
 modId = "mr_blossom_blade"
+type = "required"
+versionRange = "[0,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.mnchrome_tweaks]]
+modId = "create_better_villagers"
 type = "required"
 versionRange = "[0,)"
 ordering = "AFTER"

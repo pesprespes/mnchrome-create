@@ -1,0 +1,13 @@
+name = "Smooth Swapping"
+filename = "smooth_swapping-neoforge-2.0.0+mc1.21.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/ydZic5r4/versions/LELTuKCH/smooth_swapping-neoforge-2.0.0%2Bmc1.21.jar"
+hash-format = "sha512"
+hash = "61ecb2b386adc718710df4bf033e85c5b6095d44969d35c92e863c9004261fc2dc27ad3af8c4f4ff7ec96bd9189dcc1068413a4fa130089e77e13b0e5f31d0c8"
+
+[update]
+[update.modrinth]
+mod-id = "ydZic5r4"
+version = "LELTuKCH"

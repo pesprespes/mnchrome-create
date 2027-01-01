@@ -1,3 +1,4 @@
 {
-  "section_render_distance": 8.0
+  "section_render_distance": 4.0,
+  "service_threads": 2
 }

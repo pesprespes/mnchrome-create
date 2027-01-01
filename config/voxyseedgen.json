@@ -1,3 +1,5 @@
 {
-  "fillRadius": 128
+  "fillRadius": 64,
+  "threads": 2,
+  "structures": false
 }

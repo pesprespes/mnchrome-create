@@ -1,0 +1,19 @@
+modLoader = "lowcodefml"
+loaderVersion = "[1,)"
+license = "MIT"
+
+[[mixins]]
+config = "mnchrome_quiet_packs.mixins.json"
+
+[[mods]]
+modId = "mnchrome_quiet_packs"
+version = "1.0.1"
+displayName = "MNCHROME Quiet Packs"
+description = "Closing the resource pack screen without a change no longer reloads the game."
+
+[[dependencies.mnchrome_quiet_packs]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1]"
+ordering = "NONE"
+side = "CLIENT"

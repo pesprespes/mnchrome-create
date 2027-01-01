@@ -10,14 +10,12 @@ create-aeronautics-transmission-linkage
 create-aeronautics-toolgun
 create-aeronautics-climbable-rope
 create-aeronautics-encased-fluid-pipes
-create-aeronautics-gadgets-and-gizmos
 create-aeronautics-physics-gantry
 create-aeronautics-portable-engine-liquid-fuel
 create-aeronautics-compatability
 ssrd
 jade-sable-compat
 copycats-plus-aeronautics-weight
-create-design-n-decor-aeronautics-compat
 create-additions-sable-compat
 
 # --- Create addony
@@ -30,40 +28,21 @@ create-power-loader
 create-bits-n-bobs
 copycats
 create-deco
-create-design-n-decor
-interiors
-rechiseled-create
 
 # --- Zoo
 naturalist
-better-fishtanks
 
 # --- Staveni
-chipped
-rechiseled
 supplementaries
-another-furniture
-macaws-bridges
-macaws-roofs
-macaws-windows
-macaws-doors
-macaws-fences-and-walls
-macaws-paths-and-pavings
-macaws-lights-and-lamps
-macaws-furniture
 forgematica
 
 # --- Tezba, spawnery, bossove
 mine-treasure@9w50TAPM   # 1.4.6-hf01; tweaks prepisuje jeho mt:main, pri zmene verze zkontrolovat
 liteminer
-apothic-spawners
-super-bosses
 
 # --- Generace sveta
 tectonic   # jen tvar terenu, biomy zustavaji vanilla
 sparsestructures   # config/sparse-structures.json5
-mns-moogs-nether-structures
-moogs-voyager-structures
 yungs-better-dungeons
 yungs-better-mineshafts
 yungs-better-strongholds
@@ -73,8 +52,7 @@ dungeons-and-taverns
 freecam
 resource-gamma-utils
 bocchud
-jei@zKog3N6a   # 19.50.0.414: novejsi JEI rozbije v EMI recepty (EMI 1.1.24), TMRV nejde kvuli Sophisticated (chce JEI 19.32+)
-emi
+jei
 jade
 xaeros-minimap
 xaeros-world-map
@@ -101,7 +79,6 @@ zfastnoise
 badoptimizations
 
 # --- Vybava a cile
-advanced-netherite
 better-advancements
 
 # --- Vesnicane a vesnice
@@ -121,7 +98,6 @@ waystones
 waystones-sable
 farmers-delight
 create-central-kitchen
-aeronautics-delivery-quests
 create-deep-dark
 ambientsounds
 
@@ -130,7 +106,6 @@ enchanting-infuser   # jen vanilla maxima; nad ne az Blaze Enchanter (tweaks + c
 create-enchantable-machinery
 extended-beacon-range
 particular-reforged
-swinging-lanterns
 aeronautics-propeller-blur
 not-enough-animations
 euphoria-patches
@@ -144,13 +119,10 @@ slice-and-dice
 # --- Rozsireni 0.9.0
 lootr
 loot-journal
-serene-seasons
-seasonhud   # sezona pod Xaero minimapou
 bountiful   # zatim jen beta pro 1.21.1
 kambrik   # Bountiful ji na Modrinthu neuvadi jako zavislost
 bygone-nether
 yungs-better-nether-fortresses
-mes-moogs-end-structures
 yungs-better-end-island
 async-locator-refined   # /locate, mapy a oci endu hledaji na pozadi, server nezamrzne
 
@@ -159,7 +131,6 @@ createbetterfps   # vic FPS u Create se shadery
 create-encased
 create_oxidized
 create-copper-zinc
-emi-create-schematics
 ok-zoomer
 # pomocnici pro hrace
 quark   # truhly ze vsech drev, stavebni bloky, trideni inventare; moby a svet vypnute v config/quark-common.toml
@@ -175,7 +146,6 @@ clumps
 yungs-better-jungle-temples
 chunky
 yeetus-experimentus
-artifacts
 blossom-blade
 jadens-nether-expansion
 snow-under-trees
@@ -208,7 +178,6 @@ durability-tooltip
 wavey-capes
 sound
 simple-voice-chat@1xbK8gcD   # 2.6.28: Talking Heads chce aspon 2.6.24, ty jsou zatim beta; server potrebuje otevreny UDP port 24454
-the-roads-more-travelled
 better-ping-display
 
 # --- Rozsireni 1.0.0 (multiplayer a server)
@@ -245,14 +214,37 @@ what-are-they-up-to   # Watut
 better-bees
 pillager-caravans
 easy-shulker-boxes   # misto shulkerboxtooltip
-stardew-fishing
 universal-bone-meal
 visible-traders   # zamcene obchody, umi trade-cycling
 extreme_sound_muffler
 sound-physics-remastered
-ribbits
 ji-afk-cinematic   # filmova kamera pri AFK, kamera pri rybareni vypnuta v configu (hada se se stardew-fishing)
-wandering-ribbit
 wandering-trader-may-leave
 armorer-heal-golem   # zelezneho golema leci jen zbrojir
-archies-dinosaurs
+
+# --- Fantasy 1.2.0
+create-estrogen
+shatterbyte-lib   # OctoLib, potrebuji ho Relics, na Modrinthu to nemaji uvedene
+create-deep-seas   # ponorky a lode
+create-ore-excavation   # vrtaky na loziska
+create-ore-excavation-deposits
+smarter-farmers-farmers-replant
+smooth-swapping
+cubes-without-borders
+notenoughrecipebook   # recepty ukazuje JEI
+villagersplus
+entitytexturefeatures
+entity-model-features   # kvuli Fresh Animations
+# doplnky k JEI
+create-jei-compat
+distraction-free-recipes   # seznam veci se ukaze az pri hledani
+jei-worldgen
+uei
+jeioptimizer   # delany presne pro JEI 19.76; s novejsim JEI znovu overit
+just-enough-effect-descriptions-jeed
+justenoughbreeding
+just-enough-professions-jep
+continuity-neoforged   # nativni port, nepotrebuje Connector
+iron-furnaces
+xaeroplus   # hranice sveta na mape; presne verze Xaero WM 1.47.0 a MM 26.6.0, aktualizovat spolecne
+fusion-connected-textures   # spojene textury ponorek (Create Deep Seas)

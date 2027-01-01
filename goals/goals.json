@@ -1,5 +1,5 @@
 [
-  {"id":"root","icon":"create:wrench","title":"MNCHROME CREATE","desc":"Stavěj, létej, založ zoo a poraz bosse","background":"minecraft:textures/block/polished_andesite.png","criteria":{"start":{"trigger":"minecraft:tick"}}},
+  {"id":"root","icon":"create:wrench","title":"MNCHROME CREATE","desc":"Stavěj, létej a založ zoo","background":"minecraft:textures/block/polished_andesite.png","criteria":{"start":{"trigger":"minecraft:tick"}}},
 
   {"id":"create/andesite","parent":"root","icon":"create:andesite_alloy","title":"První ozubené kolo","desc":"Vyrob Andesite Alloy","items":["create:andesite_alloy"]},
   {"id":"create/brass","parent":"create/andesite","icon":"create:brass_ingot","title":"Doba mosazná","desc":"Získej Brass Ingot","xp":30,"items":["create:brass_ingot"]},
@@ -14,18 +14,6 @@
   {"id":"zoo/breed","parent":"zoo/spyglass","icon":"minecraft:wheat","title":"První přírůstek","desc":"Rozmnož zvíře z modu Naturalist","xp":50,"criteria":{"breed":{"trigger":"minecraft:bred_animals","conditions":{"child":{"type":["naturalist:alligator","naturalist:bear","naturalist:black_bear","naturalist:boar","naturalist:capybara","naturalist:deer","naturalist:duck","naturalist:elephant","naturalist:giraffe","naturalist:hedgehog","naturalist:hippo","naturalist:kangaroo","naturalist:lion","naturalist:meerkat","naturalist:moose","naturalist:ostrich","naturalist:rhino","naturalist:tiger","naturalist:tortoise","naturalist:turkey","naturalist:zebra"]}}}}},
   {"id":"zoo/safari","parent":"zoo/spyglass","icon":"minecraft:acacia_sapling","title":"Safari","desc":"Prohlédni si dalekohledem slona, žirafu, lva, zebru, nosorožce a hrocha","frame":"goal","xp":150,"look":["naturalist:elephant","naturalist:giraffe","naturalist:lion","naturalist:zebra","naturalist:rhino","naturalist:hippo"]},
 
-  {"id":"mining/spawner","parent":"root","icon":"minecraft:spawner","title":"Stěhování spawneru","desc":"Vytěž spawner pomocí Silk Touch","frame":"goal","xp":100,"items":["minecraft:spawner"]},
-
   {"id":"blossom/find","parent":"root","icon":"minecraft:pink_petals","title":"Scatter, Senbonzakura","desc":"Najdi podstavec s mečem v třešňovém háji","xp":30,"criteria":{"find":{"trigger":"minecraft:impossible"}}},
-  {"id":"blossom/blade","parent":"blossom/find","icon":"minecraft:iron_sword","title":"Return of the Blossom Blade","desc":"Vytáhni Blossom Blade z podstavce","frame":"goal","xp":100,"criteria":{"blade":{"trigger":"minecraft:inventory_changed","conditions":{"items":[{"items":"minecraft:iron_sword","predicates":{"minecraft:custom_data":"{mnchrome_blossom_blade:1b}"}}]}}}},
-
-  {"id":"gear/netherite_iron","parent":"root","icon":"advancednetherite:netherite_iron_ingot","title":"Víc než netherite","desc":"Získej Netherite-Iron Ingot","xp":50,"items":["advancednetherite:netherite_iron_ingot"]},
-  {"id":"gear/netherite_gold","parent":"gear/netherite_iron","icon":"advancednetherite:netherite_gold_ingot","title":"Zlatý stupeň","desc":"Získej Netherite-Gold Ingot","xp":75,"items":["advancednetherite:netherite_gold_ingot"]},
-  {"id":"gear/netherite_emerald","parent":"gear/netherite_gold","icon":"advancednetherite:netherite_emerald_ingot","title":"Smaragdový stupeň","desc":"Získej Netherite-Emerald Ingot","xp":100,"items":["advancednetherite:netherite_emerald_ingot"]},
-  {"id":"gear/full_set","parent":"gear/netherite_emerald","icon":"advancednetherite:netherite_diamond_chestplate","title":"Připraven na bosse","desc":"Měj u sebe celou zbroj Netherite-Diamond","frame":"challenge","xp":300,"items":["advancednetherite:netherite_diamond_helmet","advancednetherite:netherite_diamond_chestplate","advancednetherite:netherite_diamond_leggings","advancednetherite:netherite_diamond_boots"]},
-
-  {"id":"boss/super","parent":"root","icon":"minecraft:iron_sword","title":"Super lovec","desc":"Zabij Super bosse","xp":50,"boss":"super_boss"},
-  {"id":"boss/super_duper","parent":"boss/super","icon":"minecraft:diamond_sword","title":"Super duper lovec","desc":"Zabij Super Duper bosse","frame":"goal","xp":100,"boss":"super_duper_boss"},
-  {"id":"boss/mega","parent":"boss/super_duper","icon":"minecraft:netherite_sword","title":"Mega lovec","desc":"Zabij Mega bosse","frame":"challenge","xp":250,"boss":"mega_boss"},
-  {"id":"boss/ultra_mega","parent":"boss/mega","icon":"advancednetherite:netherite_diamond_sword","title":"Legenda MNCHROME","desc":"Zabij Ultra Mega bosse","frame":"challenge","xp":1000,"boss":"ultra_mega_boss"}
+  {"id":"blossom/blade","parent":"blossom/find","icon":"minecraft:iron_sword","title":"Return of the Blossom Blade","desc":"Vytáhni Blossom Blade z podstavce","frame":"goal","xp":100,"criteria":{"blade":{"trigger":"minecraft:inventory_changed","conditions":{"items":[{"items":"minecraft:iron_sword","predicates":{"minecraft:custom_data":"{mnchrome_blossom_blade:1b}"}}]}}}}
 ]

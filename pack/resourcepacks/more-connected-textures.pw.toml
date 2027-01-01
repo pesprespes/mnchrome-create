@@ -1,0 +1,13 @@
+name = "More Connected Textures"
+filename = "MoreConnectedTextures.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/7j7nIdxG/versions/ZHC9XVTI/MoreConnectedTextures.zip"
+hash-format = "sha512"
+hash = "5db7b8649261aad8b6376d1cf8ca937ff7621e6c548b7a7fe8eee58ec0a17d76176ec00824e1fee1f9e418e1fbf141975f2aa688a3d8b3743ddaf106ca1162c5"
+
+[update]
+[update.modrinth]
+mod-id = "7j7nIdxG"
+version = "ZHC9XVTI"
